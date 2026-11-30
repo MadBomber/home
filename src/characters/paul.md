@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Paul
-blurb: Persecutor turned apostle to the Gentiles -- church planter of the Aegean world and author of a third of the New Testament.
+blurb: Persecutor turned apostle to the Gentiles -- church planter of the Aegean world and author of thirteen of the New Testament's twenty-seven books.
 locations:
   - damascus
   - antioch

@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Demas
-blurb: "Fellow worker in three letters, deserter in the fourth -- \"in love with this present world.\""
+blurb: "Fellow worker in two letters, deserter in the third -- \"in love with this present world.\""
 locations:
   - rome
   - thessalonica

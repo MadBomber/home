@@ -2,7 +2,7 @@
 layout: page
 title: Iconium
 location_type: geographic
-blurb: The crossroads city of Lycaonia where "a great number of both Jews and Greeks believed."
+blurb: The crossroads city on the edge of Lycaonia where "a great number of both Jews and Greeks believed."
 map_region: mediterranean
 map_lat: 37.870
 map_lon: 32.490

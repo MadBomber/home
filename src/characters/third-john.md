@@ -16,7 +16,7 @@ The shortest book in the Bible is a character study in triplicate. The aged John
 
 Diotrephes ran the opposite program. John's description needs no updating in any century of church life: he "likes to put himself first, and does not acknowledge our authority... talking wicked nonsense against us," refusing the missionaries and excommunicating those who welcomed them (3 John 9-10). Not a heretic, so far as the letter says -- just a man for whom the church had become a stage. "Do not imitate evil but imitate good" is John's whole counter-strategy.
 
-Demetrius gets the third portrait, one line long and threefold: "well spoken of by everyone -- and from the truth itself" (3 John 12) -- likely the letter's carrier, commended into a congregation where welcome had become contested. Three names, one house church, every congregation since: the letter is a mirror the reader is meant to look into and choose a portrait.
+Demetrius gets the third portrait, one line long and threefold: "has received a good testimony from everyone, and from the truth itself" (3 John 12) -- likely the letter's carrier, commended into a congregation where welcome had become contested. Three names, one house church, every congregation since: the letter is a mirror the reader is meant to look into and choose a portrait.
 
 ## In the New Testament
 

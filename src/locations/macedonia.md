@@ -20,7 +20,7 @@ Macedonia was Alexander the Great's homeland, tamed into a Roman province crosse
 
 Paul kept coming back, in person and on paper (Acts 19:21; 20:1-6; 2 Corinthians 2:13; 7:5). Writing to Corinth about the Jerusalem collection, he held up "the churches of Macedonia" as the standard: "in a severe test of affliction, their abundance of joy and their extreme poverty have overflowed in a wealth of generosity... they gave themselves first to the Lord" (2 Corinthians 8:1-5). Wealthy Corinth was being coached by poor Macedonia.
 
-Five of Paul's letters touch this province -- Philippians and the two Thessalonian letters written to it, and 1 Timothy written from it (1 Timothy 1:3) -- and its sons Aristarchus, Secundus, Sopater, and Gaius traveled in his crew (Acts 19:29; 20:4). For a region evangelized under beatings and riots, Macedonia became shorthand for the joy that poverty cannot touch.
+Five of Paul's letters touch this province -- Philippians and the two Thessalonian letters written to it, and 2 Corinthians and 1 Timothy written from it (2 Corinthians 7:5; 1 Timothy 1:3) -- and its sons Aristarchus, Secundus, Sopater, and Gaius traveled in his crew (Acts 19:29; 20:4). For a region evangelized under beatings and riots, Macedonia became shorthand for the joy that poverty cannot touch.
 
 ## In the New Testament
 

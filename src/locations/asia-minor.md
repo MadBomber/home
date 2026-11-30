@@ -16,7 +16,7 @@ map_alt: "Map highlighting western Asia Minor, the peninsula between the Aegean 
 
 <%= render "location_map", d: data %>
 
-Asia Minor is the great peninsula of modern Turkey, bridging Europe and the East. Rome carved it into provinces whose names fill the New Testament's address lines -- Asia on the Aegean coast with Ephesus at its head, Galatia on the plateau, and the "Pontus, Cappadocia, Bithynia" of Peter's greeting (1 Peter 1:1). Natives of this peninsula heard the gospel on day one, at Pentecost (Acts 2:9-10), and no region on earth received more of the New Testament's mail.
+Asia Minor is the great peninsula of modern Turkey, bridging Europe and the East. Rome carved it into provinces whose names fill the New Testament's address lines -- Asia on the Aegean coast with Ephesus at its head, Galatia on the plateau, and the Pontus, Cappadocia, and Bithynia of Peter's greeting (1 Peter 1:1). Natives of this peninsula heard the gospel on day one, at Pentecost (Acts 2:9-10), and no region on earth received more of the New Testament's mail.
 
 Paul crisscrossed it on all three journeys, and from his Ephesian base "all the residents of Asia heard the word of the Lord" (Acts 19:10). Peter wrote both his letters to its scattered believers, "elect exiles" under mounting social pressure (1 Peter 1:1). John's ministry settled at Ephesus, and the Revelation opens with the risen Christ walking among seven lampstands -- seven real cities on a Roman postal circuit: Ephesus, Smyrna, Pergamum, Thyatira, Sardis, Philadelphia, and Laodicea (Revelation 1-3). Each letter reads the church through its town: lukewarm Laodicea's tepid aqueduct water, wealthy Sardis asleep behind "impregnable" walls twice fallen, Pergamum in the shadow of the imperial cult's altars.
 
