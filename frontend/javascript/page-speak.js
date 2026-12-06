@@ -1,3 +1,8 @@
+import { loadMessages } from "./messages.js"
+
+// Tooltip words come from speak_js in src/_locales (#speak-messages).
+const { msg } = loadMessages("speak-messages")
+
 document.addEventListener("DOMContentLoaded", () => {
   const btn = document.querySelector(".toolbar-speak-btn")
   if (!btn || !("speechSynthesis" in window)) return
@@ -8,7 +13,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (synth.speaking) {
       synth.cancel()
       btn.classList.remove("speaking")
-      btn.dataset.tooltip = "Read page aloud"
+      btn.dataset.tooltip = msg("start")
       return
     }
 
@@ -47,22 +52,24 @@ document.addEventListener("DOMContentLoaded", () => {
     dots.forEach((dot) => dot.remove())
     skips.forEach((el, i) => { el.style.display = saved[i] })
     const utterance = new SpeechSynthesisUtterance(text)
+    // Speak in the page's language, so a Spanish page gets a Spanish voice.
+    utterance.lang = document.documentElement.lang || "en"
     utterance.rate = 0.95
     utterance.pitch = 1.0
 
     utterance.onstart = () => {
       btn.classList.add("speaking")
-      btn.dataset.tooltip = "Stop reading"
+      btn.dataset.tooltip = msg("stop")
     }
 
     utterance.onend = () => {
       btn.classList.remove("speaking")
-      btn.dataset.tooltip = "Read page aloud"
+      btn.dataset.tooltip = msg("start")
     }
 
     utterance.onerror = () => {
       btn.classList.remove("speaking")
-      btn.dataset.tooltip = "Read page aloud"
+      btn.dataset.tooltip = msg("start")
     }
 
     synth.speak(utterance)

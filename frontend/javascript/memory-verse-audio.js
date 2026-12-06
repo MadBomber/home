@@ -19,6 +19,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
       const text = `${reference}. ${verse} ${reference}.`
       const utterance = new SpeechSynthesisUtterance(text)
+      // Speak in the page's language, so a Spanish verse gets a Spanish voice.
+      utterance.lang = document.documentElement.lang || "en"
       utterance.rate = 0.9
       utterance.pitch = 1.0
 

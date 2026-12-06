@@ -57,6 +57,8 @@
     <script id="study-slug-data"   type="application/json"><%== (_study_slug || "").to_json %></script>
     <script id="study-config-data" type="application/json"><%== _study_cfg.to_json %></script>
     <script id="study-titles-data" type="application/json"><%== _study_titles.to_json %></script>
+    <script id="progress-messages" type="application/json"><%== t("progress_js").to_json %></script>
+    <script id="speak-messages"    type="application/json"><%== t("speak_js").to_json %></script>
     <%= render "banner_data" %>
     <script type="application/ld+json">
     {

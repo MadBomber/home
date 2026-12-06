@@ -259,6 +259,54 @@ es:
     opening: Tu aplicación de correo debería estar abriéndose con el mensaje listo para enviar.
     copy_this: "Copia esta dirección: %{address}"
     copied: Dirección copiada.
+  study:
+    day_heading: "Día %{day}: %{title}"
+    week_heading: "Semana %{week}: %{title}"
+    discussion_heading: "Guía de discusión de la semana %{week}: %{title}"
+    memory_verse_heading: "Semana %{week}: Versículo para memorizar"
+    verse_short: Versículo
+    quiz_html: '<em>¿Recuerdas?</em> Vuelve a conectar con la historia antes de seguir leyendo -- <a href="%{url}" target="_blank" rel="noopener">haz el cuestionario de repaso</a> sobre las semanas que ya leíste.'
+    timeline_html: '<em>¿En qué momento estamos?</em> Las lecturas de esta semana se sitúan cerca del año <strong>%{year}</strong> -- <a href="%{url}" target="_blank" rel="noopener">ve esta semana en la línea de tiempo</a>.'
+    year_bc: "%{year} a. C."
+    year_ad: "%{year} d. C."
+    comments_heading: Comentarios
+    comments_note: Los comentarios funcionan con GitHub Discussions. Para publicar, inicia sesión con tu cuenta de GitHub en el enlace que aparece debajo de los iconos de reacciones.
+    connections: Conexiones de esta semana
+    mv_label: Versículo para memorizar de la semana %{week}
+    mv_image_alt: Ilustración del versículo para memorizar de la semana %{week}
+    mv_listen: Escuchar el versículo para memorizar
+    mv_listen_tip: Escuchar el versículo
+    mv_page: Página completa del versículo para memorizar
+    mv_page_tip: Página del versículo
+    section_nav_label: Navegación por secciones
+    first: Primera
+    prev: Anterior
+    next: Siguiente
+    last: Última
+    key_locations: Lugares clave
+    map_alt: Mapa que muestra la ubicación de %{place}.
+  progress_js:
+    mark_complete: Marcar como completado
+    completed: Completado
+    section_overview: Resumen de la sección
+    read: Leer
+    section_done: Resumen de la sección completado
+    section_todo: Lee el resumen de la sección para marcarlo
+    week_done: Los %{count} elementos están completados
+    week_todo: Completa todos los elementos de esta semana
+    section_item: Resumen de la sección %{section}
+    overview_item: Resumen de la semana %{week}
+    day_item: Semana %{week}, día %{day}
+    discussion_item: Discusión de la semana %{week}
+    todays_study: El estudio de hoy
+    steps: "%{count} de %{total} pasos completados (%{pct}%)"
+    study_complete: ¡Estudio completado!
+    study_complete_detail: Terminaste el estudio completo
+    memorized: Memorizado
+    verses_memorized_html: "<strong>%{count}</strong> de <strong>%{total}</strong> versículos memorizados (%{pct}%)"
+  speak_js:
+    start: Leer la página en voz alta
+    stop: Dejar de leer
   translation:
     # Se muestra arriba de cada página mientras la traducción espera la
     # revisión de un hablante nativo. Vaciar esta cadena quita el aviso.

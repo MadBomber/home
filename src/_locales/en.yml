@@ -266,6 +266,57 @@ en:
     opening: Your mail app should be opening with the message ready to send.
     copy_this: "Copy this address: %{address}"
     copied: Address copied.
+  study:
+    # The words the study, character and location layouts write around the
+    # page's own text. Week, day, overview and discussion labels in the week
+    # bar reuse breadcrumb.* above.
+    day_heading: "Day %{day}: %{title}"
+    week_heading: "Week %{week}: %{title}"
+    discussion_heading: "Week %{week} Discussion Guide: %{title}"
+    memory_verse_heading: "Week %{week}: Memory Verse"
+    verse_short: Verse
+    quiz_html: '<em>Remember?</em> Reconnect with the story before you read on -- <a href="%{url}" target="_blank" rel="noopener">take the warm-up quiz</a> on the weeks behind you.'
+    timeline_html: '<em>When am I?</em> This week''s readings sit near <strong>%{year}</strong> -- <a href="%{url}" target="_blank" rel="noopener">see this week on the timeline</a>.'
+    year_bc: "%{year} BC"
+    year_ad: "AD %{year}"
+    comments_heading: Discussion
+    comments_note: Comments are powered by GitHub Discussions. To post, sign in with your GitHub account using the link below the reaction icons.
+    connections: Connections This Week
+    mv_label: Week %{week} Memory Verse
+    mv_image_alt: Memory verse illustration for Week %{week}
+    mv_listen: Listen to memory verse
+    mv_listen_tip: Listen to verse
+    mv_page: Full memory verse page
+    mv_page_tip: Memory verse page
+    section_nav_label: Section navigation
+    first: First
+    prev: Prev
+    next: Next
+    last: Last
+    key_locations: Key Locations
+    map_alt: Map showing the location of %{place}.
+  progress_js:
+    mark_complete: Mark Complete
+    completed: Completed
+    section_overview: Section Overview
+    read: Read
+    section_done: Section overview complete
+    section_todo: Read the section overview to check this off
+    week_done: All %{count} items complete
+    week_todo: Complete all items in this week
+    section_item: Section %{section} Overview
+    overview_item: Week %{week} Overview
+    day_item: Week %{week}, Day %{day}
+    discussion_item: Week %{week} Discussion
+    todays_study: Today's Study
+    steps: "%{count} of %{total} steps complete (%{pct}%)"
+    study_complete: Study Complete!
+    study_complete_detail: You have finished the entire study
+    memorized: Memorized
+    verses_memorized_html: "<strong>%{count}</strong> of <strong>%{total}</strong> verses memorized (%{pct}%)"
+  speak_js:
+    start: Read page aloud
+    stop: Stop reading
   translation:
     # Shown at the top of every page in a language still awaiting review by a
     # native speaker. Empty here: English is the original.

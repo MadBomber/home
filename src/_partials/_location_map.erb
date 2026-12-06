@@ -44,7 +44,7 @@
   feature    = d.map_feature
   label      = d.map_label || d.title
   label_side = d.map_label_side || "right"
-  alt        = d.map_alt || "Map showing the location of #{label}."
+  alt        = d.map_alt || t("study.map_alt", place: label)
 
   mx = d.map_lat ? px.(d.map_lon) : nil
   my = d.map_lat ? py.(d.map_lat) : nil

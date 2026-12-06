@@ -8,7 +8,7 @@ layout: page
 
 <% if data.connections&.any? %>
 <section class="mv-connections">
-  <h2>Connections This Week</h2>
+  <h2><%= t("study.connections") %></h2>
   <ul>
     <% data.connections.each do |conn| %>
       <li><%= conn %></li>
