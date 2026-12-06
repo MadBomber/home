@@ -127,7 +127,7 @@ def memory_verse_block(week_dir, fm)
   ref = fm['memory_verse']
   return nil if ref.nil? || ref.to_s.strip.empty?
 
-  mv_path = week_dir + 'memory-verse.md'
+  mv_path = week_dir + STUDY.source_name('memory-verse.md')
   verse = translation = nil
   if mv_path.exist?
     mv_fm, = split_frontmatter(mv_path)
@@ -144,8 +144,8 @@ def memory_verse_block(week_dir, fm)
 end
 
 def render_week(week_dir)
-  fm, body = split_frontmatter(week_dir + 'overview.md')
-  assert_translated(week_dir + 'overview.md', body)
+  fm, body = split_frontmatter(week_dir + STUDY.source_name('overview.md'))
+  assert_translated(week_dir + STUDY.source_name('overview.md'), body)
 
   header = ["## #{STUDY.s(:week)} #{fm['week']}. #{fm['title']}"]
   if (mv = memory_verse_block(week_dir, fm))
@@ -159,8 +159,8 @@ def render_week(week_dir)
 end
 
 def render_section(section_dir)
-  fm, body = split_frontmatter(section_dir + 'index.md')
-  assert_translated(section_dir + 'index.md', body)
+  fm, body = split_frontmatter(section_dir + STUDY.source_name('index.md'))
+  assert_translated(section_dir + STUDY.source_name('index.md'), body)
   body = phases_to_sections(em_dashes(deactivate_links(body))).strip
 
   # The "*Weeks N-M*" line and any body H1 are regenerated in the header below.
@@ -204,7 +204,7 @@ def render_title_metadata
 end
 
 def render_intro
-  _fm, body = split_frontmatter(SRC + 'index.md')
+  _fm, body = split_frontmatter(SRC + STUDY.source_name('index.md'))
   body = strip_erb(em_dashes(deactivate_links(body))).strip
   body = body.gsub(/\[([^\]\n]+)\]\(\s*\)/, '\1')
   # These sections point at web-only documents that are not part of the PDF.

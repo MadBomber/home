@@ -88,10 +88,15 @@ class Study
 
   # --- paths ---
 
-  # The English study is the site's own content; a translation mirrors its
-  # tree under translations/<lang>/<slug>/ with the same filenames.
+  # The English study is the site's own content. A published translation sits
+  # beside it in src/<slug>/ as <name>.<lang>.md; one still in progress mirrors
+  # the tree under translations/<lang>/<slug>/ with the English filenames.
   def english_source_dir = REPO + "src/#{slug}"
-  def source_dir         = english? ? english_source_dir : REPO + "translations/#{lang}/#{slug}"
+  def published?         = !english? && (english_source_dir + "index.#{lang}.md").exist?
+  def source_dir         = english? || published? ? english_source_dir : REPO + "translations/#{lang}/#{slug}"
+
+  # The filename to read in source_dir for the English file `name`.
+  def source_name(name)  = published? ? name.sub(/\.md\z/, ".#{lang}.md") : name
 
   def build_dir   = REPO + "build/#{slug}"
   def suffix      = english? ? '' : ".#{lang}"
@@ -123,7 +128,7 @@ class Study
     configured = title_page['title']
     return configured unless configured.nil? || configured.to_s.strip.empty?
 
-    index = source_dir + 'index.md'
+    index = source_dir + source_name('index.md')
     return nil unless index.exist?
 
     fm = index.read[/\A---\n(.*?)\n---\n/m, 1].to_s
