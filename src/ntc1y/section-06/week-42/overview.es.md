@@ -28,19 +28,19 @@ Colosenses nos lleva luego a las dimensiones cósmicas de la cristología. El hi
 
 ## Personajes clave
 
-- **[Pablo](/characters/paul/)** -- Apóstol, escribe desde su encarcelamiento en Roma (c. 60-62 d. C.).
-- **[Evodia y Síntique](/characters/euodia-and-syntyche/)** -- Dos mujeres de la iglesia de Filipos que atraviesan un conflicto.
-- **[Epafras](/characters/epaphras/)** -- Fundador de la iglesia de Colosas, que en ese momento está con Pablo en Roma.
-- **[Tíquico](/characters/tychicus/)** -- Mensajero de Pablo que lleva las cartas a Colosas.
-- **[Onésimo](/characters/philemon-and-onesimus/)** -- Esclavo fugitivo de Colosas que llegó a ser creyente por medio de Pablo.
-- **[Filemón](/characters/philemon-and-onesimus/)** -- Amo de Onésimo, líder cristiano en la iglesia de Colosas.
-- **[Arquipo](/characters/philemon-and-onesimus/)** -- Líder de ministerio en Colosas, posiblemente hijo de Filemón.
+- **[Pablo](/es/characters/paul/)** -- Apóstol, escribe desde su encarcelamiento en Roma (c. 60-62 d. C.).
+- **[Evodia y Síntique](/es/characters/euodia-and-syntyche/)** -- Dos mujeres de la iglesia de Filipos que atraviesan un conflicto.
+- **[Epafras](/es/characters/epaphras/)** -- Fundador de la iglesia de Colosas, que en ese momento está con Pablo en Roma.
+- **[Tíquico](/es/characters/tychicus/)** -- Mensajero de Pablo que lleva las cartas a Colosas.
+- **[Onésimo](/es/characters/philemon-and-onesimus/)** -- Esclavo fugitivo de Colosas que llegó a ser creyente por medio de Pablo.
+- **[Filemón](/es/characters/philemon-and-onesimus/)** -- Amo de Onésimo, líder cristiano en la iglesia de Colosas.
+- **[Arquipo](/es/characters/philemon-and-onesimus/)** -- Líder de ministerio en Colosas, posiblemente hijo de Filemón.
 
 ## Lugares clave
 
-- **[Roma](/locations/rome/)** -- Ubicación de Pablo, bajo arresto domiciliario.
-- **[Filipos](/locations/philippi/)** -- Iglesia en Macedonia, la primera iglesia que Pablo plantó en Europa.
-- **[Colosas](/locations/colossae/)** -- Pequeña ciudad en el valle del Lico (actual Turquía), cerca de Laodicea y Hierápolis.
+- **[Roma](/es/locations/rome/)** -- Ubicación de Pablo, bajo arresto domiciliario.
+- **[Filipos](/es/locations/philippi/)** -- Iglesia en Macedonia, la primera iglesia que Pablo plantó en Europa.
+- **[Colosas](/es/locations/colossae/)** -- Pequeña ciudad en el valle del Lico (actual Turquía), cerca de Laodicea y Hierápolis.
 
 ## Temas clave
 - **Gozo y contentamiento** — No dependen de las circunstancias sino que están arraigados en Cristo

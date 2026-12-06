@@ -29,19 +29,19 @@ Los capítulos iniciales de 1 Corintios (1-4) ponen el fundamento teológico de 
 
 ## Personajes clave
 
-- **[Pablo](/characters/paul/)** -- Apóstol que ministra en Éfeso y escribe a Corinto para abordar las divisiones y la confusión.
-- **[Apolos](/characters/apollos/)** -- Maestro dotado cuya labor en Corinto se convirtió, sin proponérselo, en punto de reunión de facciones.
-- **[Cefas (Pedro)](/characters/peter/)** -- Otra figura en torno a la cual se han formado facciones corintias.
+- **[Pablo](/es/characters/paul/)** -- Apóstol que ministra en Éfeso y escribe a Corinto para abordar las divisiones y la confusión.
+- **[Apolos](/es/characters/apollos/)** -- Maestro dotado cuya labor en Corinto se convirtió, sin proponérselo, en punto de reunión de facciones.
+- **[Cefas (Pedro)](/es/characters/peter/)** -- Otra figura en torno a la cual se han formado facciones corintias.
 - **Los de Cloé** -- Mensajeros de Corinto que informan a Pablo de las divisiones.
 - **Los hijos de Esceva** -- Exorcistas judíos cuyo intento fallido de invocar el nombre de Jesús expone la diferencia entre la fe genuina y la manipulación mágica.
-- **[Demetrio](/characters/demetrius/)** -- Platero de Éfeso que incita un motín para proteger su negocio de templecillos de Artemisa.
+- **[Demetrio](/es/characters/demetrius/)** -- Platero de Éfeso que incita un motín para proteger su negocio de templecillos de Artemisa.
 
 ## Lugares clave
 
-- **[Éfeso](/locations/ephesus/)** -- Importante ciudad de Asia Menor, centro del culto a Artemisa y núcleo de magia y comercio.
-- **[La escuela de Tirano](/locations/ephesus/)** -- Sala de enseñanza donde Pablo enseña a diario durante las horas de más calor.
-- **[El templo de Artemisa](/locations/ephesus/)** -- Una de las Siete Maravillas, centro de la identidad cívica y religiosa de Éfeso.
-- **[Corinto](/locations/corinth/)** -- La iglesia a la que Pablo escribe, ahora plagada de divisiones y confusión moral.
+- **[Éfeso](/es/locations/ephesus/)** -- Importante ciudad de Asia Menor, centro del culto a Artemisa y núcleo de magia y comercio.
+- **[La escuela de Tirano](/es/locations/ephesus/)** -- Sala de enseñanza donde Pablo enseña a diario durante las horas de más calor.
+- **[El templo de Artemisa](/es/locations/ephesus/)** -- Una de las Siete Maravillas, centro de la identidad cívica y religiosa de Éfeso.
+- **[Corinto](/es/locations/corinth/)** -- La iglesia a la que Pablo escribe, ahora plagada de divisiones y confusión moral.
 
 ## Temas clave
 - **El poder del evangelio sobre los poderes de las tinieblas** -- En Éfeso, el evangelio confronta y derrota la magia, la idolatría y las fuerzas demoníacas

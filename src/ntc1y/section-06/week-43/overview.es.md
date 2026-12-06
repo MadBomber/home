@@ -26,15 +26,15 @@ Las Epístolas Pastorales ocupan un lugar único en el corpus paulino. Mientras 
 
 ## Personajes clave
 
-- **[Pablo](/characters/paul/)** -- Apóstol, escribe entre su primer y su segundo encarcelamiento en Roma (~62-67 d. C.).
-- **[Timoteo](/characters/timothy/)** -- "Verdadero hijo en la fe" de Pablo, delegado apostólico en Éfeso, joven líder de madre judía y padre griego.
+- **[Pablo](/es/characters/paul/)** -- Apóstol, escribe entre su primer y su segundo encarcelamiento en Roma (~62-67 d. C.).
+- **[Timoteo](/es/characters/timothy/)** -- "Verdadero hijo en la fe" de Pablo, delegado apostólico en Éfeso, joven líder de madre judía y padre griego.
 - **Himeneo y Alejandro** -- Falsos maestros a quienes Pablo ha "entregado a Satanás" como disciplina.
 - **Los falsos maestros de Éfeso** -- Promueven mitos, genealogías y enseñanzas especulativas.
 
 ## Lugares clave
 
-- **[Éfeso](/locations/ephesus/)** -- Importante ciudad portuaria de Asia Menor, sede del templo de Artemisa, una de las Siete Maravillas del Mundo Antiguo.
-- **[Macedonia](/locations/macedonia/)** -- Donde estaba Pablo cuando escribió a Timoteo (1 Timoteo 1:3).
+- **[Éfeso](/es/locations/ephesus/)** -- Importante ciudad portuaria de Asia Menor, sede del templo de Artemisa, una de las Siete Maravillas del Mundo Antiguo.
+- **[Macedonia](/es/locations/macedonia/)** -- Donde estaba Pablo cuando escribió a Timoteo (1 Timoteo 1:3).
 
 ## Temas clave
 - **Sana doctrina frente a falsa enseñanza** — La enseñanza saludable del evangelio contrastada con mitos, genealogías y teología especulativa

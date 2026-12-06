@@ -11,7 +11,7 @@
   _min_sn  = _all_secs.first || 1
   _max_sn  = _all_secs.last  || _sn
 
-  _sec_url = ->(n) { "/#{_slug}/section-#{'%02d' % n}/" }
+  _sec_url = ->(n) { localized_path("/#{_slug}/section-#{'%02d' % n}/") }
 
   # Always show first + last + current ± 2; ellipsis fills gaps
   _visible = ([_min_sn, _max_sn] + (_sn - 2.._sn + 2).to_a)

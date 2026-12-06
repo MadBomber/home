@@ -28,21 +28,21 @@ Luego pasamos a Hechos 9-10, y el ritmo cambia de la instrucción pastoral a la 
 
 ## Personajes clave
 
-- **[Santiago](/characters/james-brother-of-jesus/)** -- El hermano del Señor, autor de esta carta práctica, pastor de la iglesia de Jerusalén.
-- **[Saulo/Pablo](/characters/paul/)** -- El perseguidor más feroz de la iglesia, transformado por un encuentro con el Cristo resucitado en el camino a Damasco.
-- **[Ananías](/characters/ananias-of-damascus/)** -- Un discípulo de Damasco que vence el temor para entregar a Saulo la comisión de Dios.
-- **[Bernabé](/characters/barnabas/)** -- "Hijo de Consolación", que responde por el Saulo convertido ante la escéptica iglesia de Jerusalén.
-- **[Pedro](/characters/peter/)** -- Apóstol que recibe la visión en la azotea y lleva el evangelio a la casa de Cornelio.
-- **[Cornelio](/characters/cornelius/)** -- Un centurión romano, temeroso de Dios, cuya conversión abre la puerta a la inclusión de los gentiles.
-- **[Job](/characters/job/)** -- Mencionado por Santiago como modelo de paciencia perseverante en el sufrimiento.
-- **[Elías](/characters/elijah/)** -- Mencionado por Santiago como modelo de oración eficaz y ferviente.
+- **[Santiago](/es/characters/james-brother-of-jesus/)** -- El hermano del Señor, autor de esta carta práctica, pastor de la iglesia de Jerusalén.
+- **[Saulo/Pablo](/es/characters/paul/)** -- El perseguidor más feroz de la iglesia, transformado por un encuentro con el Cristo resucitado en el camino a Damasco.
+- **[Ananías](/es/characters/ananias-of-damascus/)** -- Un discípulo de Damasco que vence el temor para entregar a Saulo la comisión de Dios.
+- **[Bernabé](/es/characters/barnabas/)** -- "Hijo de Consolación", que responde por el Saulo convertido ante la escéptica iglesia de Jerusalén.
+- **[Pedro](/es/characters/peter/)** -- Apóstol que recibe la visión en la azotea y lleva el evangelio a la casa de Cornelio.
+- **[Cornelio](/es/characters/cornelius/)** -- Un centurión romano, temeroso de Dios, cuya conversión abre la puerta a la inclusión de los gentiles.
+- **[Job](/es/characters/job/)** -- Mencionado por Santiago como modelo de paciencia perseverante en el sufrimiento.
+- **[Elías](/es/characters/elijah/)** -- Mencionado por Santiago como modelo de oración eficaz y ferviente.
 
 ## Lugares clave
 
-- **[Jerusalén](/locations/jerusalem/)** -- Base de la iglesia primitiva y la comunidad a la que Santiago se dirige.
-- **[Damasco](/locations/damascus/)** -- Donde Saulo se encuentra con Cristo y comienza a predicar en las sinagogas.
-- **[Cesarea](/locations/caesarea/)** -- Capital administrativa romana donde Cornelio está destacado.
-- **[Jope](/locations/joppa/)** -- Donde Pedro recibe la visión del lienzo con animales inmundos.
+- **[Jerusalén](/es/locations/jerusalem/)** -- Base de la iglesia primitiva y la comunidad a la que Santiago se dirige.
+- **[Damasco](/es/locations/damascus/)** -- Donde Saulo se encuentra con Cristo y comienza a predicar en las sinagogas.
+- **[Cesarea](/es/locations/caesarea/)** -- Capital administrativa romana donde Cornelio está destacado.
+- **[Jope](/es/locations/joppa/)** -- Donde Pedro recibe la visión del lienzo con animales inmundos.
 
 ## Temas clave
 - **El poder del habla** — La lengua tiene poder de vida y de muerte; los maestros cargan con mayor responsabilidad

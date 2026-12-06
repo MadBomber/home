@@ -28,24 +28,24 @@ La semana concluye con el primer capítulo de Gálatas, escrito probablemente de
 
 ## Personajes clave
 
-- **[Pedro](/characters/peter/)** -- Defiende su ministerio entre los gentiles ante la iglesia de Jerusalén y más tarde es liberado milagrosamente de la prisión.
-- **[Bernabé](/characters/barnabas/)** -- "Hijo de Consolación", que se convierte en el socio principal del primer viaje misionero.
-- **[Saulo/Pablo](/characters/paul/)** -- Pasa de socio menor a portavoz principal; su sermón en Antioquía de Pisidia establece su marco teológico.
-- **[Herodes Agripa I](/characters/herod-agrippa-i/)** -- Nieto de Herodes el Grande que persigue a la iglesia y muere bajo el juicio divino.
-- **[Jacobo (hijo de Zebedeo)](/characters/james/)** -- El primer apóstol martirizado, muerto a espada por Herodes.
-- **[Juan Marcos](/characters/john-mark/)** -- Acompaña a Bernabé y a Pablo, pero más tarde se retira de la misión.
-- **[Sergio Paulo](/characters/sergius-paulus/)** -- Procónsul romano de Chipre que cree el evangelio.
-- **[Barjesús/Elimas](/characters/elymas/)** -- Mago judío que se opone a Pablo en Chipre.
+- **[Pedro](/es/characters/peter/)** -- Defiende su ministerio entre los gentiles ante la iglesia de Jerusalén y más tarde es liberado milagrosamente de la prisión.
+- **[Bernabé](/es/characters/barnabas/)** -- "Hijo de Consolación", que se convierte en el socio principal del primer viaje misionero.
+- **[Saulo/Pablo](/es/characters/paul/)** -- Pasa de socio menor a portavoz principal; su sermón en Antioquía de Pisidia establece su marco teológico.
+- **[Herodes Agripa I](/es/characters/herod-agrippa-i/)** -- Nieto de Herodes el Grande que persigue a la iglesia y muere bajo el juicio divino.
+- **[Jacobo (hijo de Zebedeo)](/es/characters/james/)** -- El primer apóstol martirizado, muerto a espada por Herodes.
+- **[Juan Marcos](/es/characters/john-mark/)** -- Acompaña a Bernabé y a Pablo, pero más tarde se retira de la misión.
+- **[Sergio Paulo](/es/characters/sergius-paulus/)** -- Procónsul romano de Chipre que cree el evangelio.
+- **[Barjesús/Elimas](/es/characters/elymas/)** -- Mago judío que se opone a Pablo en Chipre.
 
 ## Lugares clave
 
-- **[Antioquía (Siria)](/locations/antioch/)** -- Tercera ciudad más grande del Imperio romano; la primera iglesia predominantemente gentil y base de envío misionero.
-- **[Jerusalén](/locations/jerusalem/)** -- Centro de la iglesia madre judeocristiana.
-- **[Chipre](/locations/cyprus/)** -- Isla del Mediterráneo oriental; tierra natal de Bernabé y primer destino misionero.
-- **[Antioquía de Pisidia](/locations/pisidian-antioch/)** -- Colonia romana en el interior de Asia Menor; lugar del sermón programático de Pablo.
-- **[Iconio](/locations/iconium/)** -- Ciudad de la región de Licaonia/Frigia donde Pablo y Bernabé enfrentaron una oposición feroz.
-- **[Listra](/locations/lystra/)** -- Ciudad de Licaonia donde Pablo fue apedreado y dado por muerto.
-- **[Derbe](/locations/derbe/)** -- Punto más oriental del primer viaje misionero.
+- **[Antioquía (Siria)](/es/locations/antioch/)** -- Tercera ciudad más grande del Imperio romano; la primera iglesia predominantemente gentil y base de envío misionero.
+- **[Jerusalén](/es/locations/jerusalem/)** -- Centro de la iglesia madre judeocristiana.
+- **[Chipre](/es/locations/cyprus/)** -- Isla del Mediterráneo oriental; tierra natal de Bernabé y primer destino misionero.
+- **[Antioquía de Pisidia](/es/locations/pisidian-antioch/)** -- Colonia romana en el interior de Asia Menor; lugar del sermón programático de Pablo.
+- **[Iconio](/es/locations/iconium/)** -- Ciudad de la región de Licaonia/Frigia donde Pablo y Bernabé enfrentaron una oposición feroz.
+- **[Listra](/es/locations/lystra/)** -- Ciudad de Licaonia donde Pablo fue apedreado y dado por muerto.
+- **[Derbe](/es/locations/derbe/)** -- Punto más oriental del primer viaje misionero.
 
 ## Temas clave
 - **La misión a los gentiles autorizada** -- La iniciativa de Dios al traer a los gentiles a la fe sin exigir la conversión al judaísmo

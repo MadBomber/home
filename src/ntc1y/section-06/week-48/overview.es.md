@@ -28,16 +28,16 @@ La transición de Hebreos 13 a 1 Pedro es temáticamente continua. Hebreos cierr
 
 ## Personajes clave
 
-- **[Pedro](/characters/peter/)** -- Apóstol, testigo ocular de Cristo, escribe desde Roma cerca del final de su vida (c. 62-64 d. C.).
-- **[Silvano (Silas)](/characters/silas/)** -- Amanuense (secretario) de Pedro, que ayudó a componer la carta (1 Pedro 5:12).
-- **[Marcos](/characters/john-mark/)** -- Juan Marcos, a quien Pedro llama "mi hijo", probablemente presente en Roma (1 Pedro 5:13).
+- **[Pedro](/es/characters/peter/)** -- Apóstol, testigo ocular de Cristo, escribe desde Roma cerca del final de su vida (c. 62-64 d. C.).
+- **[Silvano (Silas)](/es/characters/silas/)** -- Amanuense (secretario) de Pedro, que ayudó a componer la carta (1 Pedro 5:12).
+- **[Marcos](/es/characters/john-mark/)** -- Juan Marcos, a quien Pedro llama "mi hijo", probablemente presente en Roma (1 Pedro 5:13).
 - **El autor de Hebreos** -- Escritor desconocido que concluye con exhortaciones pastorales y saludos que mencionan a Timoteo.
 
 ## Lugares clave
 
-- **[Roma ("Babilonia")](/locations/rome/)** -- Ubicación de Pedro, la capital imperial cada vez más hostil a los cristianos.
-- **[Asia Menor](/locations/asia-minor/)** -- Las cinco provincias romanas cuyos creyentes dispersos reciben la carta de Pedro.
-- **[Jerusalén](/locations/jerusalem/)** -- La imagen de "fuera del campamento" de Hebreos 13 evoca la crucifixión de Cristo fuera de los muros de la ciudad.
+- **[Roma ("Babilonia")](/es/locations/rome/)** -- Ubicación de Pedro, la capital imperial cada vez más hostil a los cristianos.
+- **[Asia Menor](/es/locations/asia-minor/)** -- Las cinco provincias romanas cuyos creyentes dispersos reciben la carta de Pedro.
+- **[Jerusalén](/es/locations/jerusalem/)** -- La imagen de "fuera del campamento" de Hebreos 13 evoca la crucifixión de Cristo fuera de los muros de la ciudad.
 
 ## Temas clave
 - **Esperanza viva** -- Una esperanza fundada en la resurrección de Cristo, no en las circunstancias terrenales

@@ -28,19 +28,19 @@ Los capítulos finales del libro (21-22) llevan toda la narrativa bíblica a su 
 
 ## Personajes clave
 
-- **[El Cordero](/characters/jesus/)** -- Jesucristo, inmolado y sin embargo de pie, la figura central de Apocalipsis, cuya sangre compró gente de toda tribu, lengua, pueblo y nación.
-- **[El dragón](/characters/satan/)** -- Satanás, la serpiente antigua, arrojado del cielo y en guerra contra la descendencia de la mujer.
-- **[Las dos bestias](/characters/the-two-beasts/)** -- La bestia del mar (poder político/imperial) y la bestia de la tierra (falso profeta/engaño religioso), que juntas forman una parodia impía de la autoridad divina.
+- **[El Cordero](/es/characters/jesus/)** -- Jesucristo, inmolado y sin embargo de pie, la figura central de Apocalipsis, cuya sangre compró gente de toda tribu, lengua, pueblo y nación.
+- **[El dragón](/es/characters/satan/)** -- Satanás, la serpiente antigua, arrojado del cielo y en guerra contra la descendencia de la mujer.
+- **[Las dos bestias](/es/characters/the-two-beasts/)** -- La bestia del mar (poder político/imperial) y la bestia de la tierra (falso profeta/engaño religioso), que juntas forman una parodia impía de la autoridad divina.
 - **Los dos testigos** -- Figuras proféticas que dan testimonio durante la tribulación, modeladas según Moisés y Elías.
 - **La gran multitud** -- Una muchedumbre incontable de toda nación, de pie ante el trono con vestiduras blancas, lavadas en la sangre del Cordero.
-- **[La esposa](/locations/new-jerusalem/)** -- La nueva Jerusalén, la ciudad santa, el pueblo de Dios preparado para la unión eterna con el Cordero.
+- **[La esposa](/es/locations/new-jerusalem/)** -- La nueva Jerusalén, la ciudad santa, el pueblo de Dios preparado para la unión eterna con el Cordero.
 
 ## Lugares clave
 
-- **[La sala del trono del cielo](/locations/heaven/)** -- El centro cósmico del que fluyen todo juicio y toda salvación.
-- **[Babilonia la grande](/locations/babylon-the-great/)** -- La ciudad simbólica que representa a la civilización humana organizada en rebelión contra Dios.
-- **[Armagedón (Har-Magedón)](/locations/armageddon/)** -- El campo de batalla simbólico de la confrontación final.
-- **[La nueva Jerusalén](/locations/new-jerusalem/)** -- La ciudad santa que desciende del cielo, la morada eterna de Dios con Su pueblo.
+- **[La sala del trono del cielo](/es/locations/heaven/)** -- El centro cósmico del que fluyen todo juicio y toda salvación.
+- **[Babilonia la grande](/es/locations/babylon-the-great/)** -- La ciudad simbólica que representa a la civilización humana organizada en rebelión contra Dios.
+- **[Armagedón (Har-Magedón)](/es/locations/armageddon/)** -- El campo de batalla simbólico de la confrontación final.
+- **[La nueva Jerusalén](/es/locations/new-jerusalem/)** -- La ciudad santa que desciende del cielo, la morada eterna de Dios con Su pueblo.
 
 ## Temas clave
 - **La victoria del Cordero** -- El mensaje central de Apocalipsis es que el Cordero inmolado ya ha ganado la victoria decisiva, y todos los juicios y batallas fluyen de Su obra consumada

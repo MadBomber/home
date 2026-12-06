@@ -28,19 +28,19 @@ Es durante esta estancia en Corinto, alrededor del año 50-51 d. C., cuando Pabl
 
 ## Personajes clave
 
-- **[Pablo](/characters/paul/)** -- Apóstol a los gentiles, que ahora planta una iglesia en una de las ciudades más importantes del Imperio romano.
-- **[Aquila y Priscila](/characters/priscilla-and-aquila/)** -- Matrimonio judío, fabricantes de tiendas, expulsados de Roma, que se convierten en estrechos colaboradores de Pablo.
-- **[Silas](/characters/silas/) y [Timoteo](/characters/timothy/)** -- Compañeros de viaje de Pablo que llegan de Macedonia con apoyo y noticias.
+- **[Pablo](/es/characters/paul/)** -- Apóstol a los gentiles, que ahora planta una iglesia en una de las ciudades más importantes del Imperio romano.
+- **[Aquila y Priscila](/es/characters/priscilla-and-aquila/)** -- Matrimonio judío, fabricantes de tiendas, expulsados de Roma, que se convierten en estrechos colaboradores de Pablo.
+- **[Silas](/es/characters/silas/) y [Timoteo](/es/characters/timothy/)** -- Compañeros de viaje de Pablo que llegan de Macedonia con apoyo y noticias.
 - **Crispo** -- Oficial de la sinagoga de Corinto que cree en Cristo.
 - **Ticio Justo** -- Temeroso de Dios cuya casa se convierte en la base de Pablo tras dejar la sinagoga.
-- **[Galión](/characters/gallio/)** -- Procónsul romano de Acaya que desestima las acusaciones de los judíos contra Pablo.
+- **[Galión](/es/characters/gallio/)** -- Procónsul romano de Acaya que desestima las acusaciones de los judíos contra Pablo.
 
 ## Lugares clave
 
-- **[Corinto](/locations/corinth/)** -- Importante ciudad portuaria en el istmo, capital de la Acaya romana.
-- **[La sinagoga de Corinto](/locations/corinth/)** -- Donde Pablo predica al principio cada día de reposo.
-- **[El tribunal de Galión (bema)](/locations/corinth/)** -- La plataforma elevada en el ágora de Corinto donde el procónsul oía los casos.
-- **[Tesalónica](/locations/thessalonica/)** -- La ciudad macedonia a cuya joven iglesia Pablo se dirige por carta.
+- **[Corinto](/es/locations/corinth/)** -- Importante ciudad portuaria en el istmo, capital de la Acaya romana.
+- **[La sinagoga de Corinto](/es/locations/corinth/)** -- Donde Pablo predica al principio cada día de reposo.
+- **[El tribunal de Galión (bema)](/es/locations/corinth/)** -- La plataforma elevada en el ágora de Corinto donde el procónsul oía los casos.
+- **[Tesalónica](/es/locations/thessalonica/)** -- La ciudad macedonia a cuya joven iglesia Pablo se dirige por carta.
 
 ## Temas clave
 - **El evangelio en una ciudad pagana** -- Pablo lleva el mensaje de Cristo a una de las ciudades de mayor diversidad moral y religiosa del imperio

@@ -28,21 +28,21 @@ Los dos últimos capítulos pasan de la teología a la ética. La libertad crist
 
 ## Personajes clave
 
-- **[Pablo](/characters/paul/)** -- Apóstol a los gentiles, que defiende apasionadamente el evangelio de la gracia contra la distorsión legalista.
-- **[Pedro (Cefas)](/characters/peter/)** -- Compañero apóstol que afirmó el evangelio de Pablo pero vaciló bajo la presión social en Antioquía.
-- **[Santiago](/characters/james-brother-of-jesus/)** -- El hermano del Señor, líder de la iglesia de Jerusalén, cuyos emisarios desencadenaron sin querer la crisis de Antioquía.
-- **[Juan](/characters/john/)** -- Una de las tres "columnas" que respaldaron la misión de Pablo a los gentiles.
-- **[Bernabé](/characters/barnabas/)** -- Compañero misionero de Pablo, que fue "arrastrado" por la hipocresía de Pedro en Antioquía.
-- **[Abraham](/characters/abraham/)** -- El patriarca cuya justicia basada en la fe es el principal argumento de Pablo desde el Antiguo Testamento.
-- **[Agar y Sara](/characters/abraham/)** -- Usadas alegóricamente para representar los pactos de la esclavitud y de la libertad.
+- **[Pablo](/es/characters/paul/)** -- Apóstol a los gentiles, que defiende apasionadamente el evangelio de la gracia contra la distorsión legalista.
+- **[Pedro (Cefas)](/es/characters/peter/)** -- Compañero apóstol que afirmó el evangelio de Pablo pero vaciló bajo la presión social en Antioquía.
+- **[Santiago](/es/characters/james-brother-of-jesus/)** -- El hermano del Señor, líder de la iglesia de Jerusalén, cuyos emisarios desencadenaron sin querer la crisis de Antioquía.
+- **[Juan](/es/characters/john/)** -- Una de las tres "columnas" que respaldaron la misión de Pablo a los gentiles.
+- **[Bernabé](/es/characters/barnabas/)** -- Compañero misionero de Pablo, que fue "arrastrado" por la hipocresía de Pedro en Antioquía.
+- **[Abraham](/es/characters/abraham/)** -- El patriarca cuya justicia basada en la fe es el principal argumento de Pablo desde el Antiguo Testamento.
+- **[Agar y Sara](/es/characters/abraham/)** -- Usadas alegóricamente para representar los pactos de la esclavitud y de la libertad.
 
 ## Lugares clave
 
-- **[Jerusalén](/locations/jerusalem/)** -- Lugar de la reunión privada en que el evangelio de Pablo fue afirmado por las columnas apostólicas.
-- **[Antioquía (Siria)](/locations/antioch/)** -- Donde tuvo lugar la confrontación entre Pablo y Pedro por la comunión de mesa.
-- **[Las iglesias de Galacia](/locations/galatia/)** -- Las comunidades del sur de Asia Menor (Antioquía de Pisidia, Iconio, Listra, Derbe) a las que se dirige la carta.
-- **[El monte Sinaí / Arabia](/locations/mount-sinai/)** -- Vinculado alegóricamente al pacto de esclavitud bajo la ley.
-- **[La Jerusalén de arriba](/locations/new-jerusalem/)** -- Vinculada alegóricamente al pacto de libertad por medio de la promesa.
+- **[Jerusalén](/es/locations/jerusalem/)** -- Lugar de la reunión privada en que el evangelio de Pablo fue afirmado por las columnas apostólicas.
+- **[Antioquía (Siria)](/es/locations/antioch/)** -- Donde tuvo lugar la confrontación entre Pablo y Pedro por la comunión de mesa.
+- **[Las iglesias de Galacia](/es/locations/galatia/)** -- Las comunidades del sur de Asia Menor (Antioquía de Pisidia, Iconio, Listra, Derbe) a las que se dirige la carta.
+- **[El monte Sinaí / Arabia](/es/locations/mount-sinai/)** -- Vinculado alegóricamente al pacto de esclavitud bajo la ley.
+- **[La Jerusalén de arriba](/es/locations/new-jerusalem/)** -- Vinculada alegóricamente al pacto de libertad por medio de la promesa.
 
 ## Temas clave
 - **La justificación solo por la fe** -- La justicia ante Dios viene por confiar en Cristo, no por observar la ley mosaica

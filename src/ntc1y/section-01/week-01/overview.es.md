@@ -28,22 +28,22 @@ Mateo añade su propia perspectiva esencial, trazando el linaje de Jesús a trav
 
 ## Personajes clave
 
-- **[El Verbo (Logos)](/characters/jesus/)** -- La segunda persona preexistente de la Trinidad, el agente de toda la creación, que se hace carne en Jesús de Nazaret.
-- **[Juan el Bautista](/characters/john-the-baptist/)** -- Presentado en el prólogo de Juan como testigo de la luz; la historia de su nacimiento se relata en Lucas 1.
-- **[Zacarías](/characters/zechariah/)** -- Un sacerdote anciano de la clase de Abías, esposo de Isabel, padre de Juan el Bautista.
-- **[Isabel](/characters/elizabeth/)** -- Una descendiente de Aarón, estéril en su vejez, que concibe milagrosamente a Juan el Bautista.
-- **[María](/characters/mary/)** -- Una joven virgen de Nazaret, desposada con José, escogida para dar a luz al Mesías.
-- **[José](/characters/joseph/)** -- Un hombre justo de la casa de David, que obedece el mandato de Dios de tomar a María como esposa.
-- **[Gabriel](/characters/gabriel/)** -- El ángel que entrega los anuncios de Dios tanto a Zacarías como a María.
-- **[Los pastores](/characters/shepherds/)** -- Los primeros en recibir la noticia del nacimiento de Jesús, que representan a los humildes y marginados.
+- **[El Verbo (Logos)](/es/characters/jesus/)** -- La segunda persona preexistente de la Trinidad, el agente de toda la creación, que se hace carne en Jesús de Nazaret.
+- **[Juan el Bautista](/es/characters/john-the-baptist/)** -- Presentado en el prólogo de Juan como testigo de la luz; la historia de su nacimiento se relata en Lucas 1.
+- **[Zacarías](/es/characters/zechariah/)** -- Un sacerdote anciano de la clase de Abías, esposo de Isabel, padre de Juan el Bautista.
+- **[Isabel](/es/characters/elizabeth/)** -- Una descendiente de Aarón, estéril en su vejez, que concibe milagrosamente a Juan el Bautista.
+- **[María](/es/characters/mary/)** -- Una joven virgen de Nazaret, desposada con José, escogida para dar a luz al Mesías.
+- **[José](/es/characters/joseph/)** -- Un hombre justo de la casa de David, que obedece el mandato de Dios de tomar a María como esposa.
+- **[Gabriel](/es/characters/gabriel/)** -- El ángel que entrega los anuncios de Dios tanto a Zacarías como a María.
+- **[Los pastores](/es/characters/shepherds/)** -- Los primeros en recibir la noticia del nacimiento de Jesús, que representan a los humildes y marginados.
 
 ## Lugares clave
 
-- **[El cielo / La eternidad](/locations/heaven/)** -- Donde comienza el prólogo de Juan, antes de que existieran el tiempo y el espacio.
-- **[El templo de Jerusalén](/locations/temple-jerusalem/)** -- Donde Zacarías recibe el anuncio angélico mientras sirve en el altar del incienso.
-- **[Nazaret](/locations/nazareth/)** -- El pequeño pueblo de Galilea donde vive María y donde recibe la visita de Gabriel.
-- **[La región montañosa de Judea](/locations/hill-country-judea/)** -- Donde vive Isabel y adonde María va de visita, lo que da lugar al Magníficat.
-- **[Belén](/locations/bethlehem/)** -- La ciudad de David, donde Jesús nace en cumplimiento de Miqueas 5:2.
+- **[El cielo / La eternidad](/es/locations/heaven/)** -- Donde comienza el prólogo de Juan, antes de que existieran el tiempo y el espacio.
+- **[El templo de Jerusalén](/es/locations/temple-jerusalem/)** -- Donde Zacarías recibe el anuncio angélico mientras sirve en el altar del incienso.
+- **[Nazaret](/es/locations/nazareth/)** -- El pequeño pueblo de Galilea donde vive María y donde recibe la visita de Gabriel.
+- **[La región montañosa de Judea](/es/locations/hill-country-judea/)** -- Donde vive Isabel y adonde María va de visita, lo que da lugar al Magníficat.
+- **[Belén](/es/locations/bethlehem/)** -- La ciudad de David, donde Jesús nace en cumplimiento de Miqueas 5:2.
 
 ## Temas clave
 

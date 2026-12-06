@@ -31,16 +31,16 @@ El capítulo 7 trae resolución emocional. La tristeza conforme a la voluntad de
 
 ## Personajes clave
 
-- **[Pablo](/characters/paul/)** -- Apóstol que escribe con cruda vulnerabilidad, defendiendo su ministerio a través del lente de la debilidad.
-- **[Tito](/characters/titus/)** -- Delegado de confianza de Pablo que llevó la carta de lágrimas a Corinto y regresó con buenas noticias.
+- **[Pablo](/es/characters/paul/)** -- Apóstol que escribe con cruda vulnerabilidad, defendiendo su ministerio a través del lente de la debilidad.
+- **[Tito](/es/characters/titus/)** -- Delegado de confianza de Pablo que llevó la carta de lágrimas a Corinto y regresó con buenas noticias.
 - **Los "más eminentes apóstoles"** -- Falsos maestros que desafiaron la autoridad de Pablo e impresionaron a los corintios con una retórica pulida.
 - **Las iglesias de Macedonia** -- Congregaciones empobrecidas (Filipos, Tesalónica, Berea) cuya generosidad avergonzó a la más rica Corinto.
 
 ## Lugares clave
 
-- **[Corinto](/locations/corinth/)** -- Rica y cosmopolita ciudad portuaria; la atribulada iglesia a la que Pablo se dirige.
-- **[Macedonia](/locations/macedonia/)** -- Provincia del norte (actual Grecia) donde Pablo esperó a Tito y donde se encontraban las iglesias generosas.
-- **[Troas](/locations/troas/)** -- Ciudad costera donde Pablo había esperado encontrarse con Tito, pero no pudo descansar (2:12-13).
+- **[Corinto](/es/locations/corinth/)** -- Rica y cosmopolita ciudad portuaria; la atribulada iglesia a la que Pablo se dirige.
+- **[Macedonia](/es/locations/macedonia/)** -- Provincia del norte (actual Grecia) donde Pablo esperó a Tito y donde se encontraban las iglesias generosas.
+- **[Troas](/es/locations/troas/)** -- Ciudad costera donde Pablo había esperado encontrarse con Tito, pero no pudo descansar (2:12-13).
 
 ## Temas clave
 - **Poder en la debilidad** -- La fuerza de Dios se muestra con mayor claridad a través de la fragilidad y el sufrimiento humanos

@@ -28,18 +28,18 @@ Estos cinco capítulos no son mera teología académica. Son un ruego pastoral. 
 
 ## Personajes clave
 
-- **[Jesús](/characters/jesus/)** -- Mayor que Moisés, mayor que Josué, sumo sacerdote según el orden de Melquisedec, fuente de eterna salvación.
-- **[Moisés](/characters/moses/)** -- El siervo fiel en la casa de Dios, superado por el Hijo que construyó la casa.
+- **[Jesús](/es/characters/jesus/)** -- Mayor que Moisés, mayor que Josué, sumo sacerdote según el orden de Melquisedec, fuente de eterna salvación.
+- **[Moisés](/es/characters/moses/)** -- El siervo fiel en la casa de Dios, superado por el Hijo que construyó la casa.
 - **Josué** -- El sucesor de Moisés que condujo a Israel a Canaán pero no pudo proveer el verdadero reposo.
-- **[Aarón](/characters/moses/)** -- El primer sumo sacerdote levítico, representante del sacerdocio que Jesús reemplaza.
-- **[Melquisedec](/characters/melchizedek/)** -- El misterioso rey-sacerdote de Salem de Génesis 14, prototipo del sacerdocio eterno de Cristo.
-- **[Abraham](/characters/abraham/)** -- El patriarca que recibió el juramento de Dios y pagó diezmos a Melquisedec.
+- **[Aarón](/es/characters/moses/)** -- El primer sumo sacerdote levítico, representante del sacerdocio que Jesús reemplaza.
+- **[Melquisedec](/es/characters/melchizedek/)** -- El misterioso rey-sacerdote de Salem de Génesis 14, prototipo del sacerdocio eterno de Cristo.
+- **[Abraham](/es/characters/abraham/)** -- El patriarca que recibió el juramento de Dios y pagó diezmos a Melquisedec.
 
 ## Lugares clave
 
-- **[El desierto](/locations/mount-sinai/)** -- Los cuarenta años de peregrinación de Israel, usados como advertencia contra la incredulidad.
-- **[Canaán](/locations/canaan/)** -- La tierra prometida que resultó ser solo una sombra del verdadero reposo que Dios ofrece.
-- **[Salem](/locations/jerusalem/)** -- Nombre antiguo de Jerusalén, donde Melquisedec sirvió como rey y sacerdote a la vez.
+- **[El desierto](/es/locations/mount-sinai/)** -- Los cuarenta años de peregrinación de Israel, usados como advertencia contra la incredulidad.
+- **[Canaán](/es/locations/canaan/)** -- La tierra prometida que resultó ser solo una sombra del verdadero reposo que Dios ofrece.
+- **[Salem](/es/locations/jerusalem/)** -- Nombre antiguo de Jerusalén, donde Melquisedec sirvió como rey y sacerdote a la vez.
 
 ## Temas clave
 - **Mayor que Moisés** -- Jesús supera a la figura más grande del antiguo pacto como el constructor supera al edificio

@@ -28,24 +28,24 @@ Juntos, estos dos relatos forman un cuadro compuesto que quita el aliento. Vemos
 
 ## Personajes clave
 
-- **[Jesús](/characters/jesus/)** -- El Hijo de Dios sin pecado que se somete voluntariamente al arresto, a juicios injustos y a la crucifixión, cumpliendo el plan de redención del Padre mientras demuestra una serenidad soberana y una misericordia sin límites.
-- **[Pedro](/characters/peter/)** -- El más vocal de los discípulos, que sigue a Jesús hasta el patio del sumo sacerdote solo para negarlo tres veces, exactamente como Jesús lo predijo.
-- **[Poncio Pilato](/characters/pilate/)** -- El gobernador romano que no halla culpa en Jesús, pero carece del valor moral para liberarlo, y elige la conveniencia política por encima de la justicia.
-- **[Herodes Antipas](/characters/herod-antipas/)** -- El tetrarca de Galilea que trata a Jesús como entretenimiento, con la esperanza de ver un milagro, y luego se burla de Él y lo devuelve a Pilato.
-- **[Barrabás](/characters/barabbas/)** -- Un insurrecto y asesino liberado en lugar de Jesús, una imagen viviente de la expiación sustitutoria.
-- **[Simón de Cirene](/characters/simon-of-cyrene/)** -- Obligado por los soldados romanos a cargar la cruz de Jesús, un testigo reclutado a la fuerza en el relato de la Pasión.
-- **[José de Arimatea](/characters/joseph-of-arimathea/)** -- Un miembro acaudalado del Sanedrín que pide el cuerpo de Jesús y ofrece su propia tumba nueva para la sepultura.
-- **[Nicodemo](/characters/nicodemus/)** -- Mencionado en el relato de Juan, trae unas setenta y cinco libras de especias para la sepultura, y por fin sale de las sombras para honrar a Jesús públicamente.
-- **[María, madre de Jesús](/characters/mary/)** -- De pie al pie de la cruz en el relato de Juan, confiada por Jesús al cuidado del discípulo amado.
+- **[Jesús](/es/characters/jesus/)** -- El Hijo de Dios sin pecado que se somete voluntariamente al arresto, a juicios injustos y a la crucifixión, cumpliendo el plan de redención del Padre mientras demuestra una serenidad soberana y una misericordia sin límites.
+- **[Pedro](/es/characters/peter/)** -- El más vocal de los discípulos, que sigue a Jesús hasta el patio del sumo sacerdote solo para negarlo tres veces, exactamente como Jesús lo predijo.
+- **[Poncio Pilato](/es/characters/pilate/)** -- El gobernador romano que no halla culpa en Jesús, pero carece del valor moral para liberarlo, y elige la conveniencia política por encima de la justicia.
+- **[Herodes Antipas](/es/characters/herod-antipas/)** -- El tetrarca de Galilea que trata a Jesús como entretenimiento, con la esperanza de ver un milagro, y luego se burla de Él y lo devuelve a Pilato.
+- **[Barrabás](/es/characters/barabbas/)** -- Un insurrecto y asesino liberado en lugar de Jesús, una imagen viviente de la expiación sustitutoria.
+- **[Simón de Cirene](/es/characters/simon-of-cyrene/)** -- Obligado por los soldados romanos a cargar la cruz de Jesús, un testigo reclutado a la fuerza en el relato de la Pasión.
+- **[José de Arimatea](/es/characters/joseph-of-arimathea/)** -- Un miembro acaudalado del Sanedrín que pide el cuerpo de Jesús y ofrece su propia tumba nueva para la sepultura.
+- **[Nicodemo](/es/characters/nicodemus/)** -- Mencionado en el relato de Juan, trae unas setenta y cinco libras de especias para la sepultura, y por fin sale de las sombras para honrar a Jesús públicamente.
+- **[María, madre de Jesús](/es/characters/mary/)** -- De pie al pie de la cruz en el relato de Juan, confiada por Jesús al cuidado del discípulo amado.
 
 ## Lugares clave
 
-- **[Getsemaní / monte de los Olivos](/locations/gethsemane/)** -- El olivar al este de Jerusalén donde Jesús ora en agonía y es arrestado; el nombre significa "prensa de aceite".
-- **[La casa del sumo sacerdote](/locations/high-priests-house/)** -- Donde Jesús enfrenta la audiencia preliminar del Sanedrín y Pedro lo niega en el patio de abajo.
-- **[El pretorio de Pilato](/locations/praetorium/)** -- El cuartel general del gobernador romano en Jerusalén, probablemente el antiguo palacio de Herodes el Grande, donde Jesús es juzgado y sentenciado.
-- **[El palacio de Herodes](/locations/praetorium/)** -- Donde Herodes Antipas interroga a Jesús durante la semana de la Pascua.
-- **[Gólgota / Calvario](/locations/golgotha/)** -- "El Lugar de la Calavera", fuera de las murallas de la ciudad, donde Jesús es crucificado entre dos criminales.
-- **[La tumba del huerto](/locations/garden-tomb/)** -- La tumba nueva perteneciente a José de Arimatea, excavada en la roca, donde el cuerpo de Jesús es puesto antes del día de reposo.
+- **[Getsemaní / monte de los Olivos](/es/locations/gethsemane/)** -- El olivar al este de Jerusalén donde Jesús ora en agonía y es arrestado; el nombre significa "prensa de aceite".
+- **[La casa del sumo sacerdote](/es/locations/high-priests-house/)** -- Donde Jesús enfrenta la audiencia preliminar del Sanedrín y Pedro lo niega en el patio de abajo.
+- **[El pretorio de Pilato](/es/locations/praetorium/)** -- El cuartel general del gobernador romano en Jerusalén, probablemente el antiguo palacio de Herodes el Grande, donde Jesús es juzgado y sentenciado.
+- **[El palacio de Herodes](/es/locations/praetorium/)** -- Donde Herodes Antipas interroga a Jesús durante la semana de la Pascua.
+- **[Gólgota / Calvario](/es/locations/golgotha/)** -- "El Lugar de la Calavera", fuera de las murallas de la ciudad, donde Jesús es crucificado entre dos criminales.
+- **[La tumba del huerto](/es/locations/garden-tomb/)** -- La tumba nueva perteneciente a José de Arimatea, excavada en la roca, donde el cuerpo de Jesús es puesto antes del día de reposo.
 
 ## Temas clave
 

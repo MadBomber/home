@@ -27,16 +27,16 @@ Los capítulos 12-14 traducen entonces la teología de Pablo en una ética integ
 
 ## Personajes clave
 
-- **[Pablo](/characters/paul/)** -- Apóstol cuyo anhelo de corazón es la salvación de Israel, y que ahora expone también la visión ética del evangelio.
+- **[Pablo](/es/characters/paul/)** -- Apóstol cuyo anhelo de corazón es la salvación de Israel, y que ahora expone también la visión ética del evangelio.
 - **Israel** -- El pueblo del pacto que ha tropezado con Cristo, pero al que Dios no ha abandonado.
 - **El remanente** -- Los creyentes judíos que, como Pablo, han abrazado a Cristo y demuestran que las promesas de Dios no han fallado.
-- **[Elías](/characters/elijah/)** -- Profeta que se desesperó creyendo estar solo, a quien Dios reveló los siete mil fieles.
+- **[Elías](/es/characters/elijah/)** -- Profeta que se desesperó creyendo estar solo, a quien Dios reveló los siete mil fieles.
 - **Los "fuertes" y los "débiles"** -- Creyentes de Roma que difieren sobre comidas y días santos, representando las sensibilidades judía y gentil.
 
 ## Lugares clave
 
-- **[Roma](/locations/rome/)** -- La capital multiétnica del imperio, sede de una iglesia compuesta por creyentes tanto judíos como gentiles.
-- **[El olivo](/locations/olive-tree/)** -- La imagen metafórica de Pablo para el pueblo de Dios, arraigado en los patriarcas, con ramas tanto naturales como injertadas.
+- **[Roma](/es/locations/rome/)** -- La capital multiétnica del imperio, sede de una iglesia compuesta por creyentes tanto judíos como gentiles.
+- **[El olivo](/es/locations/olive-tree/)** -- La imagen metafórica de Pablo para el pueblo de Dios, arraigado en los patriarcas, con ramas tanto naturales como injertadas.
 
 ## Temas clave
 - **El tropiezo de Israel y su salvación futura** -- Israel rechazó el evangelio al buscar la justicia por la ley, pero Dios no ha rechazado a Su pueblo; se promete una futura reunión

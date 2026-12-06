@@ -28,18 +28,18 @@ La yuxtaposición es deliberada. Juan nos muestra a Jesús confrontando la hipoc
 
 ## Personajes clave
 
-- **[Jesús](/characters/jesus/)** -- Enseña públicamente en Jerusalén durante la fiesta de los Tabernáculos, haciendo afirmaciones explosivas sobre Su identidad a la vez que revela la compasión sin límites de Dios por medio de parábolas.
-- **[Los fariseos](/characters/pharisees/)** -- Cada vez más hostiles a Jesús, intentan atraparlo con la mujer sorprendida en adulterio y desafían Sus pretensiones de autoridad divina.
-- **[La mujer sorprendida en adulterio](/characters/woman-caught-in-adultery/)** -- Llevada ante Jesús como caso de prueba, se convierte en una ilustración viva de la gracia que triunfa sobre la condenación.
-- **[El hijo pródigo](/characters/prodigal-son/)** -- El hijo menor de la parábola más famosa de Jesús, que derrocha su herencia pero es recibido en casa por el amor extravagante de su padre.
-- **[El hermano mayor](/characters/prodigal-son/)** -- Representa a los que se creen justos y resienten la gracia que Dios extiende a los pecadores; un espejo puesto frente a los fariseos.
+- **[Jesús](/es/characters/jesus/)** -- Enseña públicamente en Jerusalén durante la fiesta de los Tabernáculos, haciendo afirmaciones explosivas sobre Su identidad a la vez que revela la compasión sin límites de Dios por medio de parábolas.
+- **[Los fariseos](/es/characters/pharisees/)** -- Cada vez más hostiles a Jesús, intentan atraparlo con la mujer sorprendida en adulterio y desafían Sus pretensiones de autoridad divina.
+- **[La mujer sorprendida en adulterio](/es/characters/woman-caught-in-adultery/)** -- Llevada ante Jesús como caso de prueba, se convierte en una ilustración viva de la gracia que triunfa sobre la condenación.
+- **[El hijo pródigo](/es/characters/prodigal-son/)** -- El hijo menor de la parábola más famosa de Jesús, que derrocha su herencia pero es recibido en casa por el amor extravagante de su padre.
+- **[El hermano mayor](/es/characters/prodigal-son/)** -- Representa a los que se creen justos y resienten la gracia que Dios extiende a los pecadores; un espejo puesto frente a los fariseos.
 - **Las multitudes** -- Divididas en cuanto a la identidad de Jesús: algunos creen y otros quieren que lo arresten.
 
 ## Lugares clave
 
-- **[Jerusalén / Los atrios del templo](/locations/temple-jerusalem/)** -- Donde Jesús enseña públicamente durante la fiesta de los Tabernáculos, haciendo Sus grandes afirmaciones en el foro más público de Israel.
-- **[El estanque de Siloé](/locations/pool-of-siloam/)** -- Vinculado a la ceremonia del derramamiento del agua en los Tabernáculos, es el trasfondo del ofrecimiento de agua viva que hace Jesús.
-- **[El camino a Jerusalén](/locations/jerusalem/)** -- El extenso relato del viaje en Lucas sitúa gran parte de la enseñanza de Jesús en el contexto de este recorrido.
+- **[Jerusalén / Los atrios del templo](/es/locations/temple-jerusalem/)** -- Donde Jesús enseña públicamente durante la fiesta de los Tabernáculos, haciendo Sus grandes afirmaciones en el foro más público de Israel.
+- **[El estanque de Siloé](/es/locations/pool-of-siloam/)** -- Vinculado a la ceremonia del derramamiento del agua en los Tabernáculos, es el trasfondo del ofrecimiento de agua viva que hace Jesús.
+- **[El camino a Jerusalén](/es/locations/jerusalem/)** -- El extenso relato del viaje en Lucas sitúa gran parte de la enseñanza de Jesús en el contexto de este recorrido.
 
 ## Temas clave
 

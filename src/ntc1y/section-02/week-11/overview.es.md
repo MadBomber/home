@@ -28,20 +28,20 @@ Lo que emerge a lo largo de estas lecturas es el retrato de una comunidad comple
 
 ## Personajes clave
 
-- **[Jesús](/characters/jesus/)** -- El maestro que encarna la ética del reino que proclama.
-- **[Los Doce](/characters/the-twelve/)** -- Enviados con autoridad y, sin embargo, todavía discutiendo sobre rango y grandeza.
+- **[Jesús](/es/characters/jesus/)** -- El maestro que encarna la ética del reino que proclama.
+- **[Los Doce](/es/characters/the-twelve/)** -- Enviados con autoridad y, sin embargo, todavía discutiendo sobre rango y grandeza.
 - **Los Setenta y Dos** -- Un círculo más amplio de discípulos enviados delante de Jesús, que regresan con gozo.
-- **[El buen samaritano](/characters/good-samaritan/)** -- Un forastero que cumple la ley del amor mientras los religiosos de adentro pasan de largo.
-- **[María y Marta](/characters/mary-and-martha/)** -- Dos hermanas que representan la devoción contemplativa y el servicio activo.
-- **[El rico insensato](/characters/rich-fool/)** -- Un hombre cuya abundante cosecha no pudo añadir una sola hora a su vida.
-- **[El siervo despiadado](/characters/unmerciful-servant/)** -- Un deudor a quien se le perdonó todo y que se niega a perdonar nada.
+- **[El buen samaritano](/es/characters/good-samaritan/)** -- Un forastero que cumple la ley del amor mientras los religiosos de adentro pasan de largo.
+- **[María y Marta](/es/characters/mary-and-martha/)** -- Dos hermanas que representan la devoción contemplativa y el servicio activo.
+- **[El rico insensato](/es/characters/rich-fool/)** -- Un hombre cuya abundante cosecha no pudo añadir una sola hora a su vida.
+- **[El siervo despiadado](/es/characters/unmerciful-servant/)** -- Un deudor a quien se le perdonó todo y que se niega a perdonar nada.
 
 ## Lugares clave
 
-- **[Cafarnaúm](/locations/capernaum/)** -- Escenario del discurso sobre la grandeza y el perdón en Mateo 18.
-- **[El camino de Jerusalén a Jericó](/locations/jericho/)** -- El peligroso descenso donde se sitúa la parábola del buen samaritano.
-- **[Betania](/locations/bethany/)** -- La aldea de María y Marta, cerca de Jerusalén.
-- **[Los pueblos de Galilea y más allá](/locations/galilee/)** -- El territorio misionero en expansión de los Doce y los Setenta y Dos.
+- **[Cafarnaúm](/es/locations/capernaum/)** -- Escenario del discurso sobre la grandeza y el perdón en Mateo 18.
+- **[El camino de Jerusalén a Jericó](/es/locations/jericho/)** -- El peligroso descenso donde se sitúa la parábola del buen samaritano.
+- **[Betania](/es/locations/bethany/)** -- La aldea de María y Marta, cerca de Jerusalén.
+- **[Los pueblos de Galilea y más allá](/es/locations/galilee/)** -- El territorio misionero en expansión de los Doce y los Setenta y Dos.
 
 ## Temas clave
 - **Humildad y actitud de niño** -- La grandeza del reino se mide por la pequeñez y la dependencia, no por el poder ni el estatus

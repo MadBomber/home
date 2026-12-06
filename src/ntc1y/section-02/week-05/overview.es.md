@@ -28,16 +28,16 @@ Lo que une estas lecturas es el tema de la autoridad. En Marcos 3, Jesús demues
 
 ## Personajes clave
 
-- **[Los doce apóstoles](/characters/the-twelve/)** -- Designados formalmente por Jesús en Marcos 3: Simón Pedro, Jacobo hijo de Zebedeo, Juan hijo de Zebedeo, Andrés, Felipe, Bartolomé, Mateo, Tomás, Jacobo hijo de Alfeo, Tadeo, Simón el Zelote y Judas Iscariote.
+- **[Los doce apóstoles](/es/characters/the-twelve/)** -- Designados formalmente por Jesús en Marcos 3: Simón Pedro, Jacobo hijo de Zebedeo, Juan hijo de Zebedeo, Andrés, Felipe, Bartolomé, Mateo, Tomás, Jacobo hijo de Alfeo, Tadeo, Simón el Zelote y Judas Iscariote.
 - **Las multitudes** -- Grandes concentraciones de gente de Galilea, Judea, Jerusalén, Idumea, del otro lado del Jordán y de la región de Tiro y Sidón que vienen a oír la enseñanza de Jesús y a ser sanados.
-- **[Los escribas y fariseos](/characters/pharisees/)** -- Líderes religiosos que acusan a Jesús de expulsar demonios por el poder de Beelzebú, representando la creciente oposición a Su ministerio.
-- **[La familia de Jesús](/characters/family-of-jesus/)** -- Su madre y Sus hermanos, que vienen a buscarlo, lo que provoca Su redefinición de la familia en torno a la obediencia a la voluntad de Dios.
+- **[Los escribas y fariseos](/es/characters/pharisees/)** -- Líderes religiosos que acusan a Jesús de expulsar demonios por el poder de Beelzebú, representando la creciente oposición a Su ministerio.
+- **[La familia de Jesús](/es/characters/family-of-jesus/)** -- Su madre y Sus hermanos, que vienen a buscarlo, lo que provoca Su redefinición de la familia en torno a la obediencia a la voluntad de Dios.
 
 ## Lugares clave
 
-- **[El monte de las Bienaventuranzas](/locations/mount-of-beatitudes/)** -- El sitio tradicional del Sermón del Monte, una ladera sobre la orilla norte del mar de Galilea.
-- **[La región del mar de Galilea](/locations/sea-of-galilee/)** -- El área más amplia alrededor del lago donde Jesús desarrolló gran parte de Su ministerio en Galilea, desplazándose entre los pueblos y el campo abierto.
-- **[Cafarnaúm](/locations/capernaum/)** -- La base de operaciones adoptada por Jesús durante el ministerio en Galilea, una aldea de pescadores en la orilla noroeste del mar de Galilea.
+- **[El monte de las Bienaventuranzas](/es/locations/mount-of-beatitudes/)** -- El sitio tradicional del Sermón del Monte, una ladera sobre la orilla norte del mar de Galilea.
+- **[La región del mar de Galilea](/es/locations/sea-of-galilee/)** -- El área más amplia alrededor del lago donde Jesús desarrolló gran parte de Su ministerio en Galilea, desplazándose entre los pueblos y el campo abierto.
+- **[Cafarnaúm](/es/locations/capernaum/)** -- La base de operaciones adoptada por Jesús durante el ministerio en Galilea, una aldea de pescadores en la orilla noroeste del mar de Galilea.
 
 ## Temas clave
 

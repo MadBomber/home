@@ -29,16 +29,16 @@ El capítulo 4 gira entonces sobre una sola palabra: "por tanto". Todo lo que si
 
 ## Personajes clave
 
-- **[Pablo](/characters/paul/)** -- Apóstol y prisionero, que predica el reino desde una casa alquilada en Roma y escribe su carta más sublime.
+- **[Pablo](/es/characters/paul/)** -- Apóstol y prisionero, que predica el reino desde una casa alquilada en Roma y escribe su carta más sublime.
 - **Los líderes judíos en Roma** -- Los que acuden a escuchar el mensaje de Pablo; algunos creen y otros se niegan.
-- **[Lucas](/characters/luke/)** -- Compañero de viaje de Pablo y narrador de Hechos, presente durante toda la estancia en Malta y la llegada a Roma.
+- **[Lucas](/es/characters/luke/)** -- Compañero de viaje de Pablo y narrador de Hechos, presente durante toda la estancia en Malta y la llegada a Roma.
 - **La iglesia de Éfeso** -- La comunidad (o comunidades) a la que Pablo escribe; posiblemente una carta circular para varias iglesias.
 
 ## Lugares clave
 
-- **[Malta](/locations/malta/)** -- La isla donde encalló el barco de Pablo, donde lo mordió una víbora y donde sanó a los enfermos.
-- **[Roma](/locations/rome/)** -- La capital del imperio, el destino de Pablo desde Hechos 19:21, adonde finalmente llega como prisionero.
-- **[Éfeso](/locations/ephesus/)** -- La ciudad de Asia Menor donde Pablo pasó tres años, aunque Efesios pudo haber sido una carta circular.
+- **[Malta](/es/locations/malta/)** -- La isla donde encalló el barco de Pablo, donde lo mordió una víbora y donde sanó a los enfermos.
+- **[Roma](/es/locations/rome/)** -- La capital del imperio, el destino de Pablo desde Hechos 19:21, adonde finalmente llega como prisionero.
+- **[Éfeso](/es/locations/ephesus/)** -- La ciudad de Asia Menor donde Pablo pasó tres años, aunque Efesios pudo haber sido una carta circular.
 
 ## Temas clave
 - **El evangelio imparable** -- Hechos termina con Pablo predicando "sin estorbo" en el corazón del imperio; las cadenas no pueden silenciar la palabra

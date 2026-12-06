@@ -27,20 +27,20 @@ Luego viene el mar. El relato de Lucas del viaje a Roma en Hechos 27 es la descr
 
 ## Personajes clave
 
-- **[Pablo](/characters/paul/)** -- Apóstol y ciudadano romano, que navega por el sistema legal con brillantez teológica y una confianza inquebrantable en la promesa de Dios.
-- **[Claudio Lisias](/characters/claudius-lysias/)** -- Tribuno romano en Jerusalén que rescata a Pablo y lo traslada a Cesarea.
-- **[Félix](/characters/felix/)** -- Gobernador romano de Judea (52-59 d. C.), notoriamente corrupto, que mantuvo preso a Pablo con la esperanza de recibir un soborno.
-- **[Festo](/characters/festus/)** -- Sucesor de Félix, que heredó el caso de Pablo y quedó desconcertado ante los cargos teológicos.
-- **[El rey Agripa II](/characters/agrippa-ii/)** -- El último de la dinastía herodiana, conocedor de la ley judía, que escuchó la defensa de Pablo.
-- **[Berenice](/characters/agrippa-ii/)** -- Hermana de Agripa, presente en la audiencia, una figura de considerable influencia política.
-- **[Julio](/characters/julius/)** -- El centurión romano de la cohorte Augusta que trató a Pablo con bondad durante el viaje.
+- **[Pablo](/es/characters/paul/)** -- Apóstol y ciudadano romano, que navega por el sistema legal con brillantez teológica y una confianza inquebrantable en la promesa de Dios.
+- **[Claudio Lisias](/es/characters/claudius-lysias/)** -- Tribuno romano en Jerusalén que rescata a Pablo y lo traslada a Cesarea.
+- **[Félix](/es/characters/felix/)** -- Gobernador romano de Judea (52-59 d. C.), notoriamente corrupto, que mantuvo preso a Pablo con la esperanza de recibir un soborno.
+- **[Festo](/es/characters/festus/)** -- Sucesor de Félix, que heredó el caso de Pablo y quedó desconcertado ante los cargos teológicos.
+- **[El rey Agripa II](/es/characters/agrippa-ii/)** -- El último de la dinastía herodiana, conocedor de la ley judía, que escuchó la defensa de Pablo.
+- **[Berenice](/es/characters/agrippa-ii/)** -- Hermana de Agripa, presente en la audiencia, una figura de considerable influencia política.
+- **[Julio](/es/characters/julius/)** -- El centurión romano de la cohorte Augusta que trató a Pablo con bondad durante el viaje.
 
 ## Lugares clave
 
-- **[Jerusalén](/locations/jerusalem/)** -- La fortaleza Antonia donde Pablo está detenido; el escenario del complot de asesinato.
-- **[Cesarea Marítima](/locations/caesarea/)** -- La capital administrativa romana de Judea, donde Pablo está preso durante dos años.
-- **[El mar Mediterráneo](/locations/mediterranean-sea/)** -- El escenario del dramático viaje, la tormenta y el naufragio.
-- **[Malta (Melita)](/locations/malta/)** -- La isla donde el barco encalla y los sobrevivientes pasan el invierno.
+- **[Jerusalén](/es/locations/jerusalem/)** -- La fortaleza Antonia donde Pablo está detenido; el escenario del complot de asesinato.
+- **[Cesarea Marítima](/es/locations/caesarea/)** -- La capital administrativa romana de Judea, donde Pablo está preso durante dos años.
+- **[El mar Mediterráneo](/es/locations/mediterranean-sea/)** -- El escenario del dramático viaje, la tormenta y el naufragio.
+- **[Malta (Melita)](/es/locations/malta/)** -- La isla donde el barco encalla y los sobrevivientes pasan el invierno.
 
 ## Temas clave
 - **La soberanía de Dios sobre los planes humanos** -- Ni los complots de asesinato, ni los gobernadores corruptos, ni las tormentas del Mediterráneo pueden frustrar el plan de Dios

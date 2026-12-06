@@ -28,19 +28,19 @@ En conjunto, estas lecturas pintan el retrato de un Dios que desafía toda categ
 
 ## Personajes clave
 
-- **[El mayordomo astuto](/characters/shrewd-manager/)** -- Un administrador deshonesto cuya sabiduría mundana Jesús elogia paradójicamente, no por su deshonestidad sino por su urgencia estratégica.
-- **[El rico y Lázaro](/characters/rich-man-and-lazarus/)** -- Personajes de la parábola más vívida de Jesús sobre las consecuencias eternas de ignorar al pobre que está a tu puerta.
-- **[Los diez leprosos](/characters/ten-lepers/)** -- Sanados por Jesús, pero solo uno -- un samaritano -- regresa a dar gracias, poniendo de relieve el tema de la gratitud.
-- **[El fariseo y el recaudador de impuestos](/characters/pharisee-and-tax-collector/)** -- Dos hombres en oración: uno confiado en su propia justicia y otro que se arroja a la misericordia de Dios. Solo uno vuelve a casa justificado.
-- **[El hombre ciego de nacimiento](/characters/man-born-blind/)** -- Un hombre cuya sanidad física se convierte en un camino de iluminación espiritual que lo lleva finalmente a adorar a Jesús y a ser expulsado de la sinagoga.
-- **[Jesús como el Buen Pastor](/characters/jesus/)** -- Usando la imagen pastoral más amada del Antiguo Testamento, Jesús afirma ser el pastor profetizado en Ezequiel 34 que da Su vida por Su rebaño.
+- **[El mayordomo astuto](/es/characters/shrewd-manager/)** -- Un administrador deshonesto cuya sabiduría mundana Jesús elogia paradójicamente, no por su deshonestidad sino por su urgencia estratégica.
+- **[El rico y Lázaro](/es/characters/rich-man-and-lazarus/)** -- Personajes de la parábola más vívida de Jesús sobre las consecuencias eternas de ignorar al pobre que está a tu puerta.
+- **[Los diez leprosos](/es/characters/ten-lepers/)** -- Sanados por Jesús, pero solo uno -- un samaritano -- regresa a dar gracias, poniendo de relieve el tema de la gratitud.
+- **[El fariseo y el recaudador de impuestos](/es/characters/pharisee-and-tax-collector/)** -- Dos hombres en oración: uno confiado en su propia justicia y otro que se arroja a la misericordia de Dios. Solo uno vuelve a casa justificado.
+- **[El hombre ciego de nacimiento](/es/characters/man-born-blind/)** -- Un hombre cuya sanidad física se convierte en un camino de iluminación espiritual que lo lleva finalmente a adorar a Jesús y a ser expulsado de la sinagoga.
+- **[Jesús como el Buen Pastor](/es/characters/jesus/)** -- Usando la imagen pastoral más amada del Antiguo Testamento, Jesús afirma ser el pastor profetizado en Ezequiel 34 que da Su vida por Su rebaño.
 
 ## Lugares clave
 
-- **[El camino a Jerusalén](/locations/jerusalem/)** -- El contexto de viaje que sigue enmarcando las parábolas y enseñanzas de Lucas.
-- **[Jerusalén / El templo](/locations/temple-jerusalem/)** -- Donde el ciego de nacimiento es sanado y tiene lugar el discurso del Buen Pastor.
-- **[El pórtico de Salomón](/locations/temple-jerusalem/)** -- La galería cubierta del lado oriental del templo, donde Jesús habla durante la fiesta de la Dedicación (Juan 10:22-23).
-- **[La frontera entre Samaria y Galilea](/locations/galilee/)** -- Donde Jesús se encuentra con los diez leprosos (Lucas 17:11).
+- **[El camino a Jerusalén](/es/locations/jerusalem/)** -- El contexto de viaje que sigue enmarcando las parábolas y enseñanzas de Lucas.
+- **[Jerusalén / El templo](/es/locations/temple-jerusalem/)** -- Donde el ciego de nacimiento es sanado y tiene lugar el discurso del Buen Pastor.
+- **[El pórtico de Salomón](/es/locations/temple-jerusalem/)** -- La galería cubierta del lado oriental del templo, donde Jesús habla durante la fiesta de la Dedicación (Juan 10:22-23).
+- **[La frontera entre Samaria y Galilea](/es/locations/galilee/)** -- Donde Jesús se encuentra con los diez leprosos (Lucas 17:11).
 
 ## Temas clave
 

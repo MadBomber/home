@@ -124,9 +124,16 @@ function weekSectionSlug(week) {
   return section ? section.slug : ""
 }
 
+// "/es" on a Spanish page, "" on an English one, as in search.js. A study page
+// exists in a language only when the whole study does, so links built from a
+// Spanish study page can always stay Spanish.
+function localePrefix(lang = document.documentElement.lang) {
+  return !lang || lang === "en" ? "" : `/${lang}`
+}
+
 function studyPrefix() {
   const slug = getStudySlug()
-  return slug ? `/${slug}` : ""
+  return slug ? `${localePrefix()}/${slug}` : ""
 }
 
 function weekPath(week) {

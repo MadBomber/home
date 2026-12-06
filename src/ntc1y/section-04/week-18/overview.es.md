@@ -28,21 +28,21 @@ El arresto, los juicios y las negaciones que siguen exponen lo peor de la natura
 
 ## Personajes clave
 
-- **[Jesús](/characters/jesus/)** -- El Mesías sufriente que ora, agoniza, se somete y soporta la injusticia en obediencia a la voluntad del Padre.
-- **[Judas Iscariote](/characters/judas-iscariot/)** -- El discípulo que traiciona a Jesús con un beso por treinta monedas de plata.
-- **[Pedro](/characters/peter/)** -- La roca que se desmorona, negando a Jesús tres veces antes de que cante el gallo.
-- **[Caifás](/characters/caiaphas/)** -- El sumo sacerdote que orquesta un juicio ilegal y profetiza sin saberlo (Juan 11:49-52).
-- **[Poncio Pilato](/characters/pilate/)** -- El gobernador romano que no halla culpa en Jesús, pero lo condena de todos modos.
-- **[Barrabás](/characters/barabbas/)** -- El insurrecto y asesino liberado en lugar de Jesús.
+- **[Jesús](/es/characters/jesus/)** -- El Mesías sufriente que ora, agoniza, se somete y soporta la injusticia en obediencia a la voluntad del Padre.
+- **[Judas Iscariote](/es/characters/judas-iscariot/)** -- El discípulo que traiciona a Jesús con un beso por treinta monedas de plata.
+- **[Pedro](/es/characters/peter/)** -- La roca que se desmorona, negando a Jesús tres veces antes de que cante el gallo.
+- **[Caifás](/es/characters/caiaphas/)** -- El sumo sacerdote que orquesta un juicio ilegal y profetiza sin saberlo (Juan 11:49-52).
+- **[Poncio Pilato](/es/characters/pilate/)** -- El gobernador romano que no halla culpa en Jesús, pero lo condena de todos modos.
+- **[Barrabás](/es/characters/barabbas/)** -- El insurrecto y asesino liberado en lugar de Jesús.
 - **Los soldados romanos** -- Instrumentos de la crueldad imperial que se burlan del Rey de reyes.
-- **[La mujer anónima de Betania](/characters/mary-and-martha/)** -- La que unge a Jesús, cuyo acto extravagante Él declara que será recordado dondequiera que se predique el evangelio.
+- **[La mujer anónima de Betania](/es/characters/mary-and-martha/)** -- La que unge a Jesús, cuyo acto extravagante Él declara que será recordado dondequiera que se predique el evangelio.
 
 ## Lugares clave
 
-- **[El aposento alto](/locations/upper-room/)** -- Donde se pronuncia la Oración Sacerdotal y se celebra la Última Cena.
-- **[Getsemaní](/locations/gethsemane/)** -- El huerto de olivos en el monte de los Olivos donde Jesús agoniza en oración.
-- **[El patio del sumo sacerdote](/locations/high-priests-house/)** -- Donde Pedro niega a Jesús mientras adentro avanza el juicio del Sanedrín.
-- **[El pretorio](/locations/praetorium/)** -- La residencia oficial de Pilato en Jerusalén, probablemente la fortaleza Antonia o el palacio de Herodes, donde tiene lugar el juicio romano.
+- **[El aposento alto](/es/locations/upper-room/)** -- Donde se pronuncia la Oración Sacerdotal y se celebra la Última Cena.
+- **[Getsemaní](/es/locations/gethsemane/)** -- El huerto de olivos en el monte de los Olivos donde Jesús agoniza en oración.
+- **[El patio del sumo sacerdote](/es/locations/high-priests-house/)** -- Donde Pedro niega a Jesús mientras adentro avanza el juicio del Sanedrín.
+- **[El pretorio](/es/locations/praetorium/)** -- La residencia oficial de Pilato en Jerusalén, probablemente la fortaleza Antonia o el palacio de Herodes, donde tiene lugar el juicio romano.
 
 ## Temas clave
 - **La oración intercesora** -- La Oración Sacerdotal de Jesús revela el ministerio continuo de intercesión del Hijo por Su pueblo

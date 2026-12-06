@@ -6,7 +6,7 @@
   <div class="site-top-right">
     <header class="site-header">
       <% if study_slug && study_title %>
-        <a href="<%= relative_url "#{study_prefix}/" %>" class="site-brand site-brand-study"><%= study_title %></a>
+        <a href="<%= relative_url localized_url("#{study_prefix}/") %>" class="site-brand site-brand-study"><%= study_title %></a>
       <% else %>
         <a href="<%= relative_url localized_url('/') %>" class="site-brand"><%= @metadata.title %></a>
       <% end %>

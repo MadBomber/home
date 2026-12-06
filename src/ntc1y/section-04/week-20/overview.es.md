@@ -28,23 +28,23 @@ Lo que impresiona al lector atento es la diversidad de estos relatos dentro de s
 
 ## Personajes clave
 
-- **[Jesús](/characters/jesus/)** -- Crucificado, sepultado y resucitado. Se aparece a múltiples testigos durante cuarenta días, come y bebe con ellos, les enseña a partir de las Escrituras, restaura a Pedro y comisiona a Sus seguidores a llevar el evangelio a todas las naciones.
-- **[María Magdalena](/characters/mary-magdalene/)** -- La primera testigo del Cristo resucitado en el relato de Juan; al principio lo confunde con el hortelano hasta que Él pronuncia su nombre. Se convierte en la "apóstol de los apóstoles", llevando la noticia a los discípulos.
-- **[Pedro](/characters/peter/)** -- Corre a la tumba vacía, se encuentra con el Cristo resucitado y es restaurado mediante un triple diálogo que refleja y sana su triple negación.
-- **[Tomás](/characters/thomas/)** -- Ausente durante la primera aparición a los discípulos, se niega a creer sin evidencia física, y luego hace la confesión cristológica más elevada de los Evangelios: "¡Señor mío y Dios mío!".
+- **[Jesús](/es/characters/jesus/)** -- Crucificado, sepultado y resucitado. Se aparece a múltiples testigos durante cuarenta días, come y bebe con ellos, les enseña a partir de las Escrituras, restaura a Pedro y comisiona a Sus seguidores a llevar el evangelio a todas las naciones.
+- **[María Magdalena](/es/characters/mary-magdalene/)** -- La primera testigo del Cristo resucitado en el relato de Juan; al principio lo confunde con el hortelano hasta que Él pronuncia su nombre. Se convierte en la "apóstol de los apóstoles", llevando la noticia a los discípulos.
+- **[Pedro](/es/characters/peter/)** -- Corre a la tumba vacía, se encuentra con el Cristo resucitado y es restaurado mediante un triple diálogo que refleja y sana su triple negación.
+- **[Tomás](/es/characters/thomas/)** -- Ausente durante la primera aparición a los discípulos, se niega a creer sin evidencia física, y luego hace la confesión cristológica más elevada de los Evangelios: "¡Señor mío y Dios mío!".
 - **Los dos del camino a Emaús** -- Cleofas y un compañero anónimo cuyos corazones arden dentro de ellos mientras Jesús les abre las Escrituras, y cuyos ojos se abren al partir el pan.
-- **[Judas Iscariote](/characters/judas-iscariot/)** -- Su suicidio en Mateo 27 ofrece un contraste devastador con la restauración de Pedro: ambos traicionaron a Jesús, pero solo Pedro regresó arrepentido.
-- **[José de Arimatea](/characters/joseph-of-arimathea/)** -- Provee la tumba para la sepultura de Jesús, cumpliendo la profecía sin saberlo y estableciendo el lugar verificable de la resurrección.
+- **[Judas Iscariote](/es/characters/judas-iscariot/)** -- Su suicidio en Mateo 27 ofrece un contraste devastador con la restauración de Pedro: ambos traicionaron a Jesús, pero solo Pedro regresó arrepentido.
+- **[José de Arimatea](/es/characters/joseph-of-arimathea/)** -- Provee la tumba para la sepultura de Jesús, cumpliendo la profecía sin saberlo y estableciendo el lugar verificable de la resurrección.
 - **Los guardias romanos** -- Apostados en la tumba para impedir el robo del cuerpo, se convierten en testigos involuntarios de la resurrección y son sobornados para difundir la primera versión contraria.
 
 ## Lugares clave
 
-- **[Gólgota](/locations/golgotha/)** -- El lugar de la crucifixión, visitado de nuevo en los relatos de Mateo y Marcos, que completa el testimonio de los cuatro Evangelios sobre la cruz.
-- **[La tumba del huerto](/locations/garden-tomb/)** -- La tumba nueva de José de Arimatea, donde Jesús fue sepultado y de la cual resucitó.
-- **[El camino a Emaús](/locations/emmaus/)** -- A unas siete millas de Jerusalén, el escenario de la narración de Lucas sobre el Cristo resucitado que abre las Escrituras a dos discípulos.
-- **[El aposento alto](/locations/upper-room/)** -- Donde el Jesús resucitado se apareció a los discípulos reunidos, les mostró Sus heridas y sopló sobre ellos el Espíritu Santo.
-- **[El mar de Galilea (Tiberias)](/locations/sea-of-galilee/)** -- Donde Jesús se apareció a siete discípulos, preparó el desayuno en la orilla y restauró a Pedro.
-- **[Un monte en Galilea](/locations/galilee/)** -- Donde se dio la Gran Comisión, el Cristo resucitado enviando a Sus seguidores a hacer discípulos de todas las naciones.
+- **[Gólgota](/es/locations/golgotha/)** -- El lugar de la crucifixión, visitado de nuevo en los relatos de Mateo y Marcos, que completa el testimonio de los cuatro Evangelios sobre la cruz.
+- **[La tumba del huerto](/es/locations/garden-tomb/)** -- La tumba nueva de José de Arimatea, donde Jesús fue sepultado y de la cual resucitó.
+- **[El camino a Emaús](/es/locations/emmaus/)** -- A unas siete millas de Jerusalén, el escenario de la narración de Lucas sobre el Cristo resucitado que abre las Escrituras a dos discípulos.
+- **[El aposento alto](/es/locations/upper-room/)** -- Donde el Jesús resucitado se apareció a los discípulos reunidos, les mostró Sus heridas y sopló sobre ellos el Espíritu Santo.
+- **[El mar de Galilea (Tiberias)](/es/locations/sea-of-galilee/)** -- Donde Jesús se apareció a siete discípulos, preparó el desayuno en la orilla y restauró a Pedro.
+- **[Un monte en Galilea](/es/locations/galilee/)** -- Donde se dio la Gran Comisión, el Cristo resucitado enviando a Sus seguidores a hacer discípulos de todas las naciones.
 
 ## Temas clave
 

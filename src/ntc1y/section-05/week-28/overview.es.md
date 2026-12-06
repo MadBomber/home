@@ -29,18 +29,18 @@ La semana cierra con Hechos 18:18-28, que narra la partida de Pablo de Corinto, 
 
 ## Personajes clave
 
-- **[Pablo](/characters/paul/)** -- Escribe desde Corinto para abordar la confusión sobre el día del Señor y los problemas de ociosidad.
-- **[Silas](/characters/silas/) y [Timoteo](/characters/timothy/)** -- Corremitentes de ambas cartas a los tesalonicenses.
-- **[Priscila y Aquila](/characters/priscilla-and-aquila/)** -- Viajan con Pablo a Éfeso, donde instruyen a Apolos.
-- **[Apolos](/characters/apollos/)** -- Elocuente judío alejandrino, poderoso en las Escrituras, que aprende "con mayor exactitud el camino de Dios".
+- **[Pablo](/es/characters/paul/)** -- Escribe desde Corinto para abordar la confusión sobre el día del Señor y los problemas de ociosidad.
+- **[Silas](/es/characters/silas/) y [Timoteo](/es/characters/timothy/)** -- Corremitentes de ambas cartas a los tesalonicenses.
+- **[Priscila y Aquila](/es/characters/priscilla-and-aquila/)** -- Viajan con Pablo a Éfeso, donde instruyen a Apolos.
+- **[Apolos](/es/characters/apollos/)** -- Elocuente judío alejandrino, poderoso en las Escrituras, que aprende "con mayor exactitud el camino de Dios".
 - **El hombre de pecado** -- Misteriosa figura escatológica que debe aparecer antes del día del Señor.
 
 ## Lugares clave
 
-- **[Corinto](/locations/corinth/)** -- Donde Pablo escribe 2 Tesalonicenses y de donde finalmente parte.
-- **[Cencrea](/locations/corinth/)** -- Puerto oriental de Corinto, donde Pablo se corta el cabello en cumplimiento de un voto.
-- **[Éfeso](/locations/ephesus/)** -- Importante ciudad de Asia Menor donde Pablo hace una breve escala y deja a Priscila y Aquila.
-- **[Cesarea](/locations/caesarea/) y [Antioquía](/locations/antioch/)** -- La ruta de regreso de Pablo a su iglesia de origen antes de comenzar el tercer viaje.
+- **[Corinto](/es/locations/corinth/)** -- Donde Pablo escribe 2 Tesalonicenses y de donde finalmente parte.
+- **[Cencrea](/es/locations/corinth/)** -- Puerto oriental de Corinto, donde Pablo se corta el cabello en cumplimiento de un voto.
+- **[Éfeso](/es/locations/ephesus/)** -- Importante ciudad de Asia Menor donde Pablo hace una breve escala y deja a Priscila y Aquila.
+- **[Cesarea](/es/locations/caesarea/) y [Antioquía](/es/locations/antioch/)** -- La ruta de regreso de Pablo a su iglesia de origen antes de comenzar el tercer viaje.
 
 ## Temas clave
 - **El día del Señor** -- Un concepto central del Antiguo Testamento, reinterpretado ahora a través del lente del regreso de Cristo

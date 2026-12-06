@@ -27,20 +27,20 @@ El hilo que conecta estos capítulos tan diversos es la esperanza -- la esperanz
 
 ## Personajes clave
 
-- **[Pablo](/characters/paul/)** -- Apóstol que escribe desde Éfeso (1 Co) y más tarde desde Macedonia (2 Co), profundamente vulnerable acerca de sus sufrimientos.
-- **[Cefas (Pedro)](/characters/peter/)** -- Incluido entre los testigos oculares del Cristo resucitado en la fórmula del credo.
-- **[Santiago](/characters/james-brother-of-jesus/)** -- El hermano del Señor, también testigo ocular de la resurrección.
+- **[Pablo](/es/characters/paul/)** -- Apóstol que escribe desde Éfeso (1 Co) y más tarde desde Macedonia (2 Co), profundamente vulnerable acerca de sus sufrimientos.
+- **[Cefas (Pedro)](/es/characters/peter/)** -- Incluido entre los testigos oculares del Cristo resucitado en la fórmula del credo.
+- **[Santiago](/es/characters/james-brother-of-jesus/)** -- El hermano del Señor, también testigo ocular de la resurrección.
 - **Los quinientos** -- Un grupo numeroso que vio al Cristo resucitado, la mayoría de los cuales aún vivían cuando Pablo escribió.
-- **[Tito](/characters/titus/)** -- Emisario de confianza de Pablo que llevó la "carta severa" a Corinto y regresó con buenas noticias.
-- **[Moisés](/characters/moses/)** -- Cuyo rostro velado proporciona la base tipológica de la teología paulina del nuevo pacto.
+- **[Tito](/es/characters/titus/)** -- Emisario de confianza de Pablo que llevó la "carta severa" a Corinto y regresó con buenas noticias.
+- **[Moisés](/es/characters/moses/)** -- Cuyo rostro velado proporciona la base tipológica de la teología paulina del nuevo pacto.
 
 ## Lugares clave
 
-- **[Corinto](/locations/corinth/)** -- La iglesia que lucha con la negación de la resurrección corporal y con una relación tensa con Pablo.
-- **[Éfeso](/locations/ephesus/)** -- Donde Pablo escribió 1 Corintios y donde sufrió una crisis que lo llevó cerca de la muerte.
-- **[Macedonia](/locations/macedonia/)** -- Donde Pablo escribió 2 Corintios después de recibir el alentador informe de Tito.
-- **[Jerusalén](/locations/jerusalem/)** -- El destino de la colecta que Pablo está organizando entre sus iglesias gentiles.
-- **[Troas](/locations/troas/)** -- Donde Pablo esperaba encontrarse con Tito, pero no pudo descansar al no hallarlo.
+- **[Corinto](/es/locations/corinth/)** -- La iglesia que lucha con la negación de la resurrección corporal y con una relación tensa con Pablo.
+- **[Éfeso](/es/locations/ephesus/)** -- Donde Pablo escribió 1 Corintios y donde sufrió una crisis que lo llevó cerca de la muerte.
+- **[Macedonia](/es/locations/macedonia/)** -- Donde Pablo escribió 2 Corintios después de recibir el alentador informe de Tito.
+- **[Jerusalén](/es/locations/jerusalem/)** -- El destino de la colecta que Pablo está organizando entre sus iglesias gentiles.
+- **[Troas](/es/locations/troas/)** -- Donde Pablo esperaba encontrarse con Tito, pero no pudo descansar al no hallarlo.
 
 ## Temas clave
 - **La resurrección corporal de Cristo** -- El fundamento histórico de la fe cristiana, atestiguado por múltiples testigos oculares y base de toda esperanza cristiana

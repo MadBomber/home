@@ -28,18 +28,18 @@ La enseñanza culmina en tres parábolas extensas -- las diez vírgenes, los tal
 
 ## Personajes clave
 
-- **[Jesús](/characters/jesus/)** -- Profeta, juez y Rey venidero que pronuncia ayes, predice la destrucción y describe el juicio final.
-- **[Los fariseos y los escribas](/characters/pharisees/)** -- Blanco de los siete ayes, representantes de un sistema religioso corrupto.
-- **[Los discípulos](/characters/the-twelve/)** -- Audiencia privada del discurso del monte de los Olivos, que lucha por comprender el alcance de lo que Jesús describe.
-- **[Las vírgenes prudentes e insensatas](/characters/wise-and-foolish-virgins/)** -- Figuras parabólicas que representan a los creyentes preparados y a los no preparados.
-- **[Los siervos con los talentos](/characters/servants-with-talents/)** -- Mayordomos cuya fidelidad o temor determina el juicio de su señor.
-- **["Los más pequeños"](/characters/least-of-these/)** -- Los hambrientos, los sedientos, los forasteros, los desnudos, los enfermos y los presos en quienes se encuentra a Cristo.
+- **[Jesús](/es/characters/jesus/)** -- Profeta, juez y Rey venidero que pronuncia ayes, predice la destrucción y describe el juicio final.
+- **[Los fariseos y los escribas](/es/characters/pharisees/)** -- Blanco de los siete ayes, representantes de un sistema religioso corrupto.
+- **[Los discípulos](/es/characters/the-twelve/)** -- Audiencia privada del discurso del monte de los Olivos, que lucha por comprender el alcance de lo que Jesús describe.
+- **[Las vírgenes prudentes e insensatas](/es/characters/wise-and-foolish-virgins/)** -- Figuras parabólicas que representan a los creyentes preparados y a los no preparados.
+- **[Los siervos con los talentos](/es/characters/servants-with-talents/)** -- Mayordomos cuya fidelidad o temor determina el juicio de su señor.
+- **["Los más pequeños"](/es/characters/least-of-these/)** -- Los hambrientos, los sedientos, los forasteros, los desnudos, los enfermos y los presos en quienes se encuentra a Cristo.
 
 ## Lugares clave
 
-- **[El templo](/locations/temple-jerusalem/)** -- Escenario de los últimos debates y de los siete ayes, y el edificio cuya destrucción Jesús predice.
-- **[El monte de los Olivos](/locations/mount-of-olives/)** -- La cadena de colinas al este de Jerusalén donde Jesús pronuncia el discurso escatológico.
-- **[Jerusalén](/locations/jerusalem/)** -- La ciudad que mata a los profetas, sobre la cual Jesús llora.
+- **[El templo](/es/locations/temple-jerusalem/)** -- Escenario de los últimos debates y de los siete ayes, y el edificio cuya destrucción Jesús predice.
+- **[El monte de los Olivos](/es/locations/mount-of-olives/)** -- La cadena de colinas al este de Jerusalén donde Jesús pronuncia el discurso escatológico.
+- **[Jerusalén](/es/locations/jerusalem/)** -- La ciudad que mata a los profetas, sobre la cual Jesús llora.
 
 ## Temas clave
 - **Juicio profético** -- Los siete ayes y el discurso del monte de los Olivos declaran que la paciencia de Dios con el liderazgo corrupto ha llegado a su fin

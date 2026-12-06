@@ -94,7 +94,7 @@
               ""
             end
           %>
-          <li><a href="<%= relative_url "/#{study["slug"]}/" %>"<%== _study_aria %>><%= _title_of.call(study) %></a></li>
+          <li><a href="<%= relative_url localized_path("/#{study["slug"]}/") %>"<%== _study_aria %>><%= _title_of.call(study) %></a></li>
         <% end %>
       </ul>
     </li>
@@ -115,7 +115,7 @@
               ""
             end
           %>
-          <li><a href="<%= relative_url "#{_study_pfx}/#{sec["slug"]}/" %>"<%== _sec_aria %>><%= sec["title"] %></a></li>
+          <li><a href="<%= relative_url localized_path("#{_study_pfx}/#{sec["slug"]}/") %>"<%== _sec_aria %>><%= sec["title"] %></a></li>
         <% end %>
       </ul>
     </li>
@@ -130,7 +130,7 @@
       </button>
       <ul class="bc-dropdown">
         <% _section_weeks.each do |w| %>
-          <li><a href="<%= relative_url "#{_study_pfx}/#{_section_slug}/week-#{'%02d' % w}/overview/" %>"<%== ' aria-current="true"' if w == _week %>><%= t("breadcrumb.week", week: w) %></a></li>
+          <li><a href="<%= relative_url localized_path("#{_study_pfx}/#{_section_slug}/week-#{'%02d' % w}/overview/") %>"<%== ' aria-current="true"' if w == _week %>><%= t("breadcrumb.week", week: w) %></a></li>
         <% end %>
       </ul>
     </li>
@@ -142,7 +142,7 @@
       </button>
       <ul class="bc-dropdown">
         <% _day_pages.each do |label, path| %>
-          <li><a href="<%= relative_url path %>"<%== ' aria-current="page"' if label == _page_label %>><%= label %></a></li>
+          <li><a href="<%= relative_url localized_path(path) %>"<%== ' aria-current="page"' if label == _page_label %>><%= label %></a></li>
         <% end %>
       </ul>
     </li>

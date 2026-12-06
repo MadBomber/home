@@ -30,16 +30,16 @@ Sin embargo, estas cartas no terminan en desesperación. Segunda de Pedro cierra
 
 ## Personajes clave
 
-- **[Pedro](/characters/peter/)** -- Apóstol, testigo ocular de la transfiguración de Cristo, escribe cerca del final de su vida (c. 64-67 d. C.).
-- **[Judas](/characters/jude/)** -- Hermano de Santiago y medio hermano de Jesús, líder de la iglesia primitiva que se identifica humildemente como "siervo de Jesucristo".
-- **[Balaam](/characters/balaam/)** -- El profeta a sueldo del Antiguo Testamento, citado en ambas cartas como tipo del falso maestro que corrompe al pueblo de Dios por lucro.
-- **[Miguel el arcángel](/characters/michael/)** -- Mencionado en el relato de Judas sobre la disputa por el cuerpo de Moisés, modelo de moderación incluso frente al diablo.
+- **[Pedro](/es/characters/peter/)** -- Apóstol, testigo ocular de la transfiguración de Cristo, escribe cerca del final de su vida (c. 64-67 d. C.).
+- **[Judas](/es/characters/jude/)** -- Hermano de Santiago y medio hermano de Jesús, líder de la iglesia primitiva que se identifica humildemente como "siervo de Jesucristo".
+- **[Balaam](/es/characters/balaam/)** -- El profeta a sueldo del Antiguo Testamento, citado en ambas cartas como tipo del falso maestro que corrompe al pueblo de Dios por lucro.
+- **[Miguel el arcángel](/es/characters/michael/)** -- Mencionado en el relato de Judas sobre la disputa por el cuerpo de Moisés, modelo de moderación incluso frente al diablo.
 
 ## Lugares clave
 
-- **[Roma ("Babilonia")](/locations/rome/)** -- Ubicación de Pedro, donde la creciente hostilidad del Estado romano se cierne sobre su instrucción pastoral.
-- **[Las iglesias de Asia Menor](/locations/asia-minor/)** -- Las comunidades dispersas que reciben las cartas de Pedro, bajo presión social y amenaza doctrinal interna a la vez.
-- **[Nuevos cielos y nueva tierra](/locations/new-jerusalem/)** -- El destino final, la creación renovada en la cual mora la justicia.
+- **[Roma ("Babilonia")](/es/locations/rome/)** -- Ubicación de Pedro, donde la creciente hostilidad del Estado romano se cierne sobre su instrucción pastoral.
+- **[Las iglesias de Asia Menor](/es/locations/asia-minor/)** -- Las comunidades dispersas que reciben las cartas de Pedro, bajo presión social y amenaza doctrinal interna a la vez.
+- **[Nuevos cielos y nueva tierra](/es/locations/new-jerusalem/)** -- El destino final, la creación renovada en la cual mora la justicia.
 
 ## Temas clave
 - **Pastoreo fiel** -- Los ancianos son llamados a dirigir con el ejemplo y no por obligación, sirviendo voluntariamente y aguardando la recompensa del Príncipe de los pastores

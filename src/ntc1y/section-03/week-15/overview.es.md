@@ -28,21 +28,21 @@ Los líderes religiosos responden de inmediato. Cuestionan la autoridad de Jesú
 
 ## Personajes clave
 
-- **[Jesús](/characters/jesus/)** -- Rey mesiánico que entra en Jerusalén con intencionalidad profética y confronta al estamento del templo.
-- **[Los Doce](/characters/the-twelve/)** -- Discípulos que presencian el drama que se despliega, pero les cuesta captar su significado.
-- **[Los principales sacerdotes y los ancianos](/characters/sadducees/)** -- Autoridades del templo que cuestionan el derecho de Jesús a enseñar y actuar.
-- **[Los fariseos y los herodianos](/characters/pharisees/)** -- Aliados improbables, unidos en su deseo de atrapar a Jesús.
-- **[Los saduceos](/characters/sadducees/)** -- Aristocracia del templo que plantea la pregunta sobre la resurrección.
-- **[El escriba](/characters/pharisees/)** -- Un erudito de la Torá que dialoga sinceramente con Jesús sobre el gran mandamiento.
-- **[La viuda pobre](/characters/poor-widow/)** -- Una mujer anónima cuya ofrenda encarna la devoción total.
+- **[Jesús](/es/characters/jesus/)** -- Rey mesiánico que entra en Jerusalén con intencionalidad profética y confronta al estamento del templo.
+- **[Los Doce](/es/characters/the-twelve/)** -- Discípulos que presencian el drama que se despliega, pero les cuesta captar su significado.
+- **[Los principales sacerdotes y los ancianos](/es/characters/sadducees/)** -- Autoridades del templo que cuestionan el derecho de Jesús a enseñar y actuar.
+- **[Los fariseos y los herodianos](/es/characters/pharisees/)** -- Aliados improbables, unidos en su deseo de atrapar a Jesús.
+- **[Los saduceos](/es/characters/sadducees/)** -- Aristocracia del templo que plantea la pregunta sobre la resurrección.
+- **[El escriba](/es/characters/pharisees/)** -- Un erudito de la Torá que dialoga sinceramente con Jesús sobre el gran mandamiento.
+- **[La viuda pobre](/es/characters/poor-widow/)** -- Una mujer anónima cuya ofrenda encarna la devoción total.
 
 ## Lugares clave
 
-- **[Betfagé y Betania](/locations/bethany/)** -- Aldeas en el monte de los Olivos desde donde Jesús prepara Su entrada.
-- **[El monte de los Olivos](/locations/mount-of-olives/)** -- La cadena de colinas al este de Jerusalén, con profundas asociaciones proféticas (Zacarías 14:4).
-- **[Jerusalén](/locations/jerusalem/)** -- La ciudad santa, abarrotada de peregrinos de la Pascua.
-- **[El templo](/locations/temple-jerusalem/)** -- Centro del culto, el comercio y el poder político judíos.
-- **[El atrio de los gentiles](/locations/temple-jerusalem/)** -- El atrio exterior donde operaban los cambistas y los mercaderes.
+- **[Betfagé y Betania](/es/locations/bethany/)** -- Aldeas en el monte de los Olivos desde donde Jesús prepara Su entrada.
+- **[El monte de los Olivos](/es/locations/mount-of-olives/)** -- La cadena de colinas al este de Jerusalén, con profundas asociaciones proféticas (Zacarías 14:4).
+- **[Jerusalén](/es/locations/jerusalem/)** -- La ciudad santa, abarrotada de peregrinos de la Pascua.
+- **[El templo](/es/locations/temple-jerusalem/)** -- Centro del culto, el comercio y el poder político judíos.
+- **[El atrio de los gentiles](/es/locations/temple-jerusalem/)** -- El atrio exterior donde operaban los cambistas y los mercaderes.
 
 ## Temas clave
 - **Realeza mesiánica** -- Jesús reclama públicamente Su identidad mediante acciones proféticas, no por la fuerza política

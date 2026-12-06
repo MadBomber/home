@@ -28,20 +28,20 @@ La Transfiguración, que ocurre seis días después, provee la confirmación div
 
 ## Personajes clave
 
-- **[Jesús](/characters/jesus/)** -- El Cristo que redefine el mesianismo a través del sufrimiento.
-- **[Pedro](/characters/peter/)** -- El discípulo que confiesa correctamente pero entiende equivocadamente, bendecido y reprendido en la misma conversación.
-- **[Jacobo](/characters/james/) y [Juan](/characters/john/)** -- Testigos del círculo íntimo en la Transfiguración.
-- **[Moisés](/characters/moses/)** -- Representante de la ley, que aparece en la Transfiguración.
-- **[Elías](/characters/elijah/)** -- Representante de los profetas, que aparece en la Transfiguración.
-- **[El padre del muchacho epiléptico](/characters/father-of-the-epileptic-boy/)** -- Un hombre cuyo grito desesperado, "Creo; ayúdame en mi incredulidad", capta la realidad de la fe imperfecta.
-- **[Los Doce](/characters/the-twelve/)** -- Discípulos que discuten sobre quién es el mayor mientras Jesús habla de la muerte.
+- **[Jesús](/es/characters/jesus/)** -- El Cristo que redefine el mesianismo a través del sufrimiento.
+- **[Pedro](/es/characters/peter/)** -- El discípulo que confiesa correctamente pero entiende equivocadamente, bendecido y reprendido en la misma conversación.
+- **[Jacobo](/es/characters/james/) y [Juan](/es/characters/john/)** -- Testigos del círculo íntimo en la Transfiguración.
+- **[Moisés](/es/characters/moses/)** -- Representante de la ley, que aparece en la Transfiguración.
+- **[Elías](/es/characters/elijah/)** -- Representante de los profetas, que aparece en la Transfiguración.
+- **[El padre del muchacho epiléptico](/es/characters/father-of-the-epileptic-boy/)** -- Un hombre cuyo grito desesperado, "Creo; ayúdame en mi incredulidad", capta la realidad de la fe imperfecta.
+- **[Los Doce](/es/characters/the-twelve/)** -- Discípulos que discuten sobre quién es el mayor mientras Jesús habla de la muerte.
 
 ## Lugares clave
 
-- **[Cesarea de Filipo](/locations/caesarea-philippi/)** -- Una ciudad pagana al pie del monte Hermón, sede de un templo a Pan, donde Pedro confiesa a Jesús como el Cristo.
-- **[El monte de la Transfiguración](/locations/mount-of-transfiguration/)** -- Identificado tradicionalmente con el monte Tabor o el monte Hermón, lugar de la Transfiguración.
-- **[Cafarnaúm](/locations/capernaum/)** -- Donde Jesús enseña sobre la grandeza y paga el impuesto del templo.
-- **[Galilea](/locations/galilee/)** -- La región más amplia por la que Jesús pasa mientras hace la segunda predicción de la pasión.
+- **[Cesarea de Filipo](/es/locations/caesarea-philippi/)** -- Una ciudad pagana al pie del monte Hermón, sede de un templo a Pan, donde Pedro confiesa a Jesús como el Cristo.
+- **[El monte de la Transfiguración](/es/locations/mount-of-transfiguration/)** -- Identificado tradicionalmente con el monte Tabor o el monte Hermón, lugar de la Transfiguración.
+- **[Cafarnaúm](/es/locations/capernaum/)** -- Donde Jesús enseña sobre la grandeza y paga el impuesto del templo.
+- **[Galilea](/es/locations/galilee/)** -- La región más amplia por la que Jesús pasa mientras hace la segunda predicción de la pasión.
 
 ## Temas clave
 - **La identidad mesiánica redefinida** -- Jesús es el Cristo, pero no la clase de Cristo que nadie esperaba; es un Mesías que sufre, muere y resucita

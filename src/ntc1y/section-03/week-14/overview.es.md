@@ -30,19 +30,19 @@ La semana se cierra en Jericó con Zaqueo, el jefe de los recaudadores de impues
 
 ## Personajes clave
 
-- **[Jesús](/characters/jesus/)** -- Aquel que resucita a los muertos, llora ante la tumba y se declara a Sí mismo la resurrección y la vida.
-- **[El joven rico](/characters/rich-young-man/)** -- Un modelo de moralidad que no puede soltar su riqueza y se aleja de Jesús entristecido.
-- **[Lázaro](/characters/lazarus/)** -- El muerto a quien Jesús llama de nuevo a la vida, la séptima y mayor señal en Juan.
-- **[Marta y María](/characters/mary-and-martha/)** -- Hermanas que confrontan a Jesús, cada una, por la muerte de Lázaro con las mismas palabras pero con posturas distintas.
-- **[Caifás](/characters/caiaphas/)** -- El sumo sacerdote cuyo cálculo político se convierte en una profecía involuntaria de la expiación sustitutiva.
-- **[Zaqueo](/characters/zacchaeus/)** -- El jefe de los recaudadores de impuestos cuyo encuentro con Jesús produce una generosidad radical y espontánea.
+- **[Jesús](/es/characters/jesus/)** -- Aquel que resucita a los muertos, llora ante la tumba y se declara a Sí mismo la resurrección y la vida.
+- **[El joven rico](/es/characters/rich-young-man/)** -- Un modelo de moralidad que no puede soltar su riqueza y se aleja de Jesús entristecido.
+- **[Lázaro](/es/characters/lazarus/)** -- El muerto a quien Jesús llama de nuevo a la vida, la séptima y mayor señal en Juan.
+- **[Marta y María](/es/characters/mary-and-martha/)** -- Hermanas que confrontan a Jesús, cada una, por la muerte de Lázaro con las mismas palabras pero con posturas distintas.
+- **[Caifás](/es/characters/caiaphas/)** -- El sumo sacerdote cuyo cálculo político se convierte en una profecía involuntaria de la expiación sustitutiva.
+- **[Zaqueo](/es/characters/zacchaeus/)** -- El jefe de los recaudadores de impuestos cuyo encuentro con Jesús produce una generosidad radical y espontánea.
 
 ## Lugares clave
 
-- **[Perea ("al otro lado del Jordán")](/locations/perea/)** -- La región donde Jesús enseña sobre el matrimonio y se encuentra con el joven rico.
-- **[Betania](/locations/bethany/)** -- La aldea a unos tres kilómetros de Jerusalén donde viven Lázaro, Marta y María.
-- **[Efraín](/locations/ephraim/)** -- La aldea remota adonde Jesús se retira después de que el Sanedrín decide matarlo.
-- **[Jericó](/locations/jericho/)** -- La antigua ciudad donde Jesús se encuentra con Zaqueo en el camino a Jerusalén.
+- **[Perea ("al otro lado del Jordán")](/es/locations/perea/)** -- La región donde Jesús enseña sobre el matrimonio y se encuentra con el joven rico.
+- **[Betania](/es/locations/bethany/)** -- La aldea a unos tres kilómetros de Jerusalén donde viven Lázaro, Marta y María.
+- **[Efraín](/es/locations/ephraim/)** -- La aldea remota adonde Jesús se retira después de que el Sanedrín decide matarlo.
+- **[Jericó](/es/locations/jericho/)** -- La antigua ciudad donde Jesús se encuentra con Zaqueo en el camino a Jerusalén.
 
 ## Temas clave
 - **El costo del discipulado** -- La incapacidad del joven rico para desprenderse de su riqueza revela que seguir a Jesús exige soltar todo lo que compita por la lealtad suprema

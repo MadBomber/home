@@ -28,18 +28,18 @@ Esta semana leemos despacio estos cinco capítulos iniciales, saboreando las ric
 
 ## Personajes clave
 
-- **[Juan](/characters/john/)** -- El "discípulo amado", ya anciano, exiliado en Patmos bajo el emperador Domiciano (c. 95 d. C.).
-- **[El Cristo resucitado](/characters/jesus/)** -- Aparece como el Hijo del Hombre entre los candelabros, con ojos como llama de fuego y voz como el ruido de muchas aguas.
+- **[Juan](/es/characters/john/)** -- El "discípulo amado", ya anciano, exiliado en Patmos bajo el emperador Domiciano (c. 95 d. C.).
+- **[El Cristo resucitado](/es/characters/jesus/)** -- Aparece como el Hijo del Hombre entre los candelabros, con ojos como llama de fuego y voz como el ruido de muchas aguas.
 - **Las siete iglesias** -- Éfeso, Esmirna, Pérgamo, Tiatira, Sardis, Filadelfia, Laodicea -- congregaciones reales en el Asia Menor romana.
 - **Los veinticuatro ancianos** -- Figuras celestiales que representan la plenitud del pueblo de Dios (12 tribus + 12 apóstoles).
 - **Los cuatro seres vivientes** -- Seres angélicos que rodean el trono, eco de los serafines de Isaías y de los querubines de Ezequiel.
-- **[El Cordero](/characters/jesus/)** -- La figura central de Apocalipsis: el León de Judá que vence al ser inmolado.
+- **[El Cordero](/es/characters/jesus/)** -- La figura central de Apocalipsis: el León de Judá que vence al ser inmolado.
 
 ## Lugares clave
 
-- **[Patmos](/locations/patmos/)** -- Pequeña isla rocosa del mar Egeo, usada por Roma para el exilio político.
-- **[Las siete ciudades de Asia Menor](/locations/asia-minor/)** -- Éfeso, Esmirna, Pérgamo, Tiatira, Sardis, Filadelfia y Laodicea, que forman un circuito en el occidente de la actual Turquía.
-- **[La sala del trono del cielo](/locations/heaven/)** -- El centro cósmico de toda la realidad, desde donde Dios gobierna el universo.
+- **[Patmos](/es/locations/patmos/)** -- Pequeña isla rocosa del mar Egeo, usada por Roma para el exilio político.
+- **[Las siete ciudades de Asia Menor](/es/locations/asia-minor/)** -- Éfeso, Esmirna, Pérgamo, Tiatira, Sardis, Filadelfia y Laodicea, que forman un circuito en el occidente de la actual Turquía.
+- **[La sala del trono del cielo](/es/locations/heaven/)** -- El centro cósmico de toda la realidad, desde donde Dios gobierna el universo.
 
 ## Temas clave
 - **La soberanía de Dios** — El trono es la imagen central; Dios reina sobre toda la historia y todos los poderes

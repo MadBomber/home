@@ -28,22 +28,22 @@ Al final de la semana nos encontramos con todo el espectro de respuestas a Jesú
 
 ## Personajes clave
 
-- **[Jesús](/characters/jesus/)** -- Maestro y hacedor de milagros cuyos métodos cambian en respuesta a la creciente oposición.
-- **[Juan el Bautista](/characters/john-the-baptist/)** -- Profeta encarcelado que lucha con dudas acerca de la identidad de Jesús.
-- **[Los fariseos](/characters/pharisees/)** -- Líderes religiosos cuya oposición escala hasta acusaciones de alianza demoníaca.
-- **[Los Doce](/characters/the-twelve/)** -- Discípulos que reciben explicaciones privadas de las parábolas.
-- **[Las mujeres seguidoras](/characters/mary-magdalene/)** -- María Magdalena, Juana, Susana y otras que sostienen económicamente el ministerio.
-- **[Jairo](/characters/jairus/)** -- Principal de la sinagoga cuya hija Jesús resucita de la muerte.
+- **[Jesús](/es/characters/jesus/)** -- Maestro y hacedor de milagros cuyos métodos cambian en respuesta a la creciente oposición.
+- **[Juan el Bautista](/es/characters/john-the-baptist/)** -- Profeta encarcelado que lucha con dudas acerca de la identidad de Jesús.
+- **[Los fariseos](/es/characters/pharisees/)** -- Líderes religiosos cuya oposición escala hasta acusaciones de alianza demoníaca.
+- **[Los Doce](/es/characters/the-twelve/)** -- Discípulos que reciben explicaciones privadas de las parábolas.
+- **[Las mujeres seguidoras](/es/characters/mary-magdalene/)** -- María Magdalena, Juana, Susana y otras que sostienen económicamente el ministerio.
+- **[Jairo](/es/characters/jairus/)** -- Principal de la sinagoga cuya hija Jesús resucita de la muerte.
 
 ## Lugares clave
 
-- **[Galilea](/locations/galilee/)** -- La región más amplia del ministerio itinerante de Jesús.
-- **[Cafarnaúm](/locations/capernaum/)** -- La base de operaciones de Jesús y escenario de muchas confrontaciones.
-- **[Corazín](/locations/chorazin/)** -- Un pueblo de basalto en las colinas, denunciado por no arrepentirse a pesar de las obras poderosas realizadas allí.
-- **[Betsaida](/locations/bethsaida/)** -- El pueblo de los pescadores, denunciado junto con Corazín por su incredulidad.
-- **[Nazaret](/locations/nazareth/)** -- El pueblo natal de Jesús, escenario del rechazo.
-- **[El mar de Galilea](/locations/sea-of-galilee/)** -- Escenario de la enseñanza desde la barca y del milagro de la tormenta.
-- **[La región de los gerasenos](/locations/gerasenes/)** -- Territorio gentil al este del mar de Galilea.
+- **[Galilea](/es/locations/galilee/)** -- La región más amplia del ministerio itinerante de Jesús.
+- **[Cafarnaúm](/es/locations/capernaum/)** -- La base de operaciones de Jesús y escenario de muchas confrontaciones.
+- **[Corazín](/es/locations/chorazin/)** -- Un pueblo de basalto en las colinas, denunciado por no arrepentirse a pesar de las obras poderosas realizadas allí.
+- **[Betsaida](/es/locations/bethsaida/)** -- El pueblo de los pescadores, denunciado junto con Corazín por su incredulidad.
+- **[Nazaret](/es/locations/nazareth/)** -- El pueblo natal de Jesús, escenario del rechazo.
+- **[El mar de Galilea](/es/locations/sea-of-galilee/)** -- Escenario de la enseñanza desde la barca y del milagro de la tormenta.
+- **[La región de los gerasenos](/es/locations/gerasenes/)** -- Territorio gentil al este del mar de Galilea.
 
 ## Temas clave
 - **El misterio del reino** -- El reinado de Dios avanza de maneras ocultas e inesperadas

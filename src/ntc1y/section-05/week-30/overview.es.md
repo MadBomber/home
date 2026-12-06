@@ -27,18 +27,18 @@ Esta semana encontramos a Pablo en su faceta más directa y más pastoral. En lo
 
 ## Personajes clave
 
-- **[Pablo](/characters/paul/)** -- Apóstol y plantador de iglesias que escribe desde Éfeso para abordar urgentes crisis pastorales.
+- **[Pablo](/es/characters/paul/)** -- Apóstol y plantador de iglesias que escribe desde Éfeso para abordar urgentes crisis pastorales.
 - **El hermano inmoral** -- Hombre anónimo que vive en inmoralidad sexual con la mujer de su padre.
 - **Los de Cloé** -- Miembros de la casa de Cloé que informaron a Pablo de los problemas de Corinto.
-- **[Apolos](/characters/apollos/)** -- Maestro alejandrino cuya elocuencia atrajo a una facción en Corinto.
-- **[Bernabé](/characters/barnabas/)** -- Mencionado junto a Pablo como un apóstol que trabajaba para ganarse la vida.
+- **[Apolos](/es/characters/apollos/)** -- Maestro alejandrino cuya elocuencia atrajo a una facción en Corinto.
+- **[Bernabé](/es/characters/barnabas/)** -- Mencionado junto a Pablo como un apóstol que trabajaba para ganarse la vida.
 
 ## Lugares clave
 
-- **[Corinto](/locations/corinth/)** -- Rica y cosmopolita ciudad portuaria en el istmo entre la Grecia continental y el Peloponeso.
-- **[Éfeso](/locations/ephesus/)** -- Ciudad de Asia Menor desde la cual Pablo escribe esta carta.
-- **[Templos paganos](/locations/corinth/)** -- Lugares donde se sacrificaba carne a los ídolos antes de venderla en el mercado.
-- **[Tribunales romanos](/locations/corinth/)** -- El sistema judicial ante el cual los creyentes corintios se demandaban unos a otros.
+- **[Corinto](/es/locations/corinth/)** -- Rica y cosmopolita ciudad portuaria en el istmo entre la Grecia continental y el Peloponeso.
+- **[Éfeso](/es/locations/ephesus/)** -- Ciudad de Asia Menor desde la cual Pablo escribe esta carta.
+- **[Templos paganos](/es/locations/corinth/)** -- Lugares donde se sacrificaba carne a los ídolos antes de venderla en el mercado.
+- **[Tribunales romanos](/es/locations/corinth/)** -- El sistema judicial ante el cual los creyentes corintios se demandaban unos a otros.
 
 ## Temas clave
 - **Disciplina eclesiástica y santidad** -- Pablo insiste en que la comunidad debe confrontar el pecado flagrante en lugar de ignorarlo en nombre de la tolerancia

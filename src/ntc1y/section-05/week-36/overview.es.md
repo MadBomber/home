@@ -27,17 +27,17 @@ Estos cinco capítulos forman la columna vertebral teológica no solo de Romanos
 
 ## Personajes clave
 
-- **[Pablo](/characters/paul/)** -- Apóstol que escribe desde Corinto a las iglesias de Roma, exponiendo la presentación más sistemática del evangelio de todas sus cartas.
-- **[Adán](/characters/adam/)** -- El primer hombre, cuya desobediencia trajo el pecado y la muerte a toda la humanidad; el antitipo de Cristo.
-- **[Cristo](/characters/jesus/)** -- El segundo Adán, cuya obediencia y sacrificio traen justificación y vida a todos los que creen.
+- **[Pablo](/es/characters/paul/)** -- Apóstol que escribe desde Corinto a las iglesias de Roma, exponiendo la presentación más sistemática del evangelio de todas sus cartas.
+- **[Adán](/es/characters/adam/)** -- El primer hombre, cuya desobediencia trajo el pecado y la muerte a toda la humanidad; el antitipo de Cristo.
+- **[Cristo](/es/characters/jesus/)** -- El segundo Adán, cuya obediencia y sacrificio traen justificación y vida a todos los que creen.
 - **Israel** -- El pueblo del pacto de Dios, cuyo rechazo del Mesías plantea preguntas profundas sobre la fidelidad de Dios.
-- **[El Espíritu Santo](/characters/holy-spirit/)** -- El agente de la nueva vida del creyente, que intercede con gemidos indecibles.
+- **[El Espíritu Santo](/es/characters/holy-spirit/)** -- El agente de la nueva vida del creyente, que intercede con gemidos indecibles.
 
 ## Lugares clave
 
-- **[Roma](/locations/rome/)** -- La capital del imperio, sede de múltiples iglesias en casas, formadas por creyentes tanto judíos como gentiles.
-- **[Corinto](/locations/corinth/)** -- La ciudad desde la cual Pablo escribe, durante su tercer viaje misionero (alrededor del año 57 d. C.).
-- **[Edén](/locations/eden/)** -- El escenario de fondo para la tipología Adán-Cristo del capítulo 5.
+- **[Roma](/es/locations/rome/)** -- La capital del imperio, sede de múltiples iglesias en casas, formadas por creyentes tanto judíos como gentiles.
+- **[Corinto](/es/locations/corinth/)** -- La ciudad desde la cual Pablo escribe, durante su tercer viaje misionero (alrededor del año 57 d. C.).
+- **[Edén](/es/locations/eden/)** -- El escenario de fondo para la tipología Adán-Cristo del capítulo 5.
 
 ## Temas clave
 - **La justificación y sus frutos** -- Paz con Dios, acceso a la gracia, esperanza de gloria y el amor derramado por el Espíritu Santo

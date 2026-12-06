@@ -26,17 +26,17 @@ Esta semana recorre un terreno pastoral de extraordinaria amplitud. Primera de T
 
 ## Personajes clave
 
-- **[Pablo](/characters/paul/)** -- Apóstol, pasa de una libertad relativa (1 Timoteo, Tito) a su encarcelamiento final (2 Timoteo).
-- **[Timoteo](/characters/timothy/)** -- Delegado de Pablo en Éfeso, destinatario de la última carta de Pablo.
-- **[Tito](/characters/titus/)** -- Delegado de Pablo en Creta, convertido gentil y colaborador de confianza.
-- **[Onesíforo](/characters/onesiphorus/)** -- Amigo fiel que buscó a Pablo en Roma y no se avergonzó de sus cadenas.
-- **[Loida y Eunice](/characters/lois-and-eunice/)** -- Abuela y madre de Timoteo, que cultivaron su fe desde la niñez.
+- **[Pablo](/es/characters/paul/)** -- Apóstol, pasa de una libertad relativa (1 Timoteo, Tito) a su encarcelamiento final (2 Timoteo).
+- **[Timoteo](/es/characters/timothy/)** -- Delegado de Pablo en Éfeso, destinatario de la última carta de Pablo.
+- **[Tito](/es/characters/titus/)** -- Delegado de Pablo en Creta, convertido gentil y colaborador de confianza.
+- **[Onesíforo](/es/characters/onesiphorus/)** -- Amigo fiel que buscó a Pablo en Roma y no se avergonzó de sus cadenas.
+- **[Loida y Eunice](/es/characters/lois-and-eunice/)** -- Abuela y madre de Timoteo, que cultivaron su fe desde la niñez.
 
 ## Lugares clave
 
-- **[Éfeso](/locations/ephesus/)** -- Destino de Timoteo, importante ciudad de Asia Menor.
-- **[Creta](/locations/crete/)** -- Gran isla del Mediterráneo donde Tito está organizando iglesias.
-- **[Roma](/locations/rome/)** -- Ubicación de Pablo durante la redacción de 2 Timoteo, encarcelado por segunda y última vez.
+- **[Éfeso](/es/locations/ephesus/)** -- Destino de Timoteo, importante ciudad de Asia Menor.
+- **[Creta](/es/locations/crete/)** -- Gran isla del Mediterráneo donde Tito está organizando iglesias.
+- **[Roma](/es/locations/rome/)** -- Ubicación de Pablo durante la redacción de 2 Timoteo, encarcelado por segunda y última vez.
 
 ## Temas clave
 - **Contentamiento frente al amor al dinero** — La verdadera riqueza es la piedad con contentamiento; la búsqueda de riquezas lleva a la ruina y a la destrucción espiritual

@@ -28,17 +28,17 @@ Esta semana sirve de puente entre la sección 1 y la sección 2 de nuestro estud
 
 ## Personajes clave
 
-- **[Simón Pedro](/characters/peter/)** -- Un pescador galileo de Betsaida, radicado después en Cafarnaúm, que se convierte en el primer discípulo llamado y en el líder de los Doce. Su fe impulsiva y su fragilidad humana lo hacen una de las personalidades más vívidas de los Evangelios.
-- **[Andrés](/characters/andrew/)** -- El hermano de Simón Pedro, también pescador, que según el relato de Juan fue primero discípulo de Juan el Bautista antes de seguir a Jesús. Se le presenta constantemente como el que lleva a otros a Jesús.
-- **[Jacobo](/characters/james/) y [Juan](/characters/john/) (los hijos de Zebedeo)** -- Socios de Simón y Andrés en el negocio de la pesca. Jesús los llamará más tarde *Boanerges*, "Hijos del Trueno", lo que sugiere temperamentos apasionados. Forman, con Pedro, el círculo íntimo de los Doce.
-- **[Leví/Mateo](/characters/levi-matthew/)** -- Un recaudador de impuestos sentado en su puesto en Cafarnaúm, llamado a seguir a Jesús en una escena que escandaliza a los fariseos. Representa a los marginados sociales a quienes Jesús busca deliberadamente.
-- **[Los amigos del paralítico](/characters/paralytics-friends/)** -- Cuatro hombres anónimos cuya determinación de llevar a su amigo paralítico a Jesús los lleva a abrir un agujero en un techo. Su fe se convierte en la ocasión para la afirmación más provocadora de Jesús hasta ese momento: la autoridad para perdonar pecados.
+- **[Simón Pedro](/es/characters/peter/)** -- Un pescador galileo de Betsaida, radicado después en Cafarnaúm, que se convierte en el primer discípulo llamado y en el líder de los Doce. Su fe impulsiva y su fragilidad humana lo hacen una de las personalidades más vívidas de los Evangelios.
+- **[Andrés](/es/characters/andrew/)** -- El hermano de Simón Pedro, también pescador, que según el relato de Juan fue primero discípulo de Juan el Bautista antes de seguir a Jesús. Se le presenta constantemente como el que lleva a otros a Jesús.
+- **[Jacobo](/es/characters/james/) y [Juan](/es/characters/john/) (los hijos de Zebedeo)** -- Socios de Simón y Andrés en el negocio de la pesca. Jesús los llamará más tarde *Boanerges*, "Hijos del Trueno", lo que sugiere temperamentos apasionados. Forman, con Pedro, el círculo íntimo de los Doce.
+- **[Leví/Mateo](/es/characters/levi-matthew/)** -- Un recaudador de impuestos sentado en su puesto en Cafarnaúm, llamado a seguir a Jesús en una escena que escandaliza a los fariseos. Representa a los marginados sociales a quienes Jesús busca deliberadamente.
+- **[Los amigos del paralítico](/es/characters/paralytics-friends/)** -- Cuatro hombres anónimos cuya determinación de llevar a su amigo paralítico a Jesús los lleva a abrir un agujero en un techo. Su fe se convierte en la ocasión para la afirmación más provocadora de Jesús hasta ese momento: la autoridad para perdonar pecados.
 
 ## Lugares clave
 
-- **[El mar de Galilea](/locations/sea-of-galilee/)** -- El lago de agua dulce en el corazón económico de la región, cuya industria pesquera conectaba a Galilea con redes comerciales más amplias.
-- **[Cafarnaúm](/locations/capernaum/)** -- Una próspera aldea de pescadores en la orilla noroeste del mar de Galilea que se convierte en el pueblo adoptivo de Jesús y en la base de Su ministerio en Galilea.
-- **[La sinagoga de Nazaret](/locations/nazareth/)** -- La sinagoga del pueblo natal de Jesús, donde Él declara que la Escritura de Isaías "se ha cumplido" ante quienes la han oído, y es rechazado con violencia.
+- **[El mar de Galilea](/es/locations/sea-of-galilee/)** -- El lago de agua dulce en el corazón económico de la región, cuya industria pesquera conectaba a Galilea con redes comerciales más amplias.
+- **[Cafarnaúm](/es/locations/capernaum/)** -- Una próspera aldea de pescadores en la orilla noroeste del mar de Galilea que se convierte en el pueblo adoptivo de Jesús y en la base de Su ministerio en Galilea.
+- **[La sinagoga de Nazaret](/es/locations/nazareth/)** -- La sinagoga del pueblo natal de Jesús, donde Él declara que la Escritura de Isaías "se ha cumplido" ante quienes la han oído, y es rechazado con violencia.
 
 ## Temas clave
 

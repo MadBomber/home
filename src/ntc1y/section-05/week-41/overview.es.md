@@ -31,17 +31,17 @@ Filipenses 1 introduce el tema de la colaboración en el evangelio y el famoso d
 
 ## Personajes clave
 
-- **[Pablo](/characters/paul/)** -- Apóstol que escribe desde la prisión, encadenado a guardias romanos y, sin embargo, rebosante de gozo y de visión teológica.
+- **[Pablo](/es/characters/paul/)** -- Apóstol que escribe desde la prisión, encadenado a guardias romanos y, sin embargo, rebosante de gozo y de visión teológica.
 - **La iglesia de Éfeso** -- Una congregación predominantemente gentil que necesita comprender su nueva identidad y sus nuevas relaciones en Cristo.
 - **La iglesia de Filipos** -- La congregación más amada de Pablo, colaboradores en el evangelio desde el principio, ubicada en una orgullosa colonia romana.
-- **[Timoteo](/characters/timothy/)** -- Colaborador de confianza de Pablo, recomendado a los filipenses como alguien que se preocupa genuinamente por su bienestar.
-- **[Epafrodito](/characters/epaphroditus/)** -- El mensajero de los filipenses a Pablo, que estuvo a punto de morir de enfermedad mientras servía al apóstol.
+- **[Timoteo](/es/characters/timothy/)** -- Colaborador de confianza de Pablo, recomendado a los filipenses como alguien que se preocupa genuinamente por su bienestar.
+- **[Epafrodito](/es/characters/epaphroditus/)** -- El mensajero de los filipenses a Pablo, que estuvo a punto de morir de enfermedad mientras servía al apóstol.
 
 ## Lugares clave
 
-- **[Éfeso](/locations/ephesus/)** -- La gran ciudad de Asia Menor cuya iglesia recibe la visión cósmica de Pablo del cuerpo de Cristo.
-- **[Filipos](/locations/philippi/)** -- Colonia romana en Macedonia, lugar del encarcelamiento de Pablo y Silas y del terremoto que los liberó (Hechos 16).
-- **[Roma (o lugar de encarcelamiento)](/locations/rome/)** -- Donde Pablo escribe ambas cartas, encadenado a miembros de la guardia imperial (pretorio).
+- **[Éfeso](/es/locations/ephesus/)** -- La gran ciudad de Asia Menor cuya iglesia recibe la visión cósmica de Pablo del cuerpo de Cristo.
+- **[Filipos](/es/locations/philippi/)** -- Colonia romana en Macedonia, lugar del encarcelamiento de Pablo y Silas y del terremoto que los liberó (Hechos 16).
+- **[Roma (o lugar de encarcelamiento)](/es/locations/rome/)** -- Donde Pablo escribe ambas cartas, encadenado a miembros de la guardia imperial (pretorio).
 
 ## Temas clave
 - **Andar en luz y en amor** -- La vida ética fluye de la identidad en Cristo, no del mero esfuerzo moral

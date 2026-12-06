@@ -28,17 +28,17 @@ Segunda y Tercera de Juan son los dos libros más cortos del Nuevo Testamento --
 
 ## Personajes clave
 
-- **[Juan ("el Anciano")](/characters/john/)** -- El discípulo amado, último apóstol sobreviviente, escribe desde Éfeso cerca del final de su vida (c. 85-95 d. C.).
+- **[Juan ("el Anciano")](/es/characters/john/)** -- El discípulo amado, último apóstol sobreviviente, escribe desde Éfeso cerca del final de su vida (c. 85-95 d. C.).
 - **Los secesionistas** -- Antiguos miembros de la comunidad que negaron la encarnación y se apartaron, lo que motivó las cartas de Juan.
-- **[Gayo](/characters/third-john/)** -- Creyente fiel elogiado por Juan por su hospitalidad con los misioneros itinerantes (3 Juan).
-- **[Diótrefes](/characters/third-john/)** -- Líder de iglesia a quien le gusta ser el primero y que se niega a reconocer la autoridad de Juan (3 Juan).
-- **[Demetrio](/characters/third-john/)** -- Hombre de quien todos dan buen testimonio, y la verdad misma también (3 Juan).
+- **[Gayo](/es/characters/third-john/)** -- Creyente fiel elogiado por Juan por su hospitalidad con los misioneros itinerantes (3 Juan).
+- **[Diótrefes](/es/characters/third-john/)** -- Líder de iglesia a quien le gusta ser el primero y que se niega a reconocer la autoridad de Juan (3 Juan).
+- **[Demetrio](/es/characters/third-john/)** -- Hombre de quien todos dan buen testimonio, y la verdad misma también (3 Juan).
 
 ## Lugares clave
 
-- **[Éfeso](/locations/ephesus/)** -- La base probable del ministerio de Juan y el centro de la comunidad juanina.
-- **[Asia Menor](/locations/asia-minor/)** -- La región más amplia de iglesias en casas a las que se dirigen las cartas circulares de Juan.
-- **[La iglesia en la casa de "la señora escogida"](/locations/asia-minor/)** -- La congregación específica a la que 2 Juan advierte sobre los falsos maestros.
+- **[Éfeso](/es/locations/ephesus/)** -- La base probable del ministerio de Juan y el centro de la comunidad juanina.
+- **[Asia Menor](/es/locations/asia-minor/)** -- La región más amplia de iglesias en casas a las que se dirigen las cartas circulares de Juan.
+- **[La iglesia en la casa de "la señora escogida"](/es/locations/asia-minor/)** -- La congregación específica a la que 2 Juan advierte sobre los falsos maestros.
 
 ## Temas clave
 - **Dios es luz** -- El carácter fundamental de Dios como santidad pura y radiante en la que no hay ninguna tiniebla, lo cual establece el marco moral para una vida cristiana auténtica

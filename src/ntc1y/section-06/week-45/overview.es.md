@@ -28,18 +28,18 @@ Estos cinco días nos llevan del lecho de muerte de Pablo a las alturas teológi
 
 ## Personajes clave
 
-- **[Pablo](/characters/paul/)** -- Apóstol que escribe su última carta desde su encarcelamiento en Roma.
-- **[Timoteo](/characters/timothy/)** -- Hijo espiritual y compañero de ministerio de Pablo, pastor en Éfeso.
-- **[Demas](/characters/demas/)** -- Antiguo compañero que abandonó a Pablo, "habiendo amado este mundo presente".
-- **[Lucas](/characters/luke/)** -- El único compañero que permanece con Pablo.
-- **[Marcos](/characters/john-mark/)** -- Restaurado al favor de Pablo tras la ruptura anterior con Bernabé.
-- **[Jesucristo](/characters/jesus/)** -- El Hijo por medio de quien Dios ha hablado, superior a los ángeles.
+- **[Pablo](/es/characters/paul/)** -- Apóstol que escribe su última carta desde su encarcelamiento en Roma.
+- **[Timoteo](/es/characters/timothy/)** -- Hijo espiritual y compañero de ministerio de Pablo, pastor en Éfeso.
+- **[Demas](/es/characters/demas/)** -- Antiguo compañero que abandonó a Pablo, "habiendo amado este mundo presente".
+- **[Lucas](/es/characters/luke/)** -- El único compañero que permanece con Pablo.
+- **[Marcos](/es/characters/john-mark/)** -- Restaurado al favor de Pablo tras la ruptura anterior con Bernabé.
+- **[Jesucristo](/es/characters/jesus/)** -- El Hijo por medio de quien Dios ha hablado, superior a los ángeles.
 
 ## Lugares clave
 
-- **[Roma](/locations/rome/)** -- Segundo encarcelamiento de Pablo, probablemente en la prisión Mamertina.
-- **[Éfeso](/locations/ephesus/)** -- Donde Timoteo servía como pastor.
-- **[Troas](/locations/troas/)** -- Donde Pablo dejó su capa y sus rollos con Carpo.
+- **[Roma](/es/locations/rome/)** -- Segundo encarcelamiento de Pablo, probablemente en la prisión Mamertina.
+- **[Éfeso](/es/locations/ephesus/)** -- Donde Timoteo servía como pastor.
+- **[Troas](/es/locations/troas/)** -- Donde Pablo dejó su capa y sus rollos con Carpo.
 
 ## Temas clave
 - **Perseverancia en el sufrimiento** -- La vida cristiana exige resistir en medio de las dificultades

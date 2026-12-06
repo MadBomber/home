@@ -13,15 +13,17 @@ layout: default
   <% _mv_url = nil %>
   <% if _has_mv && data.study_slug && data.week && data.type != "memory_verse" %>
   <%
-    _mv = site.resources.find { |r|
+    # Both languages' verse pages match; prefer the one in this page's language.
+    _mv_all = site.resources.select { |r|
       r.data[:study_slug] == data.study_slug &&
       r.data[:week].to_i  == data.week.to_i  &&
       r.data[:type]       == "memory_verse"
     }
+    _mv = _mv_all.find { |r| r.data[:locale].to_s == site.locale.to_s } || _mv_all.first
     _mv_slug  = data.study_slug
     _mv_pfx   = _mv_slug ? "/#{_mv_slug}" : ""
     _mv_phase = _mv ? site.data.send(_mv_slug.gsub('-','_')).week_phases.transform_keys(&:to_i)[data.week.to_i] : nil
-    _mv_url   = _mv && _mv_phase ? "#{_mv_pfx}/#{_mv_phase}/week-#{'%02d' % data.week.to_i}/memory-verse/" : nil
+    _mv_url   = _mv && _mv_phase ? localized_path("#{_mv_pfx}/#{_mv_phase}/week-#{'%02d' % data.week.to_i}/memory-verse/") : nil
   %>
   <%= render "memory_verse_callout", mv: _mv, mv_url: _mv_url, week: data.week, hide_book_link: false %>
   <% end %>
@@ -37,7 +39,7 @@ layout: default
       _qz_data  = site.data.send(data.study_slug.gsub("-", "_"))
       _qz_weeks = _qz_data && _qz_data[:quiz] && _qz_data[:quiz][:weeks]
       _qz_any   = _qz_weeks && _qz_weeks.keys.any? { |k| k.to_i < data.week.to_i }
-      _qz_url   = _qz_any ? "#{relative_url("/#{data.study_slug}/quiz/")}?week=#{data.week.to_i}" : nil
+      _qz_url   = _qz_any ? "#{relative_url(localized_path("/#{data.study_slug}/quiz/"))}?week=#{data.week.to_i}" : nil
     end
   %>
   <% if _qz_url %>
@@ -66,7 +68,7 @@ layout: default
     <p class="week-when">
       <em>When am I?</em> This week's readings sit near
       <strong><%= _tl_n < 0 ? "#{-_tl_n} BC" : "AD #{_tl_n}" %></strong> --
-      <a href="<%= relative_url "/#{data.study_slug}/timeline/" %>#week-<%= "%02d" % data.week.to_i %>" target="_blank" rel="noopener">see this week on the timeline</a>.
+      <a href="<%= relative_url localized_path("/#{data.study_slug}/timeline/") %>#week-<%= "%02d" % data.week.to_i %>" target="_blank" rel="noopener">see this week on the timeline</a>.
     </p>
   <% end %>
 
@@ -91,6 +93,7 @@ layout: default
     max_week     = week_phases.keys.max
     phase_dir    = week_phases[week]
     week_base    = "#{_study_pfx}/#{phase_dir}/week-#{week_fmt}"
+    # Every link below stays in this page's language where that page exists.
     current_path = resource.relative_url.to_s.delete_prefix(site.base_path.to_s).chomp("/")
     prev_week    = week > 1 ? week - 1 : nil
     next_week    = week < max_week ? week + 1 : nil
@@ -99,7 +102,7 @@ layout: default
   %>
   <nav class="week-nav">
     <% if prev_week %>
-      <a href="<%= relative_url "#{_study_pfx}/#{prev_phase}/week-#{'%02d' % prev_week}/overview/" %>" class="week-nav-arrow">&larr; Week <%= prev_week %></a>
+      <a href="<%= relative_url localized_path("#{_study_pfx}/#{prev_phase}/week-#{'%02d' % prev_week}/overview/") %>" class="week-nav-arrow">&larr; Week <%= prev_week %></a>
     <% else %>
       <span class="week-nav-arrow"></span>
     <% end %>
@@ -115,6 +118,7 @@ layout: default
           ["Discussion",  "#{week_base}/discussion/"],
         ]
         pages << ["Verse", "#{week_base}/memory-verse/"] if _has_mv
+        pages = pages.map { |label, path| [label, localized_path(path)] }
       %>
       <% pages.each do |label, path| %>
         <% is_current = current_path == path.chomp("/") %>
@@ -122,7 +126,7 @@ layout: default
       <% end %>
     </div>
     <% if next_week %>
-      <a href="<%= relative_url "#{_study_pfx}/#{next_phase}/week-#{'%02d' % next_week}/overview/" %>" class="week-nav-arrow">Week <%= next_week %> &rarr;</a>
+      <a href="<%= relative_url localized_path("#{_study_pfx}/#{next_phase}/week-#{'%02d' % next_week}/overview/") %>" class="week-nav-arrow">Week <%= next_week %> &rarr;</a>
     <% else %>
       <span class="week-nav-arrow"></span>
     <% end %>

@@ -28,25 +28,25 @@ El Evangelio de Juan añade profundidad teológica a los acontecimientos milagro
 
 ## Personajes clave
 
-- **[Jesús](/characters/jesus/)** -- Hacedor de milagros cuyas señales apuntan a Su identidad divina y Su misión mesiánica.
-- **[Los Doce](/characters/the-twelve/)** -- Enviados en su primera misión independiente con autoridad sobre los espíritus inmundos.
-- **[Juan el Bautista](/characters/john-the-baptist/)** -- Martirizado por Herodes Antipas; su muerte prefigura la de Jesús.
-- **[Herodes Antipas](/characters/herod-antipas/)** -- Tetrarca cuya culpa y debilidad política conducen a la ejecución de Juan.
-- **[Herodías y Salomé](/characters/herodias/)** -- La esposa y la hijastra cuyo rencor y cuya danza sellan el destino de Juan.
-- **[Jairo](/characters/jairus/)** -- Principal de la sinagoga cuya fe es puesta a prueba por la demora y la muerte.
-- **[La mujer con flujo de sangre](/characters/hemorrhaging-woman/)** -- Doce años de sufrimiento terminan con un toque de fe.
-- **[El endemoniado geraseno](/characters/gerasene-demoniac/)** -- Hombre liberado que se convierte en el primer evangelista gentil.
+- **[Jesús](/es/characters/jesus/)** -- Hacedor de milagros cuyas señales apuntan a Su identidad divina y Su misión mesiánica.
+- **[Los Doce](/es/characters/the-twelve/)** -- Enviados en su primera misión independiente con autoridad sobre los espíritus inmundos.
+- **[Juan el Bautista](/es/characters/john-the-baptist/)** -- Martirizado por Herodes Antipas; su muerte prefigura la de Jesús.
+- **[Herodes Antipas](/es/characters/herod-antipas/)** -- Tetrarca cuya culpa y debilidad política conducen a la ejecución de Juan.
+- **[Herodías y Salomé](/es/characters/herodias/)** -- La esposa y la hijastra cuyo rencor y cuya danza sellan el destino de Juan.
+- **[Jairo](/es/characters/jairus/)** -- Principal de la sinagoga cuya fe es puesta a prueba por la demora y la muerte.
+- **[La mujer con flujo de sangre](/es/characters/hemorrhaging-woman/)** -- Doce años de sufrimiento terminan con un toque de fe.
+- **[El endemoniado geraseno](/es/characters/gerasene-demoniac/)** -- Hombre liberado que se convierte en el primer evangelista gentil.
 - **El enfermo de Betesda** -- Treinta y ocho años de espera, sanado con una palabra.
 
 ## Lugares clave
 
-- **[La región de los gerasenos](/locations/gerasenes/)** -- Territorio gentil al este del mar de Galilea.
-- **[Nazaret](/locations/nazareth/)** -- El pueblo natal de Jesús, escenario del rechazo.
-- **[Maqueronte](/locations/machaerus/)** -- La fortaleza de Herodes al este del mar Muerto donde Juan fue ejecutado.
-- **[Betsaida](/locations/bethsaida/)** -- Cerca del lugar de la alimentación de los 5000.
-- **[El mar de Galilea](/locations/sea-of-galilee/)** -- Escenario de la caminata sobre el agua.
-- **[El estanque de Betesda](/locations/pool-of-bethesda/)** -- Lugar de Jerusalén donde el enfermo es sanado, cerca de la puerta de las Ovejas.
-- **[Cafarnaúm](/locations/capernaum/)** -- La sinagoga donde comienza el discurso del pan de vida.
+- **[La región de los gerasenos](/es/locations/gerasenes/)** -- Territorio gentil al este del mar de Galilea.
+- **[Nazaret](/es/locations/nazareth/)** -- El pueblo natal de Jesús, escenario del rechazo.
+- **[Maqueronte](/es/locations/machaerus/)** -- La fortaleza de Herodes al este del mar Muerto donde Juan fue ejecutado.
+- **[Betsaida](/es/locations/bethsaida/)** -- Cerca del lugar de la alimentación de los 5000.
+- **[El mar de Galilea](/es/locations/sea-of-galilee/)** -- Escenario de la caminata sobre el agua.
+- **[El estanque de Betesda](/es/locations/pool-of-bethesda/)** -- Lugar de Jerusalén donde el enfermo es sanado, cerca de la puerta de las Ovejas.
+- **[Cafarnaúm](/es/locations/capernaum/)** -- La sinagoga donde comienza el discurso del pan de vida.
 
 ## Temas clave
 - **La identidad de Jesús** -- Cada milagro impone la pregunta de quién es Jesús

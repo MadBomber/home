@@ -17,7 +17,7 @@ title: Key Locations
 
 <%
   locs = site.collections.pages.resources
-             .select { |r| r.data.location_type }
+             .select { |r| r.data.location_type && r.data.locale.to_s == site.locale.to_s }
              .sort_by { |r| r.data.title.to_s }
   geographic = locs.select { |r| r.data.location_type == "geographic" }
   symbolic   = locs.select { |r| r.data.location_type == "symbolic" }

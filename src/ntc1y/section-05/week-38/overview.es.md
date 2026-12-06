@@ -27,22 +27,22 @@ Hechos 21-22 nos sumerge luego en la crisis. A pesar de las repetidas advertenci
 
 ## Personajes clave
 
-- **[Pablo](/characters/paul/)** -- Apóstol que termina su carta a Roma y viaja hacia Jerusalén sabiendo plenamente que le espera el sufrimiento.
-- **[Febe](/characters/phoebe/)** -- Diaconisa de la iglesia en Cencrea, a quien se le confió la entrega de la carta a los Romanos.
-- **[Priscila y Aquila](/characters/priscilla-and-aquila/)** -- Colaboradores de Pablo, que arriesgaron su propio cuello por la vida de él.
-- **[Eutico](/characters/eutychus/)** -- Joven de Troas que cayó desde una ventana durante el sermón de Pablo y fue resucitado.
-- **[Agabo](/characters/agabus/)** -- Profeta de Judea que predijo el arresto de Pablo con una dramática acción simbólica.
+- **[Pablo](/es/characters/paul/)** -- Apóstol que termina su carta a Roma y viaja hacia Jerusalén sabiendo plenamente que le espera el sufrimiento.
+- **[Febe](/es/characters/phoebe/)** -- Diaconisa de la iglesia en Cencrea, a quien se le confió la entrega de la carta a los Romanos.
+- **[Priscila y Aquila](/es/characters/priscilla-and-aquila/)** -- Colaboradores de Pablo, que arriesgaron su propio cuello por la vida de él.
+- **[Eutico](/es/characters/eutychus/)** -- Joven de Troas que cayó desde una ventana durante el sermón de Pablo y fue resucitado.
+- **[Agabo](/es/characters/agabus/)** -- Profeta de Judea que predijo el arresto de Pablo con una dramática acción simbólica.
 - **Los ancianos de Éfeso** -- Supervisores convocados a Mileto para el discurso de despedida de Pablo.
-- **[Santiago](/characters/james-brother-of-jesus/)** -- Líder de la iglesia de Jerusalén que aconseja a Pablo purificarse junto con cuatro hombres que completan un voto nazareo y pagar sus gastos.
-- **[Claudio Lisias](/characters/claudius-lysias/)** -- Tribuno romano que arresta a Pablo en el templo y descubre su ciudadanía romana.
+- **[Santiago](/es/characters/james-brother-of-jesus/)** -- Líder de la iglesia de Jerusalén que aconseja a Pablo purificarse junto con cuatro hombres que completan un voto nazareo y pagar sus gastos.
+- **[Claudio Lisias](/es/characters/claudius-lysias/)** -- Tribuno romano que arresta a Pablo en el templo y descubre su ciudadanía romana.
 
 ## Lugares clave
 
-- **[Corinto / Cencrea](/locations/corinth/)** -- Donde se escribió Romanos y donde Febe servía como diaconisa.
-- **[Troas](/locations/troas/)** -- Donde Eutico cayó y fue restaurado; el lugar de la enseñanza de Pablo durante toda la noche.
-- **[Mileto](/locations/miletus/)** -- Ciudad portuaria al sur de Éfeso donde Pablo pronunció su despedida a los ancianos.
-- **[Jerusalén](/locations/jerusalem/)** -- El templo donde Pablo fue arrestado cerca del final de los ritos de purificación.
-- **[La fortaleza Antonia](/locations/praetorium/)** -- La guarnición romana que dominaba el templo, desde cuyas gradas Pablo se dirigió a la multitud.
+- **[Corinto / Cencrea](/es/locations/corinth/)** -- Donde se escribió Romanos y donde Febe servía como diaconisa.
+- **[Troas](/es/locations/troas/)** -- Donde Eutico cayó y fue restaurado; el lugar de la enseñanza de Pablo durante toda la noche.
+- **[Mileto](/es/locations/miletus/)** -- Ciudad portuaria al sur de Éfeso donde Pablo pronunció su despedida a los ancianos.
+- **[Jerusalén](/es/locations/jerusalem/)** -- El templo donde Pablo fue arrestado cerca del final de los ritos de purificación.
+- **[La fortaleza Antonia](/es/locations/praetorium/)** -- La guarnición romana que dominaba el templo, desde cuyas gradas Pablo se dirigió a la multitud.
 
 ## Temas clave
 - **El evangelio crea comunidad** -- Romanos 15-16 revelan una red de relaciones que abarca ciudades, etnias y clases sociales, todas unidas por el evangelio

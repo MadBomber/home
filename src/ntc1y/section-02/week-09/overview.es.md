@@ -28,24 +28,24 @@ Los relatos de la semana llevan a la práctica esta lógica de cruzar fronteras.
 
 ## Personajes clave
 
-- **[Jesús](/characters/jesus/)** -- El pan de vida que alimenta, sana y revela Su identidad divina.
-- **[Los Doce](/characters/the-twelve/)** -- Confrontados con el costo de seguir a un Mesías que desafía las expectativas.
-- **[Pedro](/characters/peter/)** -- Portavoz que declara: "Señor, ¿a quién iremos? Tú tienes palabras de vida eterna".
-- **[Judas](/characters/judas-iscariot/)** -- Identificado anticipadamente como traidor, aun cuando los demás permanecen.
-- **[Los fariseos y escribas](/characters/pharisees/)** -- Quienes cuestionan a Jesús sobre las leyes de pureza y la tradición.
-- **[La mujer sirofenicia/cananea](/characters/syrophoenician-woman/)** -- Una gentil cuya fe persiste a pesar del aparente rechazo.
-- **[Herodes Antipas](/characters/herod-antipas/)** -- El gobernante que ejecuta a Juan el Bautista bajo presión política.
-- **[Herodías y su hija](/characters/herodias/)** -- Instigadoras de la decapitación de Juan.
+- **[Jesús](/es/characters/jesus/)** -- El pan de vida que alimenta, sana y revela Su identidad divina.
+- **[Los Doce](/es/characters/the-twelve/)** -- Confrontados con el costo de seguir a un Mesías que desafía las expectativas.
+- **[Pedro](/es/characters/peter/)** -- Portavoz que declara: "Señor, ¿a quién iremos? Tú tienes palabras de vida eterna".
+- **[Judas](/es/characters/judas-iscariot/)** -- Identificado anticipadamente como traidor, aun cuando los demás permanecen.
+- **[Los fariseos y escribas](/es/characters/pharisees/)** -- Quienes cuestionan a Jesús sobre las leyes de pureza y la tradición.
+- **[La mujer sirofenicia/cananea](/es/characters/syrophoenician-woman/)** -- Una gentil cuya fe persiste a pesar del aparente rechazo.
+- **[Herodes Antipas](/es/characters/herod-antipas/)** -- El gobernante que ejecuta a Juan el Bautista bajo presión política.
+- **[Herodías y su hija](/es/characters/herodias/)** -- Instigadoras de la decapitación de Juan.
 
 ## Lugares clave
 
-- **[La sinagoga de Cafarnaúm](/locations/capernaum/)** -- Donde Jesús pronuncia el discurso del pan de vida.
-- **[El mar de Galilea](/locations/sea-of-galilee/)** -- Lugar de la alimentación de los 5000 y de la caminata de Jesús sobre el agua.
-- **[Genesaret](/locations/sea-of-galilee/)** -- La fértil llanura en la orilla noroeste del lago donde Jesús desembarca después de caminar sobre el agua.
-- **[La región de Tiro y Sidón](/locations/tyre-sidon/)** -- Territorio gentil donde Jesús se encuentra con la mujer sirofenicia.
-- **[La Decápolis](/locations/decapolis/)** -- Región gentil al este del mar de Galilea, escenario de sanidades.
-- **[Betsaida](/locations/bethsaida/)** -- Aldea donde el ciego es sanado por etapas.
-- **[Maqueronte](/locations/machaerus/)** -- La fortaleza de Herodes donde Juan el Bautista fue encarcelado y ejecutado.
+- **[La sinagoga de Cafarnaúm](/es/locations/capernaum/)** -- Donde Jesús pronuncia el discurso del pan de vida.
+- **[El mar de Galilea](/es/locations/sea-of-galilee/)** -- Lugar de la alimentación de los 5000 y de la caminata de Jesús sobre el agua.
+- **[Genesaret](/es/locations/sea-of-galilee/)** -- La fértil llanura en la orilla noroeste del lago donde Jesús desembarca después de caminar sobre el agua.
+- **[La región de Tiro y Sidón](/es/locations/tyre-sidon/)** -- Territorio gentil donde Jesús se encuentra con la mujer sirofenicia.
+- **[La Decápolis](/es/locations/decapolis/)** -- Región gentil al este del mar de Galilea, escenario de sanidades.
+- **[Betsaida](/es/locations/bethsaida/)** -- Aldea donde el ciego es sanado por etapas.
+- **[Maqueronte](/es/locations/machaerus/)** -- La fortaleza de Herodes donde Juan el Bautista fue encarcelado y ejecutado.
 
 ## Temas clave
 - **Jesús como el pan de vida** -- Los milagros de alimentación apuntan más allá del sustento físico al alimento espiritual que solo Cristo puede dar

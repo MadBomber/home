@@ -28,20 +28,20 @@ Al final de la semana, vemos el patrón que definirá la existencia de la iglesi
 
 ## Personajes clave
 
-- **[Jesús](/characters/jesus/)** -- El Señor resucitado que da las instrucciones finales y asciende al Padre.
-- **[Pedro](/characters/peter/)** -- El negador transformado que se convierte en la voz principal de la iglesia primitiva.
-- **[Juan](/characters/john/)** -- Compañero de Pedro en la sanidad, la predicación y el arresto.
-- **[Los Doce](/characters/the-twelve/)** -- Ahora reconstituidos con Matías en lugar de Judas.
-- **[Ananías y Safira](/characters/ananias-and-sapphira/)** -- Matrimonio cuyo engaño acerca de su ofrenda termina en muerte repentina.
-- **[Gamaliel](/characters/gamaliel/)** -- Fariseo y maestro respetado que aconseja cautela hacia los apóstoles.
+- **[Jesús](/es/characters/jesus/)** -- El Señor resucitado que da las instrucciones finales y asciende al Padre.
+- **[Pedro](/es/characters/peter/)** -- El negador transformado que se convierte en la voz principal de la iglesia primitiva.
+- **[Juan](/es/characters/john/)** -- Compañero de Pedro en la sanidad, la predicación y el arresto.
+- **[Los Doce](/es/characters/the-twelve/)** -- Ahora reconstituidos con Matías en lugar de Judas.
+- **[Ananías y Safira](/es/characters/ananias-and-sapphira/)** -- Matrimonio cuyo engaño acerca de su ofrenda termina en muerte repentina.
+- **[Gamaliel](/es/characters/gamaliel/)** -- Fariseo y maestro respetado que aconseja cautela hacia los apóstoles.
 
 ## Lugares clave
 
-- **[El monte de los Olivos](/locations/mount-of-olives/)** -- Lugar de la ascensión de Jesús, al este de Jerusalén.
-- **[El aposento alto](/locations/upper-room/)** -- Donde los 120 se reunieron para orar antes de Pentecostés.
-- **[El templo (el pórtico de Salomón)](/locations/temple-jerusalem/)** -- Donde Pedro predica y ocurre la sanidad.
-- **[La puerta la Hermosa](/locations/temple-jerusalem/)** -- Entrada del templo donde el cojo es sanado.
-- **[El Sanedrín](/locations/temple-jerusalem/)** -- El concilio gobernante judío ante el cual son juzgados los apóstoles.
+- **[El monte de los Olivos](/es/locations/mount-of-olives/)** -- Lugar de la ascensión de Jesús, al este de Jerusalén.
+- **[El aposento alto](/es/locations/upper-room/)** -- Donde los 120 se reunieron para orar antes de Pentecostés.
+- **[El templo (el pórtico de Salomón)](/es/locations/temple-jerusalem/)** -- Donde Pedro predica y ocurre la sanidad.
+- **[La puerta la Hermosa](/es/locations/temple-jerusalem/)** -- Entrada del templo donde el cojo es sanado.
+- **[El Sanedrín](/es/locations/temple-jerusalem/)** -- El concilio gobernante judío ante el cual son juzgados los apóstoles.
 
 ## Temas clave
 - **El poder del Espíritu Santo** -- El Consolador prometido llega y transforma a discípulos temerosos en testigos valientes

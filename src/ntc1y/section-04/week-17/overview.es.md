@@ -28,19 +28,19 @@ El Discurso de despedida también presenta al Paráclito -- el Espíritu Santo a
 
 ## Personajes clave
 
-- **[Jesús](/characters/jesus/)** -- Anfitrión de la última cena de Pascua, que transforma una despedida en el fundamento del nuevo pacto.
-- **[Pedro](/characters/peter/)** -- Discípulo impulsivo cuya negación es anunciada de antemano, aun cuando Jesús ora por su restauración.
-- **[Judas Iscariote](/characters/judas-iscariot/)** -- El traidor que sale a la noche después de recibir el bocado.
-- **[Los Doce](/characters/the-twelve/)** -- Discípulos que discuten sobre la grandeza incluso en esta hora solemne.
-- **[El Espíritu Santo (Paráclito)](/characters/holy-spirit/)** -- El Consolador prometido que continuará la obra de Jesús después de Su partida.
-- **[Tomás](/characters/thomas/)** -- El que pregunta, cuya duda honesta suscita "Yo soy el camino, la verdad y la vida".
-- **[Felipe](/characters/philip/)** -- El discípulo cuya petición de ver al Padre revela cuánto les falta todavía por entender.
+- **[Jesús](/es/characters/jesus/)** -- Anfitrión de la última cena de Pascua, que transforma una despedida en el fundamento del nuevo pacto.
+- **[Pedro](/es/characters/peter/)** -- Discípulo impulsivo cuya negación es anunciada de antemano, aun cuando Jesús ora por su restauración.
+- **[Judas Iscariote](/es/characters/judas-iscariot/)** -- El traidor que sale a la noche después de recibir el bocado.
+- **[Los Doce](/es/characters/the-twelve/)** -- Discípulos que discuten sobre la grandeza incluso en esta hora solemne.
+- **[El Espíritu Santo (Paráclito)](/es/characters/holy-spirit/)** -- El Consolador prometido que continuará la obra de Jesús después de Su partida.
+- **[Tomás](/es/characters/thomas/)** -- El que pregunta, cuya duda honesta suscita "Yo soy el camino, la verdad y la vida".
+- **[Felipe](/es/characters/philip/)** -- El discípulo cuya petición de ver al Padre revela cuánto les falta todavía por entender.
 
 ## Lugares clave
 
-- **[El aposento alto](/locations/upper-room/)** -- Una sala grande y amueblada en Jerusalén, posiblemente en la casa de la familia de Juan Marcos, donde tiene lugar la Última Cena.
-- **[Jerusalén](/locations/jerusalem/)** -- La ciudad que se prepara para la Pascua, llena de peregrinos y de tensión política.
-- **[El templo](/locations/temple-jerusalem/)** -- El telón de fondo contra el cual los principales sacerdotes y los escribas traman el arresto de Jesús.
+- **[El aposento alto](/es/locations/upper-room/)** -- Una sala grande y amueblada en Jerusalén, posiblemente en la casa de la familia de Juan Marcos, donde tiene lugar la Última Cena.
+- **[Jerusalén](/es/locations/jerusalem/)** -- La ciudad que se prepara para la Pascua, llena de peregrinos y de tensión política.
+- **[El templo](/es/locations/temple-jerusalem/)** -- El telón de fondo contra el cual los principales sacerdotes y los escribas traman el arresto de Jesús.
 
 ## Temas clave
 - **Liderazgo de siervo** -- Jesús redefine la grandeza lavando pies y partiendo el pan, y derriba toda jerarquía humana

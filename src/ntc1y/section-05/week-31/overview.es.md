@@ -27,17 +27,17 @@ Estos capítulos están entre los más debatidos de los estudios paulinos, y toc
 
 ## Personajes clave
 
-- **[Pablo](/characters/paul/)** -- Apóstol que escribe desde Éfeso para corregir graves desórdenes en la adoración de la iglesia de Corinto.
-- **[Moisés](/characters/moses/)** -- Líder de Israel por el desierto, cuya generación sirve como ejemplo de advertencia.
+- **[Pablo](/es/characters/paul/)** -- Apóstol que escribe desde Éfeso para corregir graves desórdenes en la adoración de la iglesia de Corinto.
+- **[Moisés](/es/characters/moses/)** -- Líder de Israel por el desierto, cuya generación sirve como ejemplo de advertencia.
 - **Las facciones corintias** -- Grupos rivales dentro de la iglesia que han convertido la adoración en una exhibición de superioridad espiritual.
 - **Los miembros "débiles" y "fuertes"** -- Personas con distintos niveles de madurez espiritual cuyo cuidado mutuo es esencial para la salud del cuerpo.
 
 ## Lugares clave
 
-- **[Corinto](/locations/corinth/)** -- Rica ciudad portuaria repleta de templos paganos y fiestas idolátricas.
-- **[El desierto](/locations/mount-sinai/)** -- La peregrinación de cuarenta años de Israel, usada tipológicamente como advertencia a la iglesia.
-- **[Las iglesias domésticas](/locations/corinth/)** -- Casas particulares donde los creyentes corintios se reunían para adorar y celebrar la Cena del Señor.
-- **[Templos paganos](/locations/corinth/)** -- Lugares de fiestas idolátricas a las que algunos creyentes corintios seguían asistiendo.
+- **[Corinto](/es/locations/corinth/)** -- Rica ciudad portuaria repleta de templos paganos y fiestas idolátricas.
+- **[El desierto](/es/locations/mount-sinai/)** -- La peregrinación de cuarenta años de Israel, usada tipológicamente como advertencia a la iglesia.
+- **[Las iglesias domésticas](/es/locations/corinth/)** -- Casas particulares donde los creyentes corintios se reunían para adorar y celebrar la Cena del Señor.
+- **[Templos paganos](/es/locations/corinth/)** -- Lugares de fiestas idolátricas a las que algunos creyentes corintios seguían asistiendo.
 
 ## Temas clave
 - **Las fiestas idolátricas y la mesa del Señor** -- Participar en la adoración pagana es incompatible con participar del cuerpo y la sangre de Cristo

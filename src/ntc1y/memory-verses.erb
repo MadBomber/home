@@ -12,6 +12,7 @@ permalink: /ntc1y/memory-verses/
 <%
   _mvs = site.resources
     .select { |r| r.data[:study_slug] == data.study_slug && r.data[:type] == "memory_verse" }
+    .select { |r| r.data[:locale].to_s == site.locale.to_s }  # this page's language only
     .sort_by { |r| r.data[:week].to_i }
 %>
 

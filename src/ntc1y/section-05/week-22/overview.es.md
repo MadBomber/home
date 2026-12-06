@@ -28,19 +28,19 @@ La dispersión que sigue a la muerte de Esteban es una de las grandes ironías d
 
 ## Personajes clave
 
-- **[Esteban](/characters/stephen/)** -- Uno de los siete diáconos, el primer mártir cristiano, cuyo discurso reinterpreta la historia de Israel.
-- **[Felipe](/characters/philip-the-evangelist/)** -- Otro de los siete, que se convierte en el primer evangelista en Samaria y ante un funcionario de una corte africana.
-- **[Saulo de Tarso](/characters/paul/)** -- Presentado como un perseguidor celoso que aprueba la ejecución de Esteban.
-- **[Simón el mago](/characters/simon-the-sorcerer/)** -- Un hechicero samaritano cuya respuesta al evangelio revela motivos mezclados.
-- **[El eunuco etíope](/characters/ethiopian-eunuch/)** -- Un funcionario de la corte del reino de Meroe que se encuentra con el evangelio a través de Isaías 53.
-- **[Santiago](/characters/james-brother-of-jesus/)** -- El medio hermano de Jesús y líder de la iglesia de Jerusalén, autor de la carta.
+- **[Esteban](/es/characters/stephen/)** -- Uno de los siete diáconos, el primer mártir cristiano, cuyo discurso reinterpreta la historia de Israel.
+- **[Felipe](/es/characters/philip-the-evangelist/)** -- Otro de los siete, que se convierte en el primer evangelista en Samaria y ante un funcionario de una corte africana.
+- **[Saulo de Tarso](/es/characters/paul/)** -- Presentado como un perseguidor celoso que aprueba la ejecución de Esteban.
+- **[Simón el mago](/es/characters/simon-the-sorcerer/)** -- Un hechicero samaritano cuya respuesta al evangelio revela motivos mezclados.
+- **[El eunuco etíope](/es/characters/ethiopian-eunuch/)** -- Un funcionario de la corte del reino de Meroe que se encuentra con el evangelio a través de Isaías 53.
+- **[Santiago](/es/characters/james-brother-of-jesus/)** -- El medio hermano de Jesús y líder de la iglesia de Jerusalén, autor de la carta.
 
 ## Lugares clave
 
-- **[Jerusalén](/locations/jerusalem/)** -- Lugar del juicio y el martirio de Esteban, centro de la persecución inicial.
-- **[Samaria](/locations/sychar/)** -- Región de herencia mixta judía y gentil donde Felipe lleva el evangelio.
-- **[El camino de Gaza](/locations/gaza-road/)** -- Ruta desértica donde Felipe se encuentra con el eunuco etíope.
-- **[La diáspora](/locations/diaspora/)** -- Las comunidades dispersas de creyentes judíos a quienes Santiago escribe.
+- **[Jerusalén](/es/locations/jerusalem/)** -- Lugar del juicio y el martirio de Esteban, centro de la persecución inicial.
+- **[Samaria](/es/locations/sychar/)** -- Región de herencia mixta judía y gentil donde Felipe lleva el evangelio.
+- **[El camino de Gaza](/es/locations/gaza-road/)** -- Ruta desértica donde Felipe se encuentra con el eunuco etíope.
+- **[La diáspora](/es/locations/diaspora/)** -- Las comunidades dispersas de creyentes judíos a quienes Santiago escribe.
 
 ## Temas clave
 - **Liderazgo de servicio** -- El nombramiento de los siete demuestra que el ministerio práctico requiere cualidades espirituales

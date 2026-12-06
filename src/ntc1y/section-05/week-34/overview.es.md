@@ -29,17 +29,17 @@ El capítulo 12 contiene el asombroso relato de la experiencia visionaria de Pab
 
 ## Personajes clave
 
-- **[Pablo](/characters/paul/)** -- Apóstol que hace su defensa más apasionada y personal, gloriándose en la debilidad como prueba paradójica del ministerio auténtico.
+- **[Pablo](/es/characters/paul/)** -- Apóstol que hace su defensa más apasionada y personal, gloriándose en la debilidad como prueba paradójica del ministerio auténtico.
 - **Los "más eminentes apóstoles"** -- Falsos maestros cuya retórica pulida, exigencia de sostén económico y teología triunfalista contradecían directamente el evangelio de la cruz de Pablo.
-- **[Tito](/characters/titus/)** -- Emisario de confianza de Pablo que ayudó a organizar la colecta para Jerusalén y llevó la correspondencia de Pablo.
-- **[Satanás](/characters/satan/)** -- Señalado como la fuente de la "espina en la carne" de Pablo (12:7) y el poder detrás de los falsos apóstoles que se disfrazan de "ángeles de luz" (11:14).
+- **[Tito](/es/characters/titus/)** -- Emisario de confianza de Pablo que ayudó a organizar la colecta para Jerusalén y llevó la correspondencia de Pablo.
+- **[Satanás](/es/characters/satan/)** -- Señalado como la fuente de la "espina en la carne" de Pablo (12:7) y el poder detrás de los falsos apóstoles que se disfrazan de "ángeles de luz" (11:14).
 
 ## Lugares clave
 
-- **[Corinto](/locations/corinth/)** -- Rica ciudad portuaria griega; la atribulada iglesia que recibe esta carta.
-- **[Macedonia](/locations/macedonia/)** -- Provincia del norte de Grecia donde las iglesias generosas dieron el ejemplo que Pablo pone delante de Corinto.
-- **[Jerusalén](/locations/jerusalem/)** -- Destino de la colecta; la iglesia madre que lucha con la pobreza.
-- **[El tercer cielo / paraíso](/locations/heaven/)** -- El ámbito de la presencia de Dios al que Pablo fue arrebatado en su experiencia visionaria.
+- **[Corinto](/es/locations/corinth/)** -- Rica ciudad portuaria griega; la atribulada iglesia que recibe esta carta.
+- **[Macedonia](/es/locations/macedonia/)** -- Provincia del norte de Grecia donde las iglesias generosas dieron el ejemplo que Pablo pone delante de Corinto.
+- **[Jerusalén](/es/locations/jerusalem/)** -- Destino de la colecta; la iglesia madre que lucha con la pobreza.
+- **[El tercer cielo / paraíso](/es/locations/heaven/)** -- El ámbito de la presencia de Dios al que Pablo fue arrebatado en su experiencia visionaria.
 
 ## Temas clave
 - **Generosidad alegre** -- La propia naturaleza de Dios como dador supremo provee tanto el modelo como el poder para la generosidad humana

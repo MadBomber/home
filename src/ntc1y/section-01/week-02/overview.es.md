@@ -28,20 +28,20 @@ De la callada reverencia del templo somos lanzados al peligro político. El rela
 
 ## Personajes clave
 
-- **[Simeón](/characters/simeon/)** -- Un hombre piadoso de Jerusalén a quien el Espíritu Santo le había prometido que no moriría antes de ver al Mesías del Señor. Su profecía (el Nunc Dimittis) anuncia a Jesús como luz para los gentiles y gloria de Israel.
-- **[Ana](/characters/anna/)** -- Una profetisa de 84 años de la tribu de Aser que nunca se apartaba del templo, adorando noche y día con ayunos y oraciones. Reconoció de inmediato al niño Jesús y hablaba de Él a todos los que esperaban la redención.
-- **[Los magos](/characters/magi/)** -- Sabios del Oriente, probablemente de Persia o Babilonia, que siguieron una estrella para encontrar al rey recién nacido. Sus regalos de oro, incienso y mirra tienen un profundo significado simbólico.
-- **[Herodes el Grande](/characters/herod-the-great/)** -- El paranoico rey cliente de Roma en Judea que ordenó la matanza de los niños varones en Belén en un intento desesperado por eliminar a un rival de su trono.
-- **[Juan el Bautista](/characters/john-the-baptist/)** -- El precursor de Jesús, hijo de Zacarías e Isabel, que predicó un bautismo de arrepentimiento en el desierto de Judea y bautizó a Jesús en el río Jordán.
-- **[Jesús](/characters/jesus/)** -- Visto esta semana como un bebé en el templo, como un niño de doce años que asombra a los maestros, y como un hombre de unos treinta años que entra en el Jordán para ser bautizado y comenzar Su ministerio público.
+- **[Simeón](/es/characters/simeon/)** -- Un hombre piadoso de Jerusalén a quien el Espíritu Santo le había prometido que no moriría antes de ver al Mesías del Señor. Su profecía (el Nunc Dimittis) anuncia a Jesús como luz para los gentiles y gloria de Israel.
+- **[Ana](/es/characters/anna/)** -- Una profetisa de 84 años de la tribu de Aser que nunca se apartaba del templo, adorando noche y día con ayunos y oraciones. Reconoció de inmediato al niño Jesús y hablaba de Él a todos los que esperaban la redención.
+- **[Los magos](/es/characters/magi/)** -- Sabios del Oriente, probablemente de Persia o Babilonia, que siguieron una estrella para encontrar al rey recién nacido. Sus regalos de oro, incienso y mirra tienen un profundo significado simbólico.
+- **[Herodes el Grande](/es/characters/herod-the-great/)** -- El paranoico rey cliente de Roma en Judea que ordenó la matanza de los niños varones en Belén en un intento desesperado por eliminar a un rival de su trono.
+- **[Juan el Bautista](/es/characters/john-the-baptist/)** -- El precursor de Jesús, hijo de Zacarías e Isabel, que predicó un bautismo de arrepentimiento en el desierto de Judea y bautizó a Jesús en el río Jordán.
+- **[Jesús](/es/characters/jesus/)** -- Visto esta semana como un bebé en el templo, como un niño de doce años que asombra a los maestros, y como un hombre de unos treinta años que entra en el Jordán para ser bautizado y comenzar Su ministerio público.
 
 ## Lugares clave
 
-- **[El templo de Jerusalén](/locations/temple-jerusalem/)** -- Donde Jesús es presentado conforme a la Ley, donde Simeón y Ana lo encuentran, y donde el Jesús de doce años es hallado entre los maestros.
-- **[Belén](/locations/bethlehem/)** -- El lugar de nacimiento de Jesús y el sitio de la matanza de los inocentes ordenada por Herodes.
-- **[Egipto](/locations/egypt/)** -- Adonde José, María y Jesús huyen para escapar de Herodes, cumpliendo Oseas 11:1: "De Egipto llamé a Mi hijo".
-- **[Nazaret](/locations/nazareth/)** -- El pueblo de Galilea donde Jesús crece después de que la familia regresa de Egipto.
-- **[El río Jordán](/locations/jordan-river/)** -- Donde Juan el Bautista predica y bautiza, y donde Jesús es bautizado, marcando el comienzo de Su ministerio público.
+- **[El templo de Jerusalén](/es/locations/temple-jerusalem/)** -- Donde Jesús es presentado conforme a la Ley, donde Simeón y Ana lo encuentran, y donde el Jesús de doce años es hallado entre los maestros.
+- **[Belén](/es/locations/bethlehem/)** -- El lugar de nacimiento de Jesús y el sitio de la matanza de los inocentes ordenada por Herodes.
+- **[Egipto](/es/locations/egypt/)** -- Adonde José, María y Jesús huyen para escapar de Herodes, cumpliendo Oseas 11:1: "De Egipto llamé a Mi hijo".
+- **[Nazaret](/es/locations/nazareth/)** -- El pueblo de Galilea donde Jesús crece después de que la familia regresa de Egipto.
+- **[El río Jordán](/es/locations/jordan-river/)** -- Donde Juan el Bautista predica y bautiza, y donde Jesús es bautizado, marcando el comienzo de Su ministerio público.
 
 ## Temas clave
 

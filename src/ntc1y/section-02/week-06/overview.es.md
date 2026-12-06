@@ -28,20 +28,20 @@ La semana culmina con Jesús enviando a los Doce en su primera misión. Después
 
 ## Personajes clave
 
-- **[El centurión romano](/characters/centurion/)** -- Un oficial militar gentil cuya comprensión de la autoridad lo lleva a una fe extraordinaria que asombra incluso a Jesús. Reconoce que Jesús puede sanar con una palabra, así como un centurión manda a sus soldados con una palabra.
-- **[La viuda de Naín](/characters/widow-of-nain/)** -- Una mujer anónima que está sepultando a su único hijo, a quien Jesús resucita de entre los muertos en un acto de compasión que nadie pidió.
-- **[Juan el Bautista (en prisión)](/characters/john-the-baptist/)** -- Encarcelado por Herodes Antipas, Juan envía discípulos a preguntar si Jesús es verdaderamente el Mesías esperado, lo que provoca una de las autodescripciones más reveladoras de Jesús.
-- **[Jairo](/characters/jairus/)** -- Un principal de la sinagoga que cae a los pies de Jesús rogándole que sane a su hija moribunda, y cuya fe es puesta a prueba cuando la niña muere antes de que Jesús llegue.
-- **[Los doce apóstoles](/characters/the-twelve/)** -- Enviados ahora en su primera misión independiente, llevando la autoridad de Jesús para predicar, sanar y expulsar demonios en las aldeas de Galilea.
-- **[Mateo (Leví)](/characters/levi-matthew/)** -- Un recaudador de impuestos llamado desde su mesa de cobro para seguir a Jesús, que luego ofrece una cena que escandaliza a los fariseos.
+- **[El centurión romano](/es/characters/centurion/)** -- Un oficial militar gentil cuya comprensión de la autoridad lo lleva a una fe extraordinaria que asombra incluso a Jesús. Reconoce que Jesús puede sanar con una palabra, así como un centurión manda a sus soldados con una palabra.
+- **[La viuda de Naín](/es/characters/widow-of-nain/)** -- Una mujer anónima que está sepultando a su único hijo, a quien Jesús resucita de entre los muertos en un acto de compasión que nadie pidió.
+- **[Juan el Bautista (en prisión)](/es/characters/john-the-baptist/)** -- Encarcelado por Herodes Antipas, Juan envía discípulos a preguntar si Jesús es verdaderamente el Mesías esperado, lo que provoca una de las autodescripciones más reveladoras de Jesús.
+- **[Jairo](/es/characters/jairus/)** -- Un principal de la sinagoga que cae a los pies de Jesús rogándole que sane a su hija moribunda, y cuya fe es puesta a prueba cuando la niña muere antes de que Jesús llegue.
+- **[Los doce apóstoles](/es/characters/the-twelve/)** -- Enviados ahora en su primera misión independiente, llevando la autoridad de Jesús para predicar, sanar y expulsar demonios en las aldeas de Galilea.
+- **[Mateo (Leví)](/es/characters/levi-matthew/)** -- Un recaudador de impuestos llamado desde su mesa de cobro para seguir a Jesús, que luego ofrece una cena que escandaliza a los fariseos.
 
 ## Lugares clave
 
-- **[Cafarnaúm](/locations/capernaum/)** -- La base de operaciones de Jesús, donde el siervo del centurión es sanado, el paralítico es bajado por el techo y Mateo es llamado desde su mesa de cobro.
-- **[Naín](/locations/nain/)** -- Un pequeño pueblo a unos 40 kilómetros al suroeste de Cafarnaúm, cerca de la colina de More, donde Jesús resucita al hijo de una viuda.
-- **[El mar de Galilea](/locations/sea-of-galilee/)** -- El escenario de la tormenta calmada y el lugar desde donde Jesús enseña desde una barca.
-- **[Los pueblos de Galilea](/locations/galilee/)** -- La región más amplia a la que los Doce son enviados en su primera misión.
-- **[La región de los gadarenos/gerasenos](/locations/gerasenes/)** -- La orilla oriental del mar de Galilea, territorio gentil, donde Jesús se encuentra con los endemoniados entre los sepulcros.
+- **[Cafarnaúm](/es/locations/capernaum/)** -- La base de operaciones de Jesús, donde el siervo del centurión es sanado, el paralítico es bajado por el techo y Mateo es llamado desde su mesa de cobro.
+- **[Naín](/es/locations/nain/)** -- Un pequeño pueblo a unos 40 kilómetros al suroeste de Cafarnaúm, cerca de la colina de More, donde Jesús resucita al hijo de una viuda.
+- **[El mar de Galilea](/es/locations/sea-of-galilee/)** -- El escenario de la tormenta calmada y el lugar desde donde Jesús enseña desde una barca.
+- **[Los pueblos de Galilea](/es/locations/galilee/)** -- La región más amplia a la que los Doce son enviados en su primera misión.
+- **[La región de los gadarenos/gerasenos](/es/locations/gerasenes/)** -- La orilla oriental del mar de Galilea, territorio gentil, donde Jesús se encuentra con los endemoniados entre los sepulcros.
 
 ## Temas clave
 

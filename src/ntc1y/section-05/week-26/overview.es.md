@@ -28,25 +28,25 @@ La semana concluye en dos de los grandes centros intelectuales del mundo antiguo
 
 ## Personajes clave
 
-- **[Pablo](/characters/paul/)** -- Apóstol a los gentiles, que ahora emprende su segundo viaje misionero con el respaldo del concilio de Jerusalén.
-- **[Bernabé](/characters/barnabas/)** -- Antiguo compañero de Pablo, que se separa de él por la cuestión de llevar a Juan Marcos.
-- **[Silas (Silvano)](/characters/silas/)** -- Nuevo compañero de viaje de Pablo, profeta y ciudadano romano de la iglesia de Jerusalén.
-- **[Timoteo](/characters/timothy/)** -- Un joven discípulo de Listra, de madre judía y padre griego, que se convierte en el protegido de Pablo.
-- **[Santiago](/characters/james-brother-of-jesus/)** -- El hermano del Señor, que preside el concilio de Jerusalén y pronuncia su veredicto final.
-- **[Pedro](/characters/peter/)** -- Cuyo testimonio sobre el episodio de Cornelio aporta la evidencia decisiva en el concilio.
-- **[Lidia](/characters/lydia/)** -- Vendedora de telas de púrpura de Tiatira, la primera convertida europea.
-- **[El carcelero de Filipos](/characters/philippian-jailer/)** -- Un funcionario romano que se convierte junto con su casa después de un terremoto.
+- **[Pablo](/es/characters/paul/)** -- Apóstol a los gentiles, que ahora emprende su segundo viaje misionero con el respaldo del concilio de Jerusalén.
+- **[Bernabé](/es/characters/barnabas/)** -- Antiguo compañero de Pablo, que se separa de él por la cuestión de llevar a Juan Marcos.
+- **[Silas (Silvano)](/es/characters/silas/)** -- Nuevo compañero de viaje de Pablo, profeta y ciudadano romano de la iglesia de Jerusalén.
+- **[Timoteo](/es/characters/timothy/)** -- Un joven discípulo de Listra, de madre judía y padre griego, que se convierte en el protegido de Pablo.
+- **[Santiago](/es/characters/james-brother-of-jesus/)** -- El hermano del Señor, que preside el concilio de Jerusalén y pronuncia su veredicto final.
+- **[Pedro](/es/characters/peter/)** -- Cuyo testimonio sobre el episodio de Cornelio aporta la evidencia decisiva en el concilio.
+- **[Lidia](/es/characters/lydia/)** -- Vendedora de telas de púrpura de Tiatira, la primera convertida europea.
+- **[El carcelero de Filipos](/es/characters/philippian-jailer/)** -- Un funcionario romano que se convierte junto con su casa después de un terremoto.
 - **Jasón** -- Anfitrión de Pablo en Tesalónica, que es arrastrado ante las autoridades de la ciudad.
 
 ## Lugares clave
 
-- **[Jerusalén](/locations/jerusalem/)** -- Sede del concilio apostólico que resolvió la cuestión de los gentiles.
-- **[Listra](/locations/lystra/)** -- Ciudad natal de Timoteo, donde Pablo lo recluta para el viaje.
-- **[Troas](/locations/troas/)** -- La ciudad portuaria donde Pablo recibe la visión del macedonio.
-- **[Filipos](/locations/philippi/)** -- Colonia romana en Macedonia, la primera ciudad europea en recibir el evangelio.
-- **[Tesalónica](/locations/thessalonica/)** -- Capital de la provincia romana de Macedonia, donde estallan disturbios por la predicación de Pablo.
-- **[Berea](/locations/berea/)** -- Ciudad cuya comunidad judía es elogiada por escudriñar las Escrituras.
-- **[Atenas](/locations/athens/)** -- La capital intelectual del mundo griego, escenario del discurso en el Areópago.
+- **[Jerusalén](/es/locations/jerusalem/)** -- Sede del concilio apostólico que resolvió la cuestión de los gentiles.
+- **[Listra](/es/locations/lystra/)** -- Ciudad natal de Timoteo, donde Pablo lo recluta para el viaje.
+- **[Troas](/es/locations/troas/)** -- La ciudad portuaria donde Pablo recibe la visión del macedonio.
+- **[Filipos](/es/locations/philippi/)** -- Colonia romana en Macedonia, la primera ciudad europea en recibir el evangelio.
+- **[Tesalónica](/es/locations/thessalonica/)** -- Capital de la provincia romana de Macedonia, donde estallan disturbios por la predicación de Pablo.
+- **[Berea](/es/locations/berea/)** -- Ciudad cuya comunidad judía es elogiada por escudriñar las Escrituras.
+- **[Atenas](/es/locations/athens/)** -- La capital intelectual del mundo griego, escenario del discurso en el Areópago.
 
 ## Temas clave
 - **Solo la gracia para la salvación** -- El concilio de Jerusalén establece de manera definitiva que los gentiles son salvos por gracia mediante la fe, no por las obras de la ley

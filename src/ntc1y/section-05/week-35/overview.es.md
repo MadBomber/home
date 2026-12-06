@@ -27,17 +27,17 @@ Romanos 1-4 constituye la primera sección principal de la carta, y su argumento
 
 ## Personajes clave
 
-- **[Pablo](/characters/paul/)** -- Apóstol que escribe desde Corinto para presentarse a sí mismo y presentar su evangelio a la iglesia de Roma, que nunca ha visitado.
-- **[Abraham](/characters/abraham/)** -- El padre de Israel, cuya justificación por la fe (Génesis 15:6) provee el paradigma para todos los creyentes.
-- **[David](/characters/david/)** -- Citado como segundo testigo de la justificación aparte de las obras (Salmos 32:1-2).
+- **[Pablo](/es/characters/paul/)** -- Apóstol que escribe desde Corinto para presentarse a sí mismo y presentar su evangelio a la iglesia de Roma, que nunca ha visitado.
+- **[Abraham](/es/characters/abraham/)** -- El padre de Israel, cuya justificación por la fe (Génesis 15:6) provee el paradigma para todos los creyentes.
+- **[David](/es/characters/david/)** -- Citado como segundo testigo de la justificación aparte de las obras (Salmos 32:1-2).
 - **Los compañeros de viaje de Pablo** -- Sópater, Aristarco, Segundo, Gayo, Timoteo, Tíquico y Trófimo, representantes de las iglesias gentiles.
 
 ## Lugares clave
 
-- **[Corinto](/locations/corinth/)** -- Donde Pablo escribe Romanos durante su estancia de tres meses (~57 d. C.).
-- **[Roma](/locations/rome/)** -- La capital del imperio y sede de la iglesia que Pablo espera visitar.
-- **[Macedonia](/locations/macedonia/) y Grecia** -- La ruta de viaje de Pablo mientras recoge la ofrenda para Jerusalén.
-- **[Troas](/locations/troas/)** -- Donde el grupo vuelve a reunirse antes de zarpar hacia Jerusalén.
+- **[Corinto](/es/locations/corinth/)** -- Donde Pablo escribe Romanos durante su estancia de tres meses (~57 d. C.).
+- **[Roma](/es/locations/rome/)** -- La capital del imperio y sede de la iglesia que Pablo espera visitar.
+- **[Macedonia](/es/locations/macedonia/) y Grecia** -- La ruta de viaje de Pablo mientras recoge la ofrenda para Jerusalén.
+- **[Troas](/es/locations/troas/)** -- Donde el grupo vuelve a reunirse antes de zarpar hacia Jerusalén.
 
 ## Temas clave
 - **El evangelio como poder de Dios** -- El evangelio no es mera información acerca de la salvación, sino el poder activo de Dios que realiza la salvación de todo el que cree

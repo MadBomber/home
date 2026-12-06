@@ -28,22 +28,22 @@ En conjunto, estas lecturas forman un puente entre los preparativos de las seman
 
 ## Personajes clave
 
-- **[Satanás / El diablo](/characters/satan/)** -- El adversario que prueba a Jesús en el desierto, intentando desviarlo del camino señalado por Dios mediante apelaciones al apetito, al poder y al espectáculo.
-- **[Andrés](/characters/andrew/)** -- Uno de los primeros discípulos llamados, originalmente seguidor de Juan el Bautista, que de inmediato lleva a su hermano Simón a Jesús.
-- **[Simón Pedro](/characters/peter/)** -- El hermano de Andrés, a quien Jesús renombra "Cefas" (arameo para "roca") en su primer encuentro, señalando su papel futuro.
-- **[Felipe](/characters/philip/)** -- De Betsaida, la misma ciudad de Andrés y Pedro; llamado directamente por Jesús con la sencilla orden "Sígueme".
-- **[Natanael](/characters/nathanael/)** -- Identificado tradicionalmente con Bartolomé, de Caná; al principio escéptico ("¿Puede algo bueno salir de Nazaret?"), pero convencido por el conocimiento sobrenatural de Jesús.
-- **[María (la madre de Jesús)](/characters/mary/)** -- Presente en las bodas de Caná, donde motiva la primera señal de Jesús a pesar de Su enigmática respuesta sobre Su "hora".
-- **[Nicodemo](/characters/nicodemus/)** -- Un fariseo y miembro del concilio gobernante judío (el Sanedrín), que viene a Jesús de noche en busca de entendimiento.
-- **[La mujer samaritana](/characters/samaritan-woman/)** -- Una mujer anónima junto al pozo de Jacob cuyo encuentro con Jesús rompe toda convención social y conduce a la conversión de toda su aldea.
+- **[Satanás / El diablo](/es/characters/satan/)** -- El adversario que prueba a Jesús en el desierto, intentando desviarlo del camino señalado por Dios mediante apelaciones al apetito, al poder y al espectáculo.
+- **[Andrés](/es/characters/andrew/)** -- Uno de los primeros discípulos llamados, originalmente seguidor de Juan el Bautista, que de inmediato lleva a su hermano Simón a Jesús.
+- **[Simón Pedro](/es/characters/peter/)** -- El hermano de Andrés, a quien Jesús renombra "Cefas" (arameo para "roca") en su primer encuentro, señalando su papel futuro.
+- **[Felipe](/es/characters/philip/)** -- De Betsaida, la misma ciudad de Andrés y Pedro; llamado directamente por Jesús con la sencilla orden "Sígueme".
+- **[Natanael](/es/characters/nathanael/)** -- Identificado tradicionalmente con Bartolomé, de Caná; al principio escéptico ("¿Puede algo bueno salir de Nazaret?"), pero convencido por el conocimiento sobrenatural de Jesús.
+- **[María (la madre de Jesús)](/es/characters/mary/)** -- Presente en las bodas de Caná, donde motiva la primera señal de Jesús a pesar de Su enigmática respuesta sobre Su "hora".
+- **[Nicodemo](/es/characters/nicodemus/)** -- Un fariseo y miembro del concilio gobernante judío (el Sanedrín), que viene a Jesús de noche en busca de entendimiento.
+- **[La mujer samaritana](/es/characters/samaritan-woman/)** -- Una mujer anónima junto al pozo de Jacob cuyo encuentro con Jesús rompe toda convención social y conduce a la conversión de toda su aldea.
 
 ## Lugares clave
 
-- **[El desierto de Judea](/locations/judean-wilderness/)** -- El desierto árido y rocoso entre Jerusalén y el mar Muerto, donde Jesús ayuna durante 40 días y enfrenta las tentaciones de Satanás.
-- **[Betania al otro lado del Jordán](/locations/bethany-beyond-jordan/)** -- No la Betania cercana a Jerusalén, sino un lugar en la ribera oriental del río Jordán donde Juan el Bautista estaba bautizando.
-- **[Caná de Galilea](/locations/cana/)** -- Una aldea de Galilea (su ubicación exacta se debate) donde Jesús realiza Su primera señal en una fiesta de bodas.
-- **[El templo de Jerusalén](/locations/temple-jerusalem/)** -- El centro del culto judío, donde Jesús expulsa a los cambistas en lo que Juan presenta como una temprana purificación del templo.
-- **[Samaria / Sicar](/locations/sychar/)** -- La región entre Judea y Galilea, y el pueblo específico cerca del pozo de Jacob donde Jesús se encuentra con la mujer samaritana.
+- **[El desierto de Judea](/es/locations/judean-wilderness/)** -- El desierto árido y rocoso entre Jerusalén y el mar Muerto, donde Jesús ayuna durante 40 días y enfrenta las tentaciones de Satanás.
+- **[Betania al otro lado del Jordán](/es/locations/bethany-beyond-jordan/)** -- No la Betania cercana a Jerusalén, sino un lugar en la ribera oriental del río Jordán donde Juan el Bautista estaba bautizando.
+- **[Caná de Galilea](/es/locations/cana/)** -- Una aldea de Galilea (su ubicación exacta se debate) donde Jesús realiza Su primera señal en una fiesta de bodas.
+- **[El templo de Jerusalén](/es/locations/temple-jerusalem/)** -- El centro del culto judío, donde Jesús expulsa a los cambistas en lo que Juan presenta como una temprana purificación del templo.
+- **[Samaria / Sicar](/es/locations/sychar/)** -- La región entre Judea y Galilea, y el pueblo específico cerca del pozo de Jacob donde Jesús se encuentra con la mujer samaritana.
 
 ## Temas clave
 

@@ -30,17 +30,17 @@ El capítulo 12 extrae entonces la conclusión práctica. Con tan "gran nube de 
 
 ## Personajes clave
 
-- **[Jesucristo](/characters/jesus/)** -- El mediador del nuevo pacto, el gran Sumo Sacerdote que entró en el santuario celestial con Su propia sangre.
-- **[Abel, Enoc, Noé](/characters/heroes-of-faith/)** -- Los primeros héroes de la fe, cada uno demostrando una dimensión distinta de la confianza en Dios.
-- **[Abraham y Sara](/characters/abraham/)** -- La pareja paradigmática de la fe, que obedeció el llamado de Dios hacia lo desconocido y creyó en promesas imposibles.
-- **[Moisés](/characters/moses/)** -- El libertador que eligió sufrir con el pueblo de Dios antes que los tesoros de Egipto.
-- **[Rahab](/characters/heroes-of-faith/)** -- La prostituta cananea cuya fe salvó a su familia y la colocó en la historia de Israel.
+- **[Jesucristo](/es/characters/jesus/)** -- El mediador del nuevo pacto, el gran Sumo Sacerdote que entró en el santuario celestial con Su propia sangre.
+- **[Abel, Enoc, Noé](/es/characters/heroes-of-faith/)** -- Los primeros héroes de la fe, cada uno demostrando una dimensión distinta de la confianza en Dios.
+- **[Abraham y Sara](/es/characters/abraham/)** -- La pareja paradigmática de la fe, que obedeció el llamado de Dios hacia lo desconocido y creyó en promesas imposibles.
+- **[Moisés](/es/characters/moses/)** -- El libertador que eligió sufrir con el pueblo de Dios antes que los tesoros de Egipto.
+- **[Rahab](/es/characters/heroes-of-faith/)** -- La prostituta cananea cuya fe salvó a su familia y la colocó en la historia de Israel.
 
 ## Lugares clave
 
-- **[El tabernáculo celestial](/locations/heavenly-tabernacle/)** -- El verdadero santuario donde Cristo ministra, del cual el tabernáculo terrenal era apenas una copia y una sombra.
-- **[El monte Sinaí](/locations/mount-sinai/)** -- Donde el antiguo pacto fue dado entre truenos, fuego y terror.
-- **[El monte Sión](/locations/new-jerusalem/)** -- La Jerusalén celestial, la ciudad del Dios vivo, a la cual los creyentes ya han llegado por medio de Cristo.
+- **[El tabernáculo celestial](/es/locations/heavenly-tabernacle/)** -- El verdadero santuario donde Cristo ministra, del cual el tabernáculo terrenal era apenas una copia y una sombra.
+- **[El monte Sinaí](/es/locations/mount-sinai/)** -- Donde el antiguo pacto fue dado entre truenos, fuego y terror.
+- **[El monte Sión](/es/locations/new-jerusalem/)** -- La Jerusalén celestial, la ciudad del Dios vivo, a la cual los creyentes ya han llegado por medio de Cristo.
 
 ## Temas clave
 - **Superioridad del nuevo pacto** -- El nuevo pacto, profetizado por Jeremías, reemplaza al antiguo con una transformación interior en lugar de una regulación externa
