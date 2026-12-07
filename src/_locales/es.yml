@@ -390,6 +390,23 @@ es:
     week: Semana
     verse: Versículo
     reference: Referencia
+  map:
+    italy: Italia
+    macedonia: Macedonia
+    asia: Asia
+    galatia: Galacia
+    great_sea: El mar Grande
+    galilee: Galilea
+    samaria: Samaria
+    judea: Judea
+    rome: Roma
+    jerusalem: Jerusalén
+    to_egypt: a Egipto
+    to_sinai: al Sinaí
+    to_spain: a España
+    scale_unit: km
+    scale_holy_land: "40"
+    scale_mediterranean: "300"
   translation:
     # Se muestra arriba de cada página mientras la traducción espera la
     # revisión de un hablante nativo. Vaciar esta cadena quita el aviso.

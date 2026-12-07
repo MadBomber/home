@@ -400,6 +400,23 @@ en:
     week: Week
     verse: Verse
     reference: Reference
+  map:
+    italy: Italia
+    macedonia: Macedonia
+    asia: Asia
+    galatia: Galatia
+    great_sea: The Great Sea
+    galilee: Galilee
+    samaria: Samaria
+    judea: Judea
+    rome: Rome
+    jerusalem: Jerusalem
+    to_egypt: to Egypt
+    to_sinai: to Sinai
+    to_spain: to Spain
+    scale_unit: mi
+    scale_holy_land: "25"
+    scale_mediterranean: "200"
   translation:
     # Shown at the top of every page in a language still awaiting review by a
     # native speaker. Empty here: English is the original.
