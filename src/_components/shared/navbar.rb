@@ -32,10 +32,12 @@ class Shared::Navbar < Bridgetown::Component
     @studies.reject { |s| s["hidden"] }
   end
 
+  # The study's name in the page's language (title_es in studies.yml), English
+  # when the study has none.
   def study_title
     return nil unless study_slug
     found = @studies.find { |s| s["slug"] == study_slug }
-    found&.[]("title")
+    found && (found["title_#{locale}"] || found["title"])
   end
 
   def menu_documents
