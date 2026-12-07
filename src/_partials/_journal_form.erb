@@ -1,24 +1,27 @@
-<%# Prompt library for the "Another prompt" button. Journal pages only: no other
-    page needs it, and it is the same data the Journaling document lists. %>
-<script id="journal-prompts-data" type="application/json"><%== site.data.journal_prompts.groups.flat_map { |g| g["prompts"] }.to_json %></script>
+<%# Prompt library for the "Random question" menu item. Journal pages only: no
+    other page needs it, and it is the same data the Journaling document lists,
+    in the page's language (prompts_es beside prompts). %>
+<% _jp_lang = site.locale.to_s %>
+<script id="journal-prompts-data" type="application/json"><%== site.data.journal_prompts.groups.flat_map { |g| g["prompts_#{_jp_lang}"] || g["prompts"] }.to_json %></script>
+<script id="journal-messages" type="application/json"><%== t("journal_js").to_json %></script>
 
 <article class="journal" id="journal">
   <div class="journal-header">
-    <h1 id="journal-title">Journal</h1>
+    <h1 id="journal-title"><%= t("journal.title") %></h1>
     <p id="journal-context" class="journal-context"></p>
     <%# Filled in by journal.js: the entry's own timestamp, or now if unwritten. %>
     <time id="journal-timestamp" class="journal-timestamp"></time>
     <%# Deliberately not "nothing leaves your device": the group share button
         mails an excerpt, and any script on the page can read localStorage.
         This claim is limited to what the site itself does with the text. %>
-    <p class="journal-privacy">Your journal is stored in this browser only. It is never sent to this site's server.</p>
+    <p class="journal-privacy"><%= t("journal.privacy") %></p>
   </div>
 
   <div id="journal-day-form" class="journal-form-body" style="display:none;">
     <div class="journal-field">
       <%# Ghost text comes from the reader's setting; journal.js fills it in. %>
       <textarea id="journal-text" class="journal-entry" rows="14"
-                aria-label="Journal entry"></textarea>
+                aria-label="<%= t("journal.entry_label") %>"></textarea>
     </div>
 
     <div id="journal-status" class="journal-status"></div>
@@ -29,10 +32,10 @@
   </div>
 
   <div id="journal-no-params" style="display:none;">
-    <p>Select a week to view or add journal entries:</p>
+    <p><%= t("journal.pick_week") %></p>
     <div class="journal-week-selector">
       <select id="journal-week-select"></select>
-      <button id="journal-week-go" class="journal-week-go-btn">Go</button>
+      <button id="journal-week-go" class="journal-week-go-btn"><%= t("journal.go") %></button>
     </div>
   </div>
 
@@ -40,8 +43,6 @@
       open, once, rather than once per day panel in the week view. %>
   <% _print_path = data.study_slug ? "/#{data.study_slug}/journal/print/" : "/journal/print/" %>
   <p class="journal-backup-note">
-    <a href="<%= relative_url _print_path %>">View the whole journal</a> to read, print, or save it as a PDF.
-    Clearing your browser data will erase these entries — use the Export button on the
-    <a href="<%= relative_url '/settings/' %>">Settings</a> page to keep a copy.
+    <%= t("journal.backup_note_html", print_url: relative_url(localized_path(_print_path)), settings_url: relative_url(localized_path("/settings/"))) %>
   </p>
 </article>

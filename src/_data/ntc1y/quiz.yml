@@ -11,6 +11,10 @@
 #   answer   — the correct choice, repeated verbatim
 #   ref      — the passage the answer comes from (shown on reveal)
 #   day      — which day of the week that reading was
+#   question_es, choices_es, answer_es, ref_es
+#            — the same four in Spanish, for /es/{study-slug}/quiz/. The
+#              choices keep the English order, and answer_es repeats one of
+#              them verbatim. ref_es is the ref with Spanish (NBLA) book names.
 weeks:
   "1":
     - question: "John's Gospel opens by calling Jesus 'the ___'."
@@ -22,6 +26,14 @@ weeks:
       answer: "Word"
       ref: "John 1:1"
       day: 1
+      question_es: "El Evangelio de Juan comienza llamando a Jesús \"el ___\"."
+      choices_es:
+        - "Cordero de Dios"
+        - "Verbo"
+        - "Buen Pastor"
+        - "Hijo de David"
+      answer_es: "Verbo"
+      ref_es: "Juan 1:1"
     - question: "When Zechariah doubted the angel's promise of a son, what happened to him?"
       choices:
         - "He was struck blind"
@@ -31,6 +43,14 @@ weeks:
       answer: "He was unable to speak until the baby was born"
       ref: "Luke 1:20"
       day: 2
+      question_es: "Cuando Zacarías dudó de la promesa del ángel de que tendría un hijo, ¿qué le sucedió?"
+      choices_es:
+        - "Quedó ciego"
+        - "Quedó mudo hasta que nació el niño"
+        - "Fue apartado del sacerdocio"
+        - "Se le mandó ayunar cuarenta días"
+      answer_es: "Quedó mudo hasta que nació el niño"
+      ref_es: "Lucas 1:20"
     - question: "Which angel announced to Mary that she would bear a son?"
       choices:
         - "Michael"
@@ -40,6 +60,14 @@ weeks:
       answer: "Gabriel"
       ref: "Luke 1:26-27"
       day: 2
+      question_es: "¿Qué ángel le anunció a María que daría a luz un hijo?"
+      choices_es:
+        - "Miguel"
+        - "Gabriel"
+        - "Un ángel del Señor sin nombre"
+        - "Una multitud de los ejércitos celestiales"
+      answer_es: "Gabriel"
+      ref_es: "Lucas 1:26-27"
     - question: "What happened the moment Mary's greeting reached Elizabeth?"
       choices:
         - "Elizabeth fell to her knees"
@@ -49,6 +77,14 @@ weeks:
       answer: "The baby leaped in Elizabeth's womb"
       ref: "Luke 1:41"
       day: 3
+      question_es: "¿Qué sucedió en el momento en que el saludo de María llegó a Isabel?"
+      choices_es:
+        - "Isabel cayó de rodillas"
+        - "La criatura saltó en el vientre de Isabel"
+        - "Zacarías recobró el habla"
+        - "Una luz brillante llenó la casa"
+      answer_es: "La criatura saltó en el vientre de Isabel"
+      ref_es: "Lucas 1:41"
     - question: "In Joseph's dream, why did the angel say the baby should be named Jesus?"
       choices:
         - "It was the name of Joseph's father"
@@ -58,6 +94,14 @@ weeks:
       answer: "He will save his people from their sins"
       ref: "Matthew 1:21"
       day: 4
+      question_es: "En el sueño de José, ¿por qué dijo el ángel que el niño debía llamarse Jesús?"
+      choices_es:
+        - "Era el nombre del padre de José"
+        - "Él salvará a Su pueblo de sus pecados"
+        - "Se sentará en el trono de David para siempre"
+        - "Era el nombre que María había escogido"
+      answer_es: "Él salvará a Su pueblo de sus pecados"
+      ref_es: "Mateo 1:21"
     - question: "Who were the first people the angels told about Jesus' birth?"
       choices:
         - "The Magi from the east"
@@ -67,6 +111,14 @@ weeks:
       answer: "Shepherds keeping watch over their flock"
       ref: "Luke 2:8-11"
       day: 5
+      question_es: "¿Quiénes fueron los primeros a quienes los ángeles anunciaron el nacimiento de Jesús?"
+      choices_es:
+        - "Los magos del oriente"
+        - "Unos pastores que cuidaban sus rebaños"
+        - "Los sacerdotes de Jerusalén"
+        - "El mesonero y su familia"
+      answer_es: "Unos pastores que cuidaban sus rebaños"
+      ref_es: "Lucas 2:8-11"
   "2":
     - question: "Who was the man at the temple who had been promised he would not die before seeing the Lord's Christ?"
       choices:
@@ -77,6 +129,14 @@ weeks:
       answer: "Simeon"
       ref: "Luke 2:25-26"
       day: 1
+      question_es: "¿Quién era el hombre del templo a quien se le había prometido que no moriría sin antes ver al Cristo del Señor?"
+      choices_es:
+        - "Zacarías"
+        - "Simeón"
+        - "Anás"
+        - "Nicodemo"
+      answer_es: "Simeón"
+      ref_es: "Lucas 2:25-26"
     - question: "What three gifts did the Magi bring to the child Jesus?"
       choices:
         - "Gold, silver, and bronze"
@@ -86,6 +146,14 @@ weeks:
       answer: "Gold, frankincense, and myrrh"
       ref: "Matthew 2:11"
       day: 2
+      question_es: "¿Qué tres regalos le llevaron los magos al niño Jesús?"
+      choices_es:
+        - "Oro, plata y bronce"
+        - "Oro, incienso y mirra"
+        - "Pan, vino y aceite"
+        - "Oro, incienso y lino fino"
+      answer_es: "Oro, incienso y mirra"
+      ref_es: "Mateo 2:11"
     - question: "Why did Joseph take Mary and Jesus and flee to Egypt?"
       choices:
         - "A famine had struck Judea"
@@ -95,6 +163,14 @@ weeks:
       answer: "An angel warned him that Herod would seek to destroy the child"
       ref: "Matthew 2:13"
       day: 2
+      question_es: "¿Por qué José tomó a María y a Jesús y huyó a Egipto?"
+      choices_es:
+        - "Había hambre en Judea"
+        - "Un ángel le advirtió que Herodes buscaría al niño para matarlo"
+        - "Los magos los invitaron a viajar al oriente"
+        - "El censo del César lo exigía"
+      answer_es: "Un ángel le advirtió que Herodes buscaría al niño para matarlo"
+      ref_es: "Mateo 2:13"
     - question: "After searching three days, where did Mary and Joseph find twelve-year-old Jesus?"
       choices:
         - "In the temple, sitting among the teachers"
@@ -104,6 +180,14 @@ weeks:
       answer: "In the temple, sitting among the teachers"
       ref: "Luke 2:46"
       day: 1
+      question_es: "Después de buscarlo tres días, ¿dónde encontraron María y José a Jesús, que tenía doce años?"
+      choices_es:
+        - "En el templo, sentado en medio de los maestros"
+        - "En casa de un pariente en Jerusalén"
+        - "En el camino de regreso a Nazaret"
+        - "En la sinagoga de Cafarnaúm"
+      answer_es: "En el templo, sentado en medio de los maestros"
+      ref_es: "Lucas 2:46"
     - question: "What did John the Baptist eat in the wilderness?"
       choices:
         - "Bread and fish"
@@ -113,6 +197,14 @@ weeks:
       answer: "Locusts and wild honey"
       ref: "Mark 1:6"
       day: 3
+      question_es: "¿Qué comía Juan el Bautista en el desierto?"
+      choices_es:
+        - "Pan y pescado"
+        - "Langostas y miel silvestre"
+        - "Higos y dátiles"
+        - "Lo que le llevaba la gente"
+      answer_es: "Langostas y miel silvestre"
+      ref_es: "Marcos 1:6"
     - question: "At Jesus' baptism, the Holy Spirit descended on him in bodily form like a ___."
       choices:
         - "Dove"
@@ -122,6 +214,14 @@ weeks:
       answer: "Dove"
       ref: "Luke 3:22"
       day: 4
+      question_es: "En el bautismo de Jesús, el Espíritu Santo descendió sobre Él en forma corporal, como ___."
+      choices_es:
+        - "Una paloma"
+        - "Una llama de fuego"
+        - "Una nube"
+        - "Un viento recio"
+      answer_es: "Una paloma"
+      ref_es: "Lucas 3:22"
   "3":
     - question: "How did Jesus answer each of the devil's temptations in the wilderness?"
       choices:
@@ -132,6 +232,14 @@ weeks:
       answer: "By quoting Scripture — 'It is written'"
       ref: "Luke 4:1-13"
       day: 1
+      question_es: "¿Cómo respondió Jesús a cada una de las tentaciones del diablo en el desierto?"
+      choices_es:
+        - "Citando la Escritura: \"Escrito está\""
+        - "Llamando a los ángeles"
+        - "Guardando silencio"
+        - "Haciendo un milagro"
+      answer_es: "Citando la Escritura: \"Escrito está\""
+      ref_es: "Lucas 4:1-13"
     - question: "What did John the Baptist call Jesus when he saw him coming toward him?"
       choices:
         - "The Son of David"
@@ -141,6 +249,14 @@ weeks:
       answer: "The Lamb of God, who takes away the sin of the world"
       ref: "John 1:29"
       day: 2
+      question_es: "¿Cómo llamó Juan el Bautista a Jesús al verlo venir hacia él?"
+      choices_es:
+        - "El Hijo de David"
+        - "El Cordero de Dios que quita el pecado del mundo"
+        - "El Rey de Israel"
+        - "El Profeta como Moisés"
+      answer_es: "El Cordero de Dios que quita el pecado del mundo"
+      ref_es: "Juan 1:29"
     - question: "Nathanael was skeptical when Philip told him about Jesus. What did he ask?"
       choices:
         - "Can anything good come out of Nazareth?"
@@ -150,6 +266,14 @@ weeks:
       answer: "Can anything good come out of Nazareth?"
       ref: "John 1:46"
       day: 2
+      question_es: "Natanael dudó cuando Felipe le habló de Jesús. ¿Qué preguntó?"
+      choices_es:
+        - "¿Puede algo bueno salir de Nazaret?"
+        - "¿No es Este el Hijo del carpintero?"
+        - "¿Cómo puede un hombre nacer siendo ya viejo?"
+        - "¿Qué señal nos muestras?"
+      answer_es: "¿Puede algo bueno salir de Nazaret?"
+      ref_es: "Juan 1:46"
     - question: "At the wedding in Cana, what did the master of the feast say when he tasted the water made wine?"
       choices:
         - "You have kept the good wine until now"
@@ -159,6 +283,14 @@ weeks:
       answer: "You have kept the good wine until now"
       ref: "John 2:10"
       day: 3
+      question_es: "En la boda de Caná, ¿qué dijo el mayordomo del banquete al probar el agua convertida en vino?"
+      choices_es:
+        - "Tú has guardado hasta ahora el vino bueno"
+        - "Este vino no es digno de los invitados"
+        - "¿De dónde salió este vino?"
+        - "Traigan más de lo mismo"
+      answer_es: "Tú has guardado hasta ahora el vino bueno"
+      ref_es: "Juan 2:10"
     - question: "Nicodemus came to Jesus at night. What did Jesus tell him he must do to see the kingdom of God?"
       choices:
         - "Keep the whole law"
@@ -168,6 +300,14 @@ weeks:
       answer: "Be born again"
       ref: "John 3:3"
       day: 4
+      question_es: "Nicodemo vino a Jesús de noche. ¿Qué le dijo Jesús que tenía que hacer para ver el reino de Dios?"
+      choices_es:
+        - "Guardar toda la ley"
+        - "Nacer de nuevo"
+        - "Vender todos sus bienes"
+        - "Ser bautizado por Juan"
+      answer_es: "Nacer de nuevo"
+      ref_es: "Juan 3:3"
     - question: "What did the Samaritan woman leave behind when she hurried to tell her town about Jesus?"
       choices:
         - "Her sandals"
@@ -177,6 +317,14 @@ weeks:
       answer: "Her water jar"
       ref: "John 4:28"
       day: 5
+      question_es: "¿Qué dejó la mujer samaritana cuando fue de prisa a contarle a su pueblo acerca de Jesús?"
+      choices_es:
+        - "Sus sandalias"
+        - "Su cántaro"
+        - "Su manto"
+        - "Sus ovejas"
+      answer_es: "Su cántaro"
+      ref_es: "Juan 4:28"
   "4":
     - question: "What did Jesus promise Peter and Andrew when he called them from their fishing nets?"
       choices:
@@ -187,6 +335,14 @@ weeks:
       answer: "I will make you fishers of men"
       ref: "Matthew 4:19"
       day: 1
+      question_es: "¿Qué les prometió Jesús a Pedro y a Andrés cuando los llamó de sus redes de pescar?"
+      choices_es:
+        - "Yo los haré pescadores de hombres"
+        - "Se sentarán sobre doce tronos"
+        - "Nunca más tendrán hambre"
+        - "Les daré las llaves del reino"
+      answer_es: "Yo los haré pescadores de hombres"
+      ref_es: "Mateo 4:19"
     - question: "In the Nazareth synagogue, Jesus stood up to read from which prophet?"
       choices:
         - "Jeremiah"
@@ -196,6 +352,14 @@ weeks:
       answer: "Isaiah"
       ref: "Luke 4:17"
       day: 2
+      question_es: "En la sinagoga de Nazaret, Jesús se levantó a leer. ¿De qué profeta era el libro?"
+      choices_es:
+        - "Jeremías"
+        - "Isaías"
+        - "Ezequiel"
+        - "Daniel"
+      answer_es: "Isaías"
+      ref_es: "Lucas 4:17"
     - question: "How did the people of Nazareth respond to Jesus' words in their synagogue?"
       choices:
         - "They asked him to stay and teach"
@@ -205,6 +369,14 @@ weeks:
       answer: "They drove him out of town to throw him off a cliff"
       ref: "Luke 4:28-29"
       day: 2
+      question_es: "¿Cómo reaccionó la gente de Nazaret a las palabras de Jesús en su sinagoga?"
+      choices_es:
+        - "Le pidieron que se quedara a enseñar"
+        - "Lo echaron de la ciudad para tirarlo por un precipicio"
+        - "Le trajeron a sus enfermos para que los sanara"
+        - "Mandaron aviso a los sacerdotes de Jerusalén"
+      answer_es: "Lo echaron de la ciudad para tirarlo por un precipicio"
+      ref_es: "Lucas 4:28-29"
     - question: "After the miraculous catch of fish, what did Peter say to Jesus?"
       choices:
         - "Lord, teach us to fish like that"
@@ -214,6 +386,14 @@ weeks:
       answer: "Depart from me, for I am a sinful man, O Lord"
       ref: "Luke 5:8"
       day: 3
+      question_es: "Después de la pesca milagrosa, ¿qué le dijo Pedro a Jesús?"
+      choices_es:
+        - "Señor, enséñanos a pescar así"
+        - "¡Apártate de mí, Señor, pues soy hombre pecador!"
+        - "En verdad eres Hijo de Dios"
+        - "Señor, ¿a quién iremos?"
+      answer_es: "¡Apártate de mí, Señor, pues soy hombre pecador!"
+      ref_es: "Lucas 5:8"
     - question: "How did the paralyzed man's friends get him to Jesus in the crowded house?"
       choices:
         - "They waited at the door until evening"
@@ -223,6 +403,14 @@ weeks:
       answer: "They lowered him through an opening in the roof"
       ref: "Mark 2:4"
       day: 5
+      question_es: "¿Cómo llevaron sus amigos al paralítico hasta Jesús en la casa llena de gente?"
+      choices_es:
+        - "Esperaron en la puerta hasta la tarde"
+        - "Lo bajaron por una abertura en el techo"
+        - "Lo pasaron por encima de la multitud"
+        - "Llamaron a Jesús para que saliera"
+      answer_es: "Lo bajaron por una abertura en el techo"
+      ref_es: "Marcos 2:4"
     - question: "What did Jesus say to the paralyzed man first, before telling him to rise and walk?"
       choices:
         - "Your faith has made you well"
@@ -232,6 +420,14 @@ weeks:
       answer: "Son, your sins are forgiven"
       ref: "Mark 2:5"
       day: 5
+      question_es: "¿Qué le dijo Jesús primero al paralítico, antes de mandarle que se levantara y caminara?"
+      choices_es:
+        - "Tu fe te ha sanado"
+        - "Hijo, tus pecados te son perdonados"
+        - "¿Quieres ser sano?"
+        - "Ve, muéstrate al sacerdote"
+      answer_es: "Hijo, tus pecados te son perdonados"
+      ref_es: "Marcos 2:5"
   "5":
     - question: "When the scribes saw Jesus casting out demons, what did they claim?"
       choices:
@@ -242,6 +438,14 @@ weeks:
       answer: "He was possessed by Beelzebul, the prince of demons"
       ref: "Mark 3:22"
       day: 1
+      question_es: "Cuando los escribas vieron a Jesús expulsar demonios, ¿qué afirmaron?"
+      choices_es:
+        - "Que era un profeta como Elías"
+        - "Que tenía a Beelzebú, el príncipe de los demonios"
+        - "Que había aprendido magia en Egipto"
+        - "Que era Juan el Bautista resucitado"
+      answer_es: "Que tenía a Beelzebú, el príncipe de los demonios"
+      ref_es: "Marcos 3:22"
     - question: "In the Sermon on the Mount, Jesus called his followers the salt of the earth and the ___ of the world."
       choices:
         - "Light"
@@ -251,6 +455,14 @@ weeks:
       answer: "Light"
       ref: "Matthew 5:13-14"
       day: 2
+      question_es: "En el Sermón del Monte, Jesús llamó a Sus seguidores la sal de la tierra y ___ del mundo."
+      choices_es:
+        - "La luz"
+        - "La esperanza"
+        - "La levadura"
+        - "Los pastores"
+      answer_es: "La luz"
+      ref_es: "Mateo 5:13-14"
     - question: "'Blessed are the meek, for they shall ___.'"
       choices:
         - "See God"
@@ -260,6 +472,14 @@ weeks:
       answer: "Inherit the earth"
       ref: "Matthew 5:5"
       day: 2
+      question_es: "\"Bienaventurados los humildes, pues ellos ___\"."
+      choices_es:
+        - "Verán a Dios"
+        - "Heredarán la tierra"
+        - "Serán llamados hijos de Dios"
+        - "Recibirán misericordia"
+      answer_es: "Heredarán la tierra"
+      ref_es: "Mateo 5:5"
     - question: "What did Jesus point to as proof that God feeds and clothes his creatures?"
       choices:
         - "The manna in the wilderness"
@@ -269,6 +489,14 @@ weeks:
       answer: "The birds of the air and the lilies of the field"
       ref: "Matthew 6:26-28"
       day: 3
+      question_es: "¿Qué señaló Jesús como prueba de que Dios alimenta y viste a Sus criaturas?"
+      choices_es:
+        - "El maná en el desierto"
+        - "Las aves del cielo y los lirios del campo"
+        - "La lluvia que cae sobre justos e injustos"
+        - "Los pajarillos que se venden por una monedita"
+      answer_es: "Las aves del cielo y los lirios del campo"
+      ref_es: "Mateo 6:26-28"
     - question: "The wise man in Jesus' closing parable built his house on what?"
       choices:
         - "A hilltop"
@@ -278,6 +506,14 @@ weeks:
       answer: "The rock"
       ref: "Matthew 7:24-25"
       day: 4
+      question_es: "En la parábola con que Jesús cierra el sermón, ¿sobre qué edificó su casa el hombre sabio?"
+      choices_es:
+        - "Sobre la cima de un cerro"
+        - "Sobre la roca"
+        - "Sobre buena tierra"
+        - "Sobre vigas de cedro"
+      answer_es: "Sobre la roca"
+      ref_es: "Mateo 7:24-25"
     - question: "In the Sermon on the Plain, what did Jesus command toward enemies?"
       choices:
         - "Avoid them and keep the peace"
@@ -287,6 +523,14 @@ weeks:
       answer: "Love them and do good to those who hate you"
       ref: "Luke 6:27"
       day: 5
+      question_es: "En el Sermón del Llano, ¿qué mandó Jesús en cuanto a los enemigos?"
+      choices_es:
+        - "Evitarlos y mantener la paz"
+        - "Amarlos y hacer bien a los que los aborrecen"
+        - "Reprenderlos y luego perdonarlos"
+        - "Dejarlos al juicio de Dios"
+      answer_es: "Amarlos y hacer bien a los que los aborrecen"
+      ref_es: "Lucas 6:27"
   "6":
     - question: "What did the centurion say that made Jesus marvel at his faith?"
       choices:
@@ -297,6 +541,14 @@ weeks:
       answer: "Only say the word, and my servant will be healed"
       ref: "Matthew 8:8"
       day: 1
+      question_es: "¿Qué dijo el centurión que hizo que Jesús se maravillara de su fe?"
+      choices_es:
+        - "Solamente di la palabra y mi criado quedará sano"
+        - "Ven pronto y pon Tu mano sobre él"
+        - "Amo a Tu pueblo y le edifiqué su sinagoga"
+        - "Yo y mi casa serviremos al SEÑOR"
+      answer_es: "Solamente di la palabra y mi criado quedará sano"
+      ref_es: "Mateo 8:8"
     - question: "What happened when Jesus met a funeral procession at the town of Nain?"
       choices:
         - "He wept with the mourners and passed by"
@@ -306,6 +558,14 @@ weeks:
       answer: "He raised the widow's only son from the dead"
       ref: "Luke 7:11-15"
       day: 2
+      question_es: "¿Qué sucedió cuando Jesús se encontró con un cortejo fúnebre en la ciudad de Naín?"
+      choices_es:
+        - "Lloró con los dolientes y siguió su camino"
+        - "Resucitó al único hijo de la viuda"
+        - "Sanó a la viuda de su ceguera"
+        - "Contó la parábola del rico insensato"
+      answer_es: "Resucitó al único hijo de la viuda"
+      ref_es: "Lucas 7:11-15"
     - question: "What was Matthew doing when Jesus called him?"
       choices:
         - "Mending his nets"
@@ -315,6 +575,14 @@ weeks:
       answer: "Sitting at the tax booth"
       ref: "Matthew 9:9"
       day: 3
+      question_es: "¿Qué estaba haciendo Mateo cuando Jesús lo llamó?"
+      choices_es:
+        - "Remendando sus redes"
+        - "Sentado en la oficina de los tributos"
+        - "Enseñando en la sinagoga"
+        - "Vigilando la puerta de la ciudad"
+      answer_es: "Sentado en la oficina de los tributos"
+      ref_es: "Mateo 9:9"
     - question: "In the parable of the sower, what chokes the seed sown among thorns?"
       choices:
         - "The birds of the air"
@@ -324,6 +592,14 @@ weeks:
       answer: "The cares of the world and the deceitfulness of riches"
       ref: "Mark 4:18-19"
       day: 4
+      question_es: "En la parábola del sembrador, ¿qué ahoga la semilla sembrada entre espinos?"
+      choices_es:
+        - "Las aves del cielo"
+        - "Las preocupaciones del mundo y el engaño de las riquezas"
+        - "El calor abrasador de la persecución"
+        - "La dureza del camino"
+      answer_es: "Las preocupaciones del mundo y el engaño de las riquezas"
+      ref_es: "Marcos 4:18-19"
     - question: "Where was Jesus while the storm raged on the sea?"
       choices:
         - "Standing at the bow rebuking the wind"
@@ -333,6 +609,14 @@ weeks:
       answer: "Asleep in the stern on a cushion"
       ref: "Mark 4:38"
       day: 4
+      question_es: "¿Dónde estaba Jesús mientras la tormenta azotaba el mar?"
+      choices_es:
+        - "De pie en la proa, reprendiendo al viento"
+        - "Durmiendo en la popa sobre una almohadilla"
+        - "Orando a solas en el monte"
+        - "Caminando sobre el agua hacia la barca"
+      answer_es: "Durmiendo en la popa sobre una almohadilla"
+      ref_es: "Marcos 4:38"
     - question: "When Jesus first sent out the Twelve, to whom did he tell them to go?"
       choices:
         - "The Samaritan villages"
@@ -342,6 +626,14 @@ weeks:
       answer: "The lost sheep of the house of Israel"
       ref: "Matthew 10:5-6"
       day: 5
+      question_es: "Cuando Jesús envió por primera vez a los Doce, ¿adónde les dijo que fueran?"
+      choices_es:
+        - "A las aldeas de Samaria"
+        - "A las ovejas perdidas de la casa de Israel"
+        - "A los gentiles de la Decápolis"
+        - "A las sinagogas de Asia"
+      answer_es: "A las ovejas perdidas de la casa de Israel"
+      ref_es: "Mateo 10:5-6"
   "7":
     - question: "'Come to me, all who labor and are heavy laden, and I will give you ___.'"
       choices:
@@ -352,6 +644,14 @@ weeks:
       answer: "Rest"
       ref: "Matthew 11:28"
       day: 1
+      question_es: "\"Vengan a Mí, todos los que están cansados y cargados, y Yo los haré ___\"."
+      choices_es:
+        - "Descansar"
+        - "Vivir en paz"
+        - "Sabios"
+        - "Fuertes"
+      answer_es: "Descansar"
+      ref_es: "Mateo 11:28"
     - question: "What did Jesus call himself when challenged about the Sabbath?"
       choices:
         - "The Light of the world"
@@ -361,6 +661,14 @@ weeks:
       answer: "Lord of the Sabbath"
       ref: "Matthew 12:8"
       day: 2
+      question_es: "¿Cómo se llamó Jesús a Sí mismo cuando lo cuestionaron sobre el día de reposo?"
+      choices_es:
+        - "La Luz del mundo"
+        - "Señor del día de reposo"
+        - "El Gran Médico"
+        - "El Hijo de David"
+      answer_es: "Señor del día de reposo"
+      ref_es: "Mateo 12:8"
     - question: "What sign did Jesus say would be given to an evil and adulterous generation?"
       choices:
         - "The sign of Moses"
@@ -370,6 +678,14 @@ weeks:
       answer: "The sign of the prophet Jonah"
       ref: "Matthew 12:39"
       day: 2
+      question_es: "¿Qué señal dijo Jesús que se le daría a una generación perversa y adúltera?"
+      choices_es:
+        - "La señal de Moisés"
+        - "La señal de Jonás el profeta"
+        - "Fuego del cielo"
+        - "El oscurecimiento del sol"
+      answer_es: "La señal de Jonás el profeta"
+      ref_es: "Mateo 12:39"
     - question: "Why did Jesus say he spoke to the crowds in parables?"
       choices:
         - "So everyone could easily understand"
@@ -379,6 +695,14 @@ weeks:
       answer: "Because the secrets of the kingdom were given to the disciples, not to the crowds"
       ref: "Matthew 13:11-13"
       day: 3
+      question_es: "¿Por qué dijo Jesús que hablaba en parábolas a las multitudes?"
+      choices_es:
+        - "Para que todos entendieran con facilidad"
+        - "Porque a los discípulos se les había concedido conocer los misterios del reino, pero no a las multitudes"
+        - "Porque los profetas lo habían mandado"
+        - "Para mantener la atención de los que se reunían"
+      answer_es: "Porque a los discípulos se les había concedido conocer los misterios del reino, pero no a las multitudes"
+      ref_es: "Mateo 13:11-13"
     - question: "What did the man do who found treasure hidden in a field?"
       choices:
         - "Reported it to the field's owner"
@@ -388,6 +712,14 @@ weeks:
       answer: "Sold all he had and bought the field"
       ref: "Matthew 13:44"
       day: 4
+      question_es: "¿Qué hizo el hombre que encontró un tesoro escondido en un campo?"
+      choices_es:
+        - "Le avisó al dueño del campo"
+        - "Vendió todo lo que tenía y compró el campo"
+        - "Lo enterró más hondo para protegerlo"
+        - "Lo repartió con sus hermanos"
+      answer_es: "Vendió todo lo que tenía y compró el campo"
+      ref_es: "Mateo 13:44"
     - question: "Which woman, delivered from seven demons, traveled with Jesus and helped support his ministry?"
       choices:
         - "Joanna"
@@ -397,6 +729,14 @@ weeks:
       answer: "Mary Magdalene"
       ref: "Luke 8:2"
       day: 5
+      question_es: "¿Qué mujer, liberada de siete demonios, viajaba con Jesús y ayudaba a sostener Su ministerio?"
+      choices_es:
+        - "Juana"
+        - "María Magdalena"
+        - "Susana"
+        - "María, la madre de Jacobo"
+      answer_es: "María Magdalena"
+      ref_es: "Lucas 8:2"
   "8":
     - question: "When Jesus asked the unclean spirit its name, what was the reply?"
       choices:
@@ -407,6 +747,14 @@ weeks:
       answer: "Legion, for we are many"
       ref: "Mark 5:9"
       day: 1
+      question_es: "Cuando Jesús le preguntó su nombre al espíritu inmundo, ¿qué le respondió?"
+      choices_es:
+        - "Me llamo Legión, porque somos muchos"
+        - "Apolión, el destructor"
+        - "Un mensajero de Beelzebú"
+        - "El espíritu se negó a decir su nombre"
+      answer_es: "Me llamo Legión, porque somos muchos"
+      ref_es: "Marcos 5:9"
     - question: "How was the woman who had bled for twelve years healed?"
       choices:
         - "Jesus laid his hands on her"
@@ -416,6 +764,14 @@ weeks:
       answer: "She touched Jesus' garment in the crowd"
       ref: "Mark 5:27-29"
       day: 1
+      question_es: "¿Cómo fue sanada la mujer que llevaba doce años con flujo de sangre?"
+      choices_es:
+        - "Jesús le impuso las manos"
+        - "Tocó el manto de Jesús entre la multitud"
+        - "Se lavó en el estanque de Siloé"
+        - "Jesús dijo una palabra desde lejos"
+      answer_es: "Tocó el manto de Jesús entre la multitud"
+      ref_es: "Marcos 5:27-29"
     - question: "How did John the Baptist die?"
       choices:
         - "Stoned outside Jerusalem"
@@ -425,6 +781,14 @@ weeks:
       answer: "Beheaded at Herod's birthday feast"
       ref: "Mark 6:27"
       day: 2
+      question_es: "¿Cómo murió Juan el Bautista?"
+      choices_es:
+        - "Apedreado fuera de Jerusalén"
+        - "Decapitado durante la fiesta de cumpleaños de Herodes"
+        - "Crucificado entre dos ladrones"
+        - "Asesinado por bandidos en el desierto"
+      answer_es: "Decapitado durante la fiesta de cumpleaños de Herodes"
+      ref_es: "Marcos 6:27"
     - question: "What food did the disciples have when Jesus fed the five thousand?"
       choices:
         - "Seven loaves and a few small fish"
@@ -434,6 +798,14 @@ weeks:
       answer: "Five loaves and two fish"
       ref: "Mark 6:38"
       day: 3
+      question_es: "¿Qué comida tenían los discípulos cuando Jesús alimentó a los cinco mil?"
+      choices_es:
+        - "Siete panes y unos pocos pececillos"
+        - "Cinco panes y dos peces"
+        - "Doce cestas de cebada"
+        - "Pan y grano tostado de las aldeas"
+      answer_es: "Cinco panes y dos peces"
+      ref_es: "Marcos 6:38"
     - question: "How long had the man lain ill at the pool of Bethesda?"
       choices:
         - "Twelve years"
@@ -443,6 +815,14 @@ weeks:
       answer: "Thirty-eight years"
       ref: "John 5:5"
       day: 4
+      question_es: "¿Cuánto tiempo llevaba enfermo el hombre del estanque de Betesda?"
+      choices_es:
+        - "Doce años"
+        - "Treinta y ocho años"
+        - "Cuarenta años"
+        - "Desde su nacimiento"
+      answer_es: "Treinta y ocho años"
+      ref_es: "Juan 5:5"
     - question: "'I am the bread of ___.'"
       choices:
         - "Heaven"
@@ -452,6 +832,14 @@ weeks:
       answer: "Life"
       ref: "John 6:35"
       day: 5
+      question_es: "\"Yo soy el pan ___\"."
+      choices_es:
+        - "Del cielo"
+        - "De la vida"
+        - "De los ángeles"
+        - "Del pacto"
+      answer_es: "De la vida"
+      ref_es: "Juan 6:35"
   "9":
     - question: "When many disciples turned back, Jesus asked the Twelve if they would leave too. What did Peter answer?"
       choices:
@@ -462,6 +850,14 @@ weeks:
       answer: "Lord, to whom shall we go? You have the words of eternal life"
       ref: "John 6:68"
       day: 1
+      question_es: "Cuando muchos discípulos se volvieron atrás, Jesús les preguntó a los Doce si ellos también querían irse. ¿Qué respondió Pedro?"
+      choices_es:
+        - "Señor, ¿a quién iremos? Tú tienes palabras de vida eterna"
+        - "Nunca nos apartaremos"
+        - "Auméntanos la fe"
+        - "Lo hemos dejado todo para seguirte"
+      answer_es: "Señor, ¿a quién iremos? Tú tienes palabras de vida eterna"
+      ref_es: "Juan 6:68"
     - question: "Who stepped out of the boat to walk toward Jesus on the water?"
       choices:
         - "John"
@@ -471,6 +867,14 @@ weeks:
       answer: "Peter"
       ref: "Matthew 14:29"
       day: 2
+      question_es: "¿Quién bajó de la barca para caminar sobre el agua hacia Jesús?"
+      choices_es:
+        - "Juan"
+        - "Pedro"
+        - "Andrés"
+        - "Jacobo"
+      answer_es: "Pedro"
+      ref_es: "Mateo 14:29"
     - question: "How did the Canaanite woman answer when Jesus spoke of the children's bread?"
       choices:
         - "Even the dogs eat the crumbs that fall from their masters' table"
@@ -480,6 +884,14 @@ weeks:
       answer: "Even the dogs eat the crumbs that fall from their masters' table"
       ref: "Matthew 15:27"
       day: 3
+      question_es: "¿Qué respondió la mujer cananea cuando Jesús habló del pan de los hijos?"
+      choices_es:
+        - "También los perrillos comen de las migajas que caen de la mesa de sus amos"
+        - "Yo también soy hija de Abraham"
+        - "El pan de Dios es para todas las naciones"
+        - "Dame siempre este pan"
+      answer_es: "También los perrillos comen de las migajas que caen de la mesa de sus amos"
+      ref_es: "Mateo 15:27"
     - question: "What did Jesus say truly defiles a person?"
       choices:
         - "Eating with unwashed hands"
@@ -489,6 +901,14 @@ weeks:
       answer: "What comes out of a person, from the heart"
       ref: "Mark 7:15"
       day: 4
+      question_es: "¿Qué dijo Jesús que realmente contamina a una persona?"
+      choices_es:
+        - "Comer con las manos sin lavar"
+        - "Lo que sale de adentro de la persona, del corazón"
+        - "Tocar lo inmundo"
+        - "Quebrantar la tradición de los ancianos"
+      answer_es: "Lo que sale de adentro de la persona, del corazón"
+      ref_es: "Marcos 7:15"
     - question: "How many loaves did the disciples have at the feeding of the four thousand?"
       choices:
         - "Five"
@@ -498,6 +918,14 @@ weeks:
       answer: "Seven"
       ref: "Mark 8:5"
       day: 5
+      question_es: "¿Cuántos panes tenían los discípulos cuando Jesús alimentó a los cuatro mil?"
+      choices_es:
+        - "Cinco"
+        - "Siete"
+        - "Doce"
+        - "Tres"
+      answer_es: "Siete"
+      ref_es: "Marcos 8:5"
     - question: "After Jesus' first touch, what did the blind man at Bethsaida say he saw?"
       choices:
         - "Nothing at all"
@@ -507,6 +935,14 @@ weeks:
       answer: "People who looked like trees, walking"
       ref: "Mark 8:24"
       day: 5
+      question_es: "Después del primer toque de Jesús, ¿qué dijo el ciego de Betsaida que veía?"
+      choices_es:
+        - "Nada en absoluto"
+        - "Hombres que parecían árboles que caminan"
+        - "Una luz brillante del cielo"
+        - "Todo con claridad"
+      answer_es: "Hombres que parecían árboles que caminan"
+      ref_es: "Marcos 8:24"
   "10":
     - question: "At Caesarea Philippi, Jesus asked the disciples who they said he was. What did Peter answer?"
       choices:
@@ -517,6 +953,14 @@ weeks:
       answer: "You are the Christ"
       ref: "Mark 8:29"
       day: 1
+      question_es: "En Cesarea de Filipo, Jesús les preguntó a los discípulos quién decían ellos que era Él. ¿Qué respondió Pedro?"
+      choices_es:
+        - "Tú eres el Cristo"
+        - "Tú eres Elías, el que había de venir"
+        - "Tú eres el más grande de los profetas"
+        - "Tú eres Juan el Bautista resucitado"
+      answer_es: "Tú eres el Cristo"
+      ref_es: "Marcos 8:29"
     - question: "Moments after his great confession, Peter was rebuked with what words?"
       choices:
         - "O you of little faith"
@@ -526,6 +970,14 @@ weeks:
       answer: "Get behind me, Satan"
       ref: "Matthew 16:23"
       day: 2
+      question_es: "Poco después de su gran confesión, ¿con qué palabras fue reprendido Pedro?"
+      choices_es:
+        - "Hombre de poca fe"
+        - "¡Quítate de delante de Mí, Satanás!"
+        - "¿Por qué dudaste?"
+        - "¿No pudiste velar ni por una hora?"
+      answer_es: "¡Quítate de delante de Mí, Satanás!"
+      ref_es: "Mateo 16:23"
     - question: "Who appeared talking with Jesus at the transfiguration?"
       choices:
         - "Abraham and Isaac"
@@ -535,6 +987,14 @@ weeks:
       answer: "Moses and Elijah"
       ref: "Mark 9:4"
       day: 3
+      question_es: "¿Quiénes aparecieron hablando con Jesús en la Transfiguración?"
+      choices_es:
+        - "Abraham e Isaac"
+        - "Moisés y Elías"
+        - "Enoc y Noé"
+        - "David e Isaías"
+      answer_es: "Moisés y Elías"
+      ref_es: "Marcos 9:4"
     - question: "What did the father of the boy with the unclean spirit cry out?"
       choices:
         - "I believe; help my unbelief"
@@ -544,6 +1004,14 @@ weeks:
       answer: "I believe; help my unbelief"
       ref: "Mark 9:24"
       day: 3
+      question_es: "¿Qué gritó el padre del muchacho que tenía un espíritu inmundo?"
+      choices_es:
+        - "Creo; ayúdame en mi incredulidad"
+        - "¡Hijo de David, ten misericordia de mí!"
+        - "Señor, si quieres, puedes limpiarlo"
+        - "Solamente di la palabra y quedará sano"
+      answer_es: "Creo; ayúdame en mi incredulidad"
+      ref_es: "Marcos 9:24"
     - question: "Where did Jesus tell Peter to find the coin for the temple tax?"
       choices:
         - "In the money box Judas kept"
@@ -553,6 +1021,14 @@ weeks:
       answer: "In the mouth of a fish"
       ref: "Matthew 17:27"
       day: 4
+      question_es: "¿Dónde le dijo Jesús a Pedro que encontraría la moneda para el impuesto del templo?"
+      choices_es:
+        - "En la bolsa del dinero que guardaba Judas"
+        - "En la boca de un pez"
+        - "Debajo de la piedra del altar"
+        - "Entre las ofrendas del tesoro del templo"
+      answer_es: "En la boca de un pez"
+      ref_es: "Mateo 17:27"
     - question: "When the disciples argued about who was greatest, whom did Jesus place among them?"
       choices:
         - "A poor widow"
@@ -562,6 +1038,14 @@ weeks:
       answer: "A child"
       ref: "Mark 9:36-37"
       day: 5
+      question_es: "Cuando los discípulos discutían sobre quién era el mayor, ¿a quién puso Jesús en medio de ellos?"
+      choices_es:
+        - "A una viuda pobre"
+        - "A un niño"
+        - "A un leproso"
+        - "A un soldado romano"
+      answer_es: "A un niño"
+      ref_es: "Marcos 9:36-37"
   "11":
     - question: "How many times did Jesus tell Peter to forgive a brother who sins against him?"
       choices:
@@ -572,6 +1056,14 @@ weeks:
       answer: "Seventy-seven times"
       ref: "Matthew 18:22"
       day: 1
+      question_es: "¿Cuántas veces le dijo Jesús a Pedro que perdonara a un hermano que peca contra él?"
+      choices_es:
+        - "Siete veces"
+        - "Setenta veces siete"
+        - "Tres veces, como enseñaban los maestros"
+        - "Una vez, si se arrepiente"
+      answer_es: "Setenta veces siete"
+      ref_es: "Mateo 18:22"
     - question: "'Foxes have holes, and birds of the air have nests, but the Son of Man has ___.'"
       choices:
         - "No place to preach"
@@ -581,6 +1073,14 @@ weeks:
       answer: "Nowhere to lay his head"
       ref: "Luke 9:58"
       day: 2
+      question_es: "\"Las zorras tienen madrigueras y las aves del cielo nidos, pero el Hijo del Hombre ___\"."
+      choices_es:
+        - "No tiene dónde predicar"
+        - "No tiene dónde recostar la cabeza"
+        - "No tiene familia propia"
+        - "No tiene ciudad que lo reciba"
+      answer_es: "No tiene dónde recostar la cabeza"
+      ref_es: "Lucas 9:58"
     - question: "In the parable of the Good Samaritan, who passed by the wounded man before the Samaritan stopped?"
       choices:
         - "A tax collector and a soldier"
@@ -590,6 +1090,14 @@ weeks:
       answer: "A priest and a Levite"
       ref: "Luke 10:31-32"
       day: 3
+      question_es: "En la parábola del buen samaritano, ¿quiénes pasaron de largo junto al herido antes de que el samaritano se detuviera?"
+      choices_es:
+        - "Un recaudador de impuestos y un soldado"
+        - "Un sacerdote y un levita"
+        - "Un fariseo y un escriba"
+        - "Dos comerciantes del camino"
+      answer_es: "Un sacerdote y un levita"
+      ref_es: "Lucas 10:31-32"
     - question: "What did Jesus say Mary had chosen as she sat at his feet?"
       choices:
         - "The good portion, which will not be taken from her"
@@ -599,6 +1107,14 @@ weeks:
       answer: "The good portion, which will not be taken from her"
       ref: "Luke 10:42"
       day: 3
+      question_es: "¿Qué dijo Jesús que había escogido María al sentarse a Sus pies?"
+      choices_es:
+        - "La parte buena, la cual no le será quitada"
+        - "El lugar de honor"
+        - "El camino del servicio"
+        - "La sabiduría de los ancianos"
+      answer_es: "La parte buena, la cual no le será quitada"
+      ref_es: "Lucas 10:42"
     - question: "In Jesus' parable, what did the friend knocking at midnight come to borrow?"
       choices:
         - "Three loaves of bread"
@@ -608,6 +1124,14 @@ weeks:
       answer: "Three loaves of bread"
       ref: "Luke 11:5"
       day: 4
+      question_es: "En la parábola de Jesús, ¿qué vino a pedir prestado el amigo que llamó a la puerta a medianoche?"
+      choices_es:
+        - "Tres panes"
+        - "Una vasija de aceite"
+        - "Una lámpara para su casa"
+        - "Un denario para el viaje"
+      answer_es: "Tres panes"
+      ref_es: "Lucas 11:5"
     - question: "What did God say to the rich man who planned to build bigger barns?"
       choices:
         - "Well done, good and faithful servant"
@@ -617,6 +1141,14 @@ weeks:
       answer: "Fool! This night your soul is required of you"
       ref: "Luke 12:20"
       day: 5
+      question_es: "¿Qué le dijo Dios al hombre rico que pensaba construir graneros más grandes?"
+      choices_es:
+        - "Bien, siervo bueno y fiel"
+        - "¡Necio! Esta misma noche te reclaman el alma"
+        - "Ve, vende todo lo que tienes"
+        - "Tu abundancia se ha vuelto tu trampa"
+      answer_es: "¡Necio! Esta misma noche te reclaman el alma"
+      ref_es: "Lucas 12:20"
   "12":
     - question: "On the last day of the feast, Jesus cried out that whoever believes in him would have what flowing from his heart?"
       choices:
@@ -627,6 +1159,14 @@ weeks:
       answer: "Rivers of living water"
       ref: "John 7:37-38"
       day: 1
+      question_es: "El último día de la fiesta, Jesús proclamó que algo brotaría de lo más profundo del ser de quien cree en Él. ¿Qué?"
+      choices_es:
+        - "El óleo de alegría"
+        - "Ríos de agua viva"
+        - "El vino nuevo del reino"
+        - "Arroyos en el desierto"
+      answer_es: "Ríos de agua viva"
+      ref_es: "Juan 7:37-38"
     - question: "What did Jesus say to the men ready to stone the woman caught in adultery?"
       choices:
         - "Let him who is without sin among you be the first to throw a stone"
@@ -636,6 +1176,14 @@ weeks:
       answer: "Let him who is without sin among you be the first to throw a stone"
       ref: "John 8:7"
       day: 2
+      question_es: "¿Qué les dijo Jesús a los hombres que estaban listos para apedrear a la mujer sorprendida en adulterio?"
+      choices_es:
+        - "El que de ustedes esté sin pecado, sea el primero en tirarle una piedra"
+        - "No juzguen para que no sean juzgados"
+        - "Vayan y aprendan lo que significa misericordia"
+        - "Sus pecados, que son muchos, han sido perdonados"
+      answer_es: "El que de ustedes esté sin pecado, sea el primero en tirarle una piedra"
+      ref_es: "Juan 8:7"
     - question: "'Truly, truly, I say to you, before Abraham was, ___.'"
       choices:
         - "I am"
@@ -645,6 +1193,14 @@ weeks:
       answer: "I am"
       ref: "John 8:58"
       day: 2
+      question_es: "\"En verdad les digo, que antes que Abraham naciera, ___\"."
+      choices_es:
+        - "Yo soy"
+        - "Yo fui enviado"
+        - "Yo lo vi"
+        - "Yo seré"
+      answer_es: "Yo soy"
+      ref_es: "Juan 8:58"
     - question: "Why was the synagogue ruler indignant when Jesus freed the woman bent over for eighteen years?"
       choices:
         - "She had not asked to be healed"
@@ -654,6 +1210,14 @@ weeks:
       answer: "Jesus healed her on the Sabbath"
       ref: "Luke 13:14"
       day: 3
+      question_es: "¿Por qué se indignó el oficial de la sinagoga cuando Jesús liberó a la mujer que llevaba dieciocho años encorvada?"
+      choices_es:
+        - "Ella no había pedido ser sanada"
+        - "Jesús la sanó en el día de reposo"
+        - "Ella era samaritana"
+        - "Jesús tocó a alguien inmundo"
+      answer_es: "Jesús la sanó en el día de reposo"
+      ref_es: "Lucas 13:14"
     - question: "When you give a banquet, whom did Jesus say to invite?"
       choices:
         - "Your friends and rich neighbors"
@@ -663,6 +1227,14 @@ weeks:
       answer: "The poor, the crippled, the lame, and the blind"
       ref: "Luke 14:13"
       day: 4
+      question_es: "Cuando ofreces un banquete, ¿a quiénes dijo Jesús que invitaras?"
+      choices_es:
+        - "A tus amigos y a tus vecinos ricos"
+        - "A los pobres, los mancos, los cojos y los ciegos"
+        - "A los ancianos de la puerta de la ciudad"
+        - "A viajeros de tierras lejanas"
+      answer_es: "A los pobres, los mancos, los cojos y los ciegos"
+      ref_es: "Lucas 14:13"
     - question: "What did the father do when he saw the prodigal son still a long way off?"
       choices:
         - "Waited at the door for him to arrive"
@@ -672,6 +1244,14 @@ weeks:
       answer: "Ran, embraced him, and kissed him"
       ref: "Luke 15:20"
       day: 5
+      question_es: "¿Qué hizo el padre cuando vio al hijo pródigo, que todavía estaba lejos?"
+      choices_es:
+        - "Lo esperó en la puerta hasta que llegara"
+        - "Corrió, lo abrazó y lo besó"
+        - "Mandó a un siervo a probar sus intenciones"
+        - "Llamó del campo al hijo mayor"
+      answer_es: "Corrió, lo abrazó y lo besó"
+      ref_es: "Lucas 15:20"
   "13":
     - question: "In Jesus' story, where was poor Lazarus carried when he died?"
       choices:
@@ -682,6 +1262,14 @@ weeks:
       answer: "To Abraham's side"
       ref: "Luke 16:22"
       day: 1
+      question_es: "En el relato de Jesús, ¿adónde fue llevado el pobre Lázaro al morir?"
+      choices_es:
+        - "Al paraíso, junto al ladrón"
+        - "Al seno de Abraham"
+        - "A la Jerusalén celestial"
+        - "Al seno de Moisés"
+      answer_es: "Al seno de Abraham"
+      ref_es: "Lucas 16:22"
     - question: "Ten lepers were cleansed. Who came back to give thanks?"
       choices:
         - "The youngest of them"
@@ -691,6 +1279,14 @@ weeks:
       answer: "One of them, a Samaritan"
       ref: "Luke 17:15-16"
       day: 2
+      question_es: "Diez leprosos fueron limpiados. ¿Quién volvió para dar gracias?"
+      choices_es:
+        - "El más joven de ellos"
+        - "Uno de ellos, un samaritano"
+        - "Dos que habían sido sacerdotes"
+        - "Ninguno volvió"
+      answer_es: "Uno de ellos, un samaritano"
+      ref_es: "Lucas 17:15-16"
     - question: "In the parable of the Pharisee and the tax collector, who went home justified?"
       choices:
         - "The Pharisee, who fasted twice a week"
@@ -700,6 +1296,14 @@ weeks:
       answer: "The tax collector, who begged God for mercy"
       ref: "Luke 18:14"
       day: 3
+      question_es: "En la parábola del fariseo y el recaudador de impuestos, ¿quién volvió a su casa justificado?"
+      choices_es:
+        - "El fariseo, que ayunaba dos veces por semana"
+        - "El recaudador de impuestos, que le rogó a Dios que tuviera piedad de él"
+        - "Los dos"
+        - "Ninguno de los dos"
+      answer_es: "El recaudador de impuestos, que le rogó a Dios que tuviera piedad de él"
+      ref_es: "Lucas 18:14"
     - question: "How did Jesus heal the man born blind?"
       choices:
         - "He spoke a word from far away"
@@ -709,6 +1313,14 @@ weeks:
       answer: "He anointed his eyes with mud and sent him to wash in the pool of Siloam"
       ref: "John 9:6-7"
       day: 4
+      question_es: "¿Cómo sanó Jesús al hombre que nació ciego?"
+      choices_es:
+        - "Dijo una palabra desde lejos"
+        - "Le untó barro en los ojos y lo mandó a lavarse en el estanque de Siloé"
+        - "Le impuso las manos sobre los ojos dos veces"
+        - "Declaró perdonados sus pecados"
+      answer_es: "Le untó barro en los ojos y lo mandó a lavarse en el estanque de Siloé"
+      ref_es: "Juan 9:6-7"
     - question: "Pressed by the Pharisees, what did the healed man say he knew for certain?"
       choices:
         - "Though I was blind, now I see"
@@ -718,6 +1330,14 @@ weeks:
       answer: "Though I was blind, now I see"
       ref: "John 9:25"
       day: 4
+      question_es: "Presionado por los fariseos, ¿qué dijo el hombre sanado que sabía con certeza?"
+      choices_es:
+        - "Yo era ciego y ahora veo"
+        - "Este hombre es el Hijo de Dios"
+        - "Moisés mismo lo envió"
+        - "Ningún profeta sale de Galilea"
+      answer_es: "Yo era ciego y ahora veo"
+      ref_es: "Juan 9:25"
     - question: "'I am the good shepherd. The good shepherd ___.'"
       choices:
         - "Lays down his life for the sheep"
@@ -727,6 +1347,14 @@ weeks:
       answer: "Lays down his life for the sheep"
       ref: "John 10:11"
       day: 5
+      question_es: "\"Yo soy el buen pastor; el buen pastor ___\"."
+      choices_es:
+        - "Da Su vida por las ovejas"
+        - "Sabe dónde están los verdes pastos"
+        - "Lleva los corderos en Sus brazos"
+        - "Guarda la puerta de noche"
+      answer_es: "Da Su vida por las ovejas"
+      ref_es: "Juan 10:11"
   "14":
     - question: "Jesus said it is easier for what to go through the eye of a needle than for a rich person to enter the kingdom?"
       choices:
@@ -737,6 +1365,14 @@ weeks:
       answer: "A camel"
       ref: "Matthew 19:24"
       day: 1
+      question_es: "Jesús dijo que es más fácil que ___ pase por el ojo de una aguja, que un rico entre en el reino."
+      choices_es:
+        - "Una soga de barco"
+        - "Un camello"
+        - "Un buey"
+        - "Una carreta cargada"
+      answer_es: "Un camello"
+      ref_es: "Mateo 19:24"
     - question: "In the vineyard parable, what did the workers hired at the eleventh hour receive?"
       choices:
         - "Half a denarius"
@@ -746,6 +1382,14 @@ weeks:
       answer: "A denarius, the same as those who worked all day"
       ref: "Matthew 20:9"
       day: 2
+      question_es: "En la parábola de la viña, ¿qué recibieron los obreros contratados a la hora undécima?"
+      choices_es:
+        - "Medio denario"
+        - "Un denario, lo mismo que los que trabajaron todo el día"
+        - "Solo su comida de la tarde"
+        - "Nada, porque llegaron demasiado tarde"
+      answer_es: "Un denario, lo mismo que los que trabajaron todo el día"
+      ref_es: "Mateo 20:9"
     - question: "What did Jesus tell Martha before raising her brother Lazarus?"
       choices:
         - "I am the resurrection and the life"
@@ -755,6 +1399,14 @@ weeks:
       answer: "I am the resurrection and the life"
       ref: "John 11:25"
       day: 3
+      question_es: "¿Qué le dijo Jesús a Marta antes de resucitar a su hermano Lázaro?"
+      choices_es:
+        - "Yo soy la resurrección y la vida"
+        - "No llores, que solo está dormido"
+        - "Tu fe lo ha sanado"
+        - "Espera tres días y verás"
+      answer_es: "Yo soy la resurrección y la vida"
+      ref_es: "Juan 11:25"
     - question: "What is recorded of Jesus at Lazarus' tomb, in the Bible's shortest verse?"
       choices:
         - "Jesus wept"
@@ -764,6 +1416,14 @@ weeks:
       answer: "Jesus wept"
       ref: "John 11:35"
       day: 3
+      question_es: "¿Qué se dice de Jesús ante la tumba de Lázaro, en el versículo más corto de la Biblia?"
+      choices_es:
+        - "Jesús lloró"
+        - "Jesús oró"
+        - "Jesús gimió"
+        - "Jesús esperó"
+      answer_es: "Jesús lloró"
+      ref_es: "Juan 11:35"
     - question: "What did the high priest Caiaphas say without grasping its full meaning?"
       choices:
         - "It is better that one man should die for the people"
@@ -773,6 +1433,14 @@ weeks:
       answer: "It is better that one man should die for the people"
       ref: "John 11:50"
       day: 4
+      question_es: "¿Qué dijo el sumo sacerdote Caifás sin comprender todo su significado?"
+      choices_es:
+        - "Les es más conveniente que un hombre muera por el pueblo"
+        - "¡Caiga Su sangre sobre nosotros y sobre nuestros hijos!"
+        - "Ciertamente, este hombre era inocente"
+        - "Ningún profeta sale de Galilea"
+      answer_es: "Les es más conveniente que un hombre muera por el pueblo"
+      ref_es: "Juan 11:50"
     - question: "What kind of tree did Zacchaeus climb to see Jesus?"
       choices:
         - "A fig tree"
@@ -782,6 +1450,14 @@ weeks:
       answer: "A sycamore tree"
       ref: "Luke 19:4"
       day: 5
+      question_es: "¿A qué clase de árbol se subió Zaqueo para ver a Jesús?"
+      choices_es:
+        - "Una higuera"
+        - "Un sicómoro"
+        - "Un olivo"
+        - "Un cedro"
+      answer_es: "Un sicómoro"
+      ref_es: "Lucas 19:4"
   "15":
     - question: "Whose tables did Jesus overturn in the temple?"
       choices:
@@ -792,6 +1468,14 @@ weeks:
       answer: "The money-changers and those who sold pigeons"
       ref: "Matthew 21:12"
       day: 1
+      question_es: "¿De quiénes eran las mesas que Jesús volcó en el templo?"
+      choices_es:
+        - "De los escribas que copiaban la ley"
+        - "De los cambistas y los que vendían palomas"
+        - "De los sacerdotes que recibían los diezmos"
+        - "De los mercaderes que vendían corderos"
+      answer_es: "De los cambistas y los que vendían palomas"
+      ref_es: "Mateo 21:12"
     - question: "In the parable of the tenants, what did the tenants do to the owner's son?"
       choices:
         - "Paid him the rent they owed"
@@ -801,6 +1485,14 @@ weeks:
       answer: "Threw him out of the vineyard and killed him"
       ref: "Matthew 21:39"
       day: 2
+      question_es: "En la parábola de los labradores, ¿qué le hicieron los labradores al hijo del dueño?"
+      choices_es:
+        - "Le pagaron el arriendo que debían"
+        - "Lo arrojaron fuera de la viña y lo mataron"
+        - "Lo encerraron en el lagar"
+        - "Lo enviaron de vuelta con las manos vacías"
+      answer_es: "Lo arrojaron fuera de la viña y lo mataron"
+      ref_es: "Mateo 21:39"
     - question: "Jesus said the temple was to be a house of prayer, but they had made it what?"
       choices:
         - "A marketplace of Israel"
@@ -810,6 +1502,14 @@ weeks:
       answer: "A den of robbers"
       ref: "Mark 11:17"
       day: 3
+      question_es: "Jesús dijo que el templo debía ser casa de oración, pero ¿en qué lo habían convertido?"
+      choices_es:
+        - "En un mercado de Israel"
+        - "En una cueva de ladrones"
+        - "En un atrio de los gentiles"
+        - "En un monumento a Herodes"
+      answer_es: "En una cueva de ladrones"
+      ref_es: "Marcos 11:17"
     - question: "Shown a denarius, what did Jesus tell those trying to trap him about taxes?"
       choices:
         - "Render to Caesar the things that are Caesar's, and to God the things that are God's"
@@ -819,6 +1519,14 @@ weeks:
       answer: "Render to Caesar the things that are Caesar's, and to God the things that are God's"
       ref: "Mark 12:17"
       day: 4
+      question_es: "Cuando le mostraron un denario, ¿qué les dijo Jesús a los que querían atraparlo con el tema de los impuestos?"
+      choices_es:
+        - "Den a César lo que es de César, y a Dios lo que es de Dios"
+        - "Los hijos del reino están exentos del impuesto"
+        - "No pueden servir a Dios y a las riquezas"
+        - "Mejor den la moneda a los pobres"
+      answer_es: "Den a César lo que es de César, y a Dios lo que es de Dios"
+      ref_es: "Marcos 12:17"
     - question: "Which commandment did Jesus name as the most important of all?"
       choices:
         - "You shall not murder"
@@ -828,6 +1536,14 @@ weeks:
       answer: "Love the Lord your God with all your heart, soul, mind, and strength"
       ref: "Mark 12:29-30"
       day: 5
+      question_es: "¿Qué mandamiento señaló Jesús como el más importante de todos?"
+      choices_es:
+        - "No matarás"
+        - "Amarás al Señor tu Dios con todo tu corazón, alma, mente y fuerza"
+        - "Honra a tu padre y a tu madre"
+        - "Acuérdate del día de reposo para santificarlo"
+      answer_es: "Amarás al Señor tu Dios con todo tu corazón, alma, mente y fuerza"
+      ref_es: "Marcos 12:29-30"
     - question: "Why did Jesus say the poor widow gave more than all the rich?"
       choices:
         - "Her coins were older and more valuable"
@@ -837,6 +1553,14 @@ weeks:
       answer: "Out of her poverty she put in everything she had"
       ref: "Mark 12:43-44"
       day: 5
+      question_es: "¿Por qué dijo Jesús que la viuda pobre dio más que todos los ricos?"
+      choices_es:
+        - "Sus monedas eran más antiguas y valiosas"
+        - "De su pobreza echó todo lo que tenía"
+        - "Dio en secreto, sin tocar trompeta"
+        - "Daba cada día, no una vez al año"
+      answer_es: "De su pobreza echó todo lo que tenía"
+      ref_es: "Marcos 12:43-44"
   "16":
     - question: "In the wedding feast parable, why was a guest cast into the outer darkness?"
       choices:
@@ -847,6 +1571,14 @@ weeks:
       answer: "He came without a wedding garment"
       ref: "Matthew 22:11-13"
       day: 1
+      question_es: "En la parábola del banquete de bodas, ¿por qué echaron a un invitado a las tinieblas de afuera?"
+      choices_es:
+        - "Llegó sin traje de boda"
+        - "Tomó el lugar de honor"
+        - "Se negó a comer del banquete"
+        - "Se burló del hijo del rey"
+      answer_es: "Llegó sin traje de boda"
+      ref_es: "Mateo 22:11-13"
     - question: "Jesus said the scribes and Pharisees strain out a gnat but swallow a ___."
       choices:
         - "Camel"
@@ -856,6 +1588,14 @@ weeks:
       answer: "Camel"
       ref: "Matthew 23:24"
       day: 2
+      question_es: "Jesús dijo que los escribas y fariseos cuelan el mosquito y se tragan ___."
+      choices_es:
+        - "El camello"
+        - "La serpiente"
+        - "La piedra de molino"
+        - "El buey entero"
+      answer_es: "El camello"
+      ref_es: "Mateo 23:24"
     - question: "Who did Jesus say knows the day and hour of his coming?"
       choices:
         - "Only the Father"
@@ -865,6 +1605,14 @@ weeks:
       answer: "Only the Father"
       ref: "Matthew 24:36"
       day: 3
+      question_es: "Según Jesús, ¿quién sabe el día y la hora de Su venida?"
+      choices_es:
+        - "Solo el Padre"
+        - "Los ángeles del cielo"
+        - "El Hijo y el Padre juntos"
+        - "Los que observan las señales"
+      answer_es: "Solo el Padre"
+      ref_es: "Mateo 24:36"
     - question: "What did the five foolish virgins fail to bring?"
       choices:
         - "Their lamps"
@@ -874,6 +1622,14 @@ weeks:
       answer: "Oil for their lamps"
       ref: "Matthew 25:3"
       day: 4
+      question_es: "¿Qué no llevaron las cinco vírgenes insensatas?"
+      choices_es:
+        - "Sus lámparas"
+        - "Aceite para sus lámparas"
+        - "Regalos para el novio"
+        - "Invitaciones al banquete"
+      answer_es: "Aceite para sus lámparas"
+      ref_es: "Mateo 25:3"
     - question: "What did the servant given one talent do with it?"
       choices:
         - "Traded with it and lost it"
@@ -883,6 +1639,14 @@ weeks:
       answer: "Dug in the ground and hid it"
       ref: "Matthew 25:18"
       day: 4
+      question_es: "¿Qué hizo el siervo que recibió un talento?"
+      choices_es:
+        - "Negoció con él y lo perdió"
+        - "Cavó en la tierra y lo escondió"
+        - "Lo dio a los pobres"
+        - "Lo depositó con los banqueros"
+      answer_es: "Cavó en la tierra y lo escondió"
+      ref_es: "Mateo 25:18"
     - question: "In the sheep and the goats, the King says that what was done to the least of these was done to whom?"
       choices:
         - "To the angels"
@@ -892,6 +1656,14 @@ weeks:
       answer: "To the King himself"
       ref: "Matthew 25:40"
       day: 5
+      question_es: "En el pasaje de las ovejas y las cabras, el Rey dice que lo que se hizo a uno de estos más pequeños, ¿a quién se le hizo?"
+      choices_es:
+        - "A los ángeles"
+        - "Al Rey mismo"
+        - "A los profetas"
+        - "A toda la nación"
+      answer_es: "Al Rey mismo"
+      ref_es: "Mateo 25:40"
   "17":
     - question: "What does Luke say happened to Judas before he went to the chief priests?"
       choices:
@@ -902,6 +1674,14 @@ weeks:
       answer: "Satan entered into him"
       ref: "Luke 22:3"
       day: 1
+      question_es: "¿Qué dice Lucas que le sucedió a Judas antes de ir a los principales sacerdotes?"
+      choices_es:
+        - "Exigió treinta piezas de plata"
+        - "Satanás entró en él"
+        - "Discutió con los otros discípulos"
+        - "Lo vieron con la guardia del templo"
+      answer_es: "Satanás entró en él"
+      ref_es: "Lucas 22:3"
     - question: "What did Jesus do at the supper that Peter at first refused?"
       choices:
         - "Break the bread for him"
@@ -911,6 +1691,14 @@ weeks:
       answer: "Wash his feet"
       ref: "John 13:8"
       day: 2
+      question_es: "¿Qué hizo Jesús en la cena que Pedro al principio rechazó?"
+      choices_es:
+        - "Partirle el pan"
+        - "Lavarle los pies"
+        - "Darle la copa"
+        - "Ungirle la cabeza con aceite"
+      answer_es: "Lavarle los pies"
+      ref_es: "Juan 13:8"
     - question: "'A new commandment I give to you, that you ___.'"
       choices:
         - "Love one another, just as I have loved you"
@@ -920,6 +1708,14 @@ weeks:
       answer: "Love one another, just as I have loved you"
       ref: "John 13:34"
       day: 2
+      question_es: "\"Un mandamiento nuevo les doy: que ___\"."
+      choices_es:
+        - "Se amen los unos a los otros, como Yo los he amado"
+        - "Vayan y hagan discípulos de todas las naciones"
+        - "Tomen su cruz cada día"
+        - "Guarden Mi palabra y permanezcan en ella"
+      answer_es: "Se amen los unos a los otros, como Yo los he amado"
+      ref_es: "Juan 13:34"
     - question: "'I am the way, and the truth, and the life. No one comes to the Father except ___.'"
       choices:
         - "Through me"
@@ -929,6 +1725,14 @@ weeks:
       answer: "Through me"
       ref: "John 14:6"
       day: 3
+      question_es: "\"Yo soy el camino, la verdad y la vida; nadie viene al Padre sino ___\"."
+      choices_es:
+        - "Por Mí"
+        - "Por la ley y los profetas"
+        - "Por la puerta estrecha"
+        - "Por la fe y las obras juntas"
+      answer_es: "Por Mí"
+      ref_es: "Juan 14:6"
     - question: "'I am the vine; you are the ___.'"
       choices:
         - "Branches"
@@ -938,6 +1742,14 @@ weeks:
       answer: "Branches"
       ref: "John 15:5"
       day: 4
+      question_es: "\"Yo soy la vid, ustedes los ___\"."
+      choices_es:
+        - "Sarmientos"
+        - "Viñadores"
+        - "Frutos"
+        - "Viñedos"
+      answer_es: "Sarmientos"
+      ref_es: "Juan 15:5"
     - question: "'In the world you will have tribulation. But take heart; I have ___.'"
       choices:
         - "Overcome the world"
@@ -947,6 +1759,14 @@ weeks:
       answer: "Overcome the world"
       ref: "John 16:33"
       day: 5
+      question_es: "\"En el mundo tienen tribulación; pero confíen, Yo he ___\"."
+      choices_es:
+        - "Vencido al mundo"
+        - "Preparado un lugar para ustedes"
+        - "Orado por su fe"
+        - "Enviado al Consolador"
+      answer_es: "Vencido al mundo"
+      ref_es: "Juan 16:33"
   "18":
     - question: "In his high priestly prayer, what did Jesus ask for all who would believe?"
       choices:
@@ -957,6 +1777,14 @@ weeks:
       answer: "That they may all be one"
       ref: "John 17:21"
       day: 1
+      question_es: "En Su oración sacerdotal, ¿qué pidió Jesús por todos los que habrían de creer?"
+      choices_es:
+        - "Que escaparan del sufrimiento"
+        - "Que todos fueran uno"
+        - "Que recibieran poder"
+        - "Que heredaran tronos"
+      answer_es: "Que todos fueran uno"
+      ref_es: "Juan 17:21"
     - question: "In Gethsemane Jesus prayed, 'Let this cup pass from me; nevertheless, ___.'"
       choices:
         - "Not as I will, but as you will"
@@ -966,6 +1794,14 @@ weeks:
       answer: "Not as I will, but as you will"
       ref: "Matthew 26:39"
       day: 2
+      question_es: "En Getsemaní Jesús oró: \"Que pase de Mí esta copa; pero ___\"."
+      choices_es:
+        - "No sea como Yo quiero, sino como Tú quieras"
+        - "Que vengan pronto Tus ángeles"
+        - "El espíritu está dispuesto, pero la carne es débil"
+        - "En Tus manos encomiendo Mi espíritu"
+      answer_es: "No sea como Yo quiero, sino como Tú quieras"
+      ref_es: "Mateo 26:39"
     - question: "How did Judas identify Jesus to the armed crowd?"
       choices:
         - "He pointed him out from a distance"
@@ -975,6 +1811,14 @@ weeks:
       answer: "He greeted him with a kiss"
       ref: "Matthew 26:48-49"
       day: 3
+      question_es: "¿Cómo identificó Judas a Jesús ante la multitud armada?"
+      choices_es:
+        - "Lo señaló desde lejos"
+        - "Lo saludó con un beso"
+        - "Llamó a los guardias a la puerta del huerto"
+        - "Levantó una antorcha junto a Él"
+      answer_es: "Lo saludó con un beso"
+      ref_es: "Mateo 26:48-49"
     - question: "What happened immediately after Peter's third denial?"
       choices:
         - "The servant girl called the guards"
@@ -984,6 +1828,14 @@ weeks:
       answer: "The rooster crowed, and Peter went out and wept bitterly"
       ref: "Matthew 26:74-75"
       day: 3
+      question_es: "¿Qué sucedió inmediatamente después de la tercera negación de Pedro?"
+      choices_es:
+        - "La sirvienta llamó a los guardias"
+        - "Un gallo cantó, y Pedro salió y lloró amargamente"
+        - "Llevaron a Jesús ante Pilato"
+        - "Los otros discípulos huyeron del patio"
+      answer_es: "Un gallo cantó, y Pedro salió y lloró amargamente"
+      ref_es: "Mateo 26:74-75"
     - question: "What did the woman at Bethany do that Jesus said would be told in memory of her?"
       choices:
         - "Gave her last two coins"
@@ -993,6 +1845,14 @@ weeks:
       answer: "Poured costly ointment of pure nard over his head"
       ref: "Mark 14:3-9"
       day: 4
+      question_es: "¿Qué hizo la mujer en Betania que, según Jesús, se contaría en memoria de ella?"
+      choices_es:
+        - "Dio sus dos últimas monedas"
+        - "Derramó sobre Su cabeza un perfume muy costoso de nardo puro"
+        - "Le lavó los pies con sus lágrimas"
+        - "Tejió la túnica que Él vestía"
+      answer_es: "Derramó sobre Su cabeza un perfume muy costoso de nardo puro"
+      ref_es: "Marcos 14:3-9"
     - question: "Whom did Pilate release to the crowd instead of Jesus?"
       choices:
         - "Barabbas"
@@ -1002,6 +1862,14 @@ weeks:
       answer: "Barabbas"
       ref: "Mark 15:15"
       day: 5
+      question_es: "¿A quién soltó Pilato a la multitud en lugar de Jesús?"
+      choices_es:
+        - "A Barrabás"
+        - "A uno de los dos ladrones"
+        - "A Simón de Cirene"
+        - "A nadie; ese año no soltó a ningún preso"
+      answer_es: "A Barrabás"
+      ref_es: "Marcos 15:15"
   "19":
     - question: "Luke records that as Jesus prayed in agony, his sweat became like what?"
       choices:
@@ -1012,6 +1880,14 @@ weeks:
       answer: "Great drops of blood falling to the ground"
       ref: "Luke 22:44"
       day: 1
+      question_es: "Según Lucas, mientras Jesús oraba en agonía, ¿a qué se pareció Su sudor?"
+      choices_es:
+        - "A gruesas gotas de sangre que caían sobre la tierra"
+        - "Al rocío de la mañana"
+        - "A ríos de lágrimas"
+        - "A una lluvia fría"
+      answer_es: "A gruesas gotas de sangre que caían sobre la tierra"
+      ref_es: "Lucas 22:44"
     - question: "When Pilate learned Jesus was a Galilean, to whom did he send him?"
       choices:
         - "Herod"
@@ -1021,6 +1897,14 @@ weeks:
       answer: "Herod"
       ref: "Luke 23:7"
       day: 2
+      question_es: "Cuando Pilato supo que Jesús era galileo, ¿a quién se lo remitió?"
+      choices_es:
+        - "A Herodes"
+        - "A Caifás"
+        - "A Anás"
+        - "Al Sanedrín"
+      answer_es: "A Herodes"
+      ref_es: "Lucas 23:7"
     - question: "Who was pressed into carrying Jesus' cross behind him?"
       choices:
         - "Joseph of Arimathea"
@@ -1030,6 +1914,14 @@ weeks:
       answer: "Simon of Cyrene"
       ref: "Luke 23:26"
       day: 3
+      question_es: "¿A quién obligaron a llevar la cruz detrás de Jesús?"
+      choices_es:
+        - "A José de Arimatea"
+        - "A Simón de Cirene"
+        - "A un soldado de la guardia"
+        - "A uno de los dos malhechores"
+      answer_es: "A Simón de Cirene"
+      ref_es: "Lucas 23:26"
     - question: "What did Jesus promise the criminal crucified beside him?"
       choices:
         - "Today you will be with me in paradise"
@@ -1039,6 +1931,14 @@ weeks:
       answer: "Today you will be with me in paradise"
       ref: "Luke 23:43"
       day: 3
+      question_es: "¿Qué le prometió Jesús al malhechor crucificado junto a Él?"
+      choices_es:
+        - "Hoy estarás conmigo en el paraíso"
+        - "Tus pecados te son perdonados; vete en paz"
+        - "Verás venir el reino con poder"
+        - "En verdad, tu fe te ha salvado"
+      answer_es: "Hoy estarás conmigo en el paraíso"
+      ref_es: "Lucas 23:43"
     - question: "Whose ear did Peter cut off in the garden?"
       choices:
         - "A Roman soldier's"
@@ -1048,6 +1948,14 @@ weeks:
       answer: "Malchus, the high priest's servant"
       ref: "John 18:10"
       day: 4
+      question_es: "¿A quién le cortó Pedro la oreja en el huerto?"
+      choices_es:
+        - "A un soldado romano"
+        - "A Malco, el siervo del sumo sacerdote"
+        - "A uno de los guardias del templo"
+        - "Al capitán de la guardia"
+      answer_es: "A Malco, el siervo del sumo sacerdote"
+      ref_es: "Juan 18:10"
     - question: "What were Jesus' final words from the cross in John's Gospel?"
       choices:
         - "It is finished"
@@ -1057,6 +1965,14 @@ weeks:
       answer: "It is finished"
       ref: "John 19:30"
       day: 5
+      question_es: "En el Evangelio de Juan, ¿cuáles fueron las últimas palabras de Jesús en la cruz?"
+      choices_es:
+        - "Consumado es"
+        - "Padre, perdónalos"
+        - "Dios Mío, Dios Mío, ¿por qué me has abandonado?"
+        - "En Tus manos encomiendo Mi espíritu"
+      answer_es: "Consumado es"
+      ref_es: "Juan 19:30"
   "20":
     - question: "What happened to the temple curtain at the moment Jesus died?"
       choices:
@@ -1067,6 +1983,14 @@ weeks:
       answer: "It was torn in two from top to bottom"
       ref: "Matthew 27:51"
       day: 1
+      question_es: "¿Qué le sucedió al velo del templo en el momento en que Jesús murió?"
+      choices_es:
+        - "Los sacerdotes lo descolgaron"
+        - "Se rasgó en dos, de arriba abajo"
+        - "Se incendió con el fuego del altar"
+        - "Nada; siguió colgado hasta que cayó el templo"
+      answer_es: "Se rasgó en dos, de arriba abajo"
+      ref_es: "Mateo 27:51"
     - question: "What did the angel at the tomb tell the women?"
       choices:
         - "He is not here, for he has risen, as he said"
@@ -1076,6 +2000,14 @@ weeks:
       answer: "He is not here, for he has risen, as he said"
       ref: "Matthew 28:6"
       day: 2
+      question_es: "¿Qué les dijo el ángel a las mujeres en la tumba?"
+      choices_es:
+        - "No está aquí, porque ha resucitado, tal como Él dijo"
+        - "¿Por qué buscan entre los muertos al que vive?"
+        - "No teman; Él va delante de ustedes a Jerusalén"
+        - "Vuelvan al tercer día"
+      answer_es: "No está aquí, porque ha resucitado, tal como Él dijo"
+      ref_es: "Mateo 28:6"
     - question: "Seeing how Jesus died, what did the centurion at the cross say?"
       choices:
         - "Truly this man was the Son of God"
@@ -1085,6 +2017,14 @@ weeks:
       answer: "Truly this man was the Son of God"
       ref: "Mark 15:39"
       day: 3
+      question_es: "Al ver cómo murió Jesús, ¿qué dijo el centurión junto a la cruz?"
+      choices_es:
+        - "En verdad este hombre era Hijo de Dios"
+        - "Ciertamente, este hombre era inocente"
+        - "A otros salvó; a Él mismo no puede salvarse"
+        - "Este era un profeta justo"
+      answer_es: "En verdad este hombre era Hijo de Dios"
+      ref_es: "Marcos 15:39"
     - question: "On the road to Emmaus, when did the two disciples finally recognize Jesus?"
       choices:
         - "When he explained the Scriptures"
@@ -1094,6 +2034,14 @@ weeks:
       answer: "When he broke the bread"
       ref: "Luke 24:30-31"
       day: 4
+      question_es: "En el camino a Emaús, ¿cuándo reconocieron por fin a Jesús los dos discípulos?"
+      choices_es:
+        - "Cuando les explicó las Escrituras"
+        - "Cuando partió el pan"
+        - "Cuando les mostró Sus manos"
+        - "Cuando los llamó por su nombre"
+      answer_es: "Cuando partió el pan"
+      ref_es: "Lucas 24:30-31"
     - question: "What did Thomas say he needed before he would believe?"
       choices:
         - "To hear it from Peter himself"
@@ -1103,6 +2051,14 @@ weeks:
       answer: "To see and touch the mark of the nails"
       ref: "John 20:25"
       day: 5
+      question_es: "¿Qué dijo Tomás que necesitaba para creer?"
+      choices_es:
+        - "Oírlo del mismo Pedro"
+        - "Ver y tocar la señal de los clavos"
+        - "Ver a Jesús comer y beber"
+        - "Una señal del cielo"
+      answer_es: "Ver y tocar la señal de los clavos"
+      ref_es: "Juan 20:25"
     - question: "By the sea, what question did Jesus ask Peter three times?"
       choices:
         - "Do you love me?"
@@ -1112,6 +2068,14 @@ weeks:
       answer: "Do you love me?"
       ref: "John 21:15-17"
       day: 5
+      question_es: "Junto al mar, ¿qué pregunta le hizo Jesús a Pedro tres veces?"
+      choices_es:
+        - "¿Me amas?"
+        - "¿Me seguirás?"
+        - "¿Quién dices que soy Yo?"
+        - "¿Por qué me negaste?"
+      answer_es: "¿Me amas?"
+      ref_es: "Juan 21:15-17"
   "21":
     - question: "Who was chosen by lot to replace Judas among the Twelve?"
       choices:
@@ -1122,6 +2086,14 @@ weeks:
       answer: "Matthias"
       ref: "Acts 1:26"
       day: 1
+      question_es: "¿Quién fue escogido por sorteo para reemplazar a Judas entre los Doce?"
+      choices_es:
+        - "Barsabás, llamado Justo"
+        - "Matías"
+        - "Bernabé"
+        - "Esteban"
+      answer_es: "Matías"
+      ref_es: "Hechos 1:26"
     - question: "At Pentecost, what rested on each of the believers?"
       choices:
         - "A white dove"
@@ -1131,6 +2103,14 @@ weeks:
       answer: "Divided tongues as of fire"
       ref: "Acts 2:3"
       day: 2
+      question_es: "En Pentecostés, ¿qué se posó sobre cada uno de los creyentes?"
+      choices_es:
+        - "Una paloma blanca"
+        - "Lenguas como de fuego, repartidas"
+        - "Una nube de gloria"
+        - "Una corona de luz"
+      answer_es: "Lenguas como de fuego, repartidas"
+      ref_es: "Hechos 2:3"
     - question: "About how many souls were added to the church on the day of Pentecost?"
       choices:
         - "One hundred twenty"
@@ -1140,6 +2120,14 @@ weeks:
       answer: "Three thousand"
       ref: "Acts 2:41"
       day: 2
+      question_es: "Aproximadamente, ¿cuántas almas se añadieron a la iglesia el día de Pentecostés?"
+      choices_es:
+        - "Ciento veinte"
+        - "Tres mil"
+        - "Quinientas"
+        - "Cinco mil"
+      answer_es: "Tres mil"
+      ref_es: "Hechos 2:41"
     - question: "What did Peter say to the lame man at the Beautiful Gate?"
       choices:
         - "I have no silver and gold, but what I do have I give to you. In the name of Jesus Christ of Nazareth, rise up and walk!"
@@ -1149,6 +2137,14 @@ weeks:
       answer: "I have no silver and gold, but what I do have I give to you. In the name of Jesus Christ of Nazareth, rise up and walk!"
       ref: "Acts 3:6"
       day: 3
+      question_es: "¿Qué le dijo Pedro al cojo en la puerta del templo llamada la Hermosa?"
+      choices_es:
+        - "No tengo plata ni oro, pero lo que tengo te doy: en el nombre de Jesucristo el Nazareno, ¡anda!"
+        - "Tus pecados te son perdonados"
+        - "Ve, muéstrate al sacerdote"
+        - "Tus limosnas han ascendido delante de Dios"
+      answer_es: "No tengo plata ni oro, pero lo que tengo te doy: en el nombre de Jesucristo el Nazareno, ¡anda!"
+      ref_es: "Hechos 3:6"
     - question: "Why was the council astonished at Peter and John?"
       choices:
         - "They quoted the prophets from memory"
@@ -1158,6 +2154,14 @@ weeks:
       answer: "They were uneducated, common men, yet spoke with boldness"
       ref: "Acts 4:13"
       day: 4
+      question_es: "¿Por qué se maravillaba el Concilio de Pedro y Juan?"
+      choices_es:
+        - "Citaban de memoria a los profetas"
+        - "Eran hombres sin letras y sin preparación, pero hablaban con confianza"
+        - "Hicieron una señal ante el tribunal"
+        - "Se negaron a responder cualquier pregunta"
+      answer_es: "Eran hombres sin letras y sin preparación, pero hablaban con confianza"
+      ref_es: "Hechos 4:13"
     - question: "Why did Ananias and Sapphira fall dead?"
       choices:
         - "They refused to sell their land"
@@ -1167,6 +2171,14 @@ weeks:
       answer: "They lied about the price of the land they sold"
       ref: "Acts 5:1-10"
       day: 5
+      question_es: "¿Por qué cayeron muertos Ananías y Safira?"
+      choices_es:
+        - "Se negaron a vender su terreno"
+        - "Mintieron sobre el precio del terreno que vendieron"
+        - "Robaron del fondo de los apóstoles"
+        - "Blasfemaron en la asamblea"
+      answer_es: "Mintieron sobre el precio del terreno que vendieron"
+      ref_es: "Hechos 5:1-10"
   "22":
     - question: "Why did the apostles have the church choose the seven?"
       choices:
@@ -1177,6 +2189,14 @@ weeks:
       answer: "To oversee the daily distribution to the widows"
       ref: "Acts 6:1-3"
       day: 1
+      question_es: "¿Para qué hicieron los apóstoles que la iglesia escogiera a los siete?"
+      choices_es:
+        - "Para llevar el evangelio a Samaria"
+        - "Para encargarse de la distribución diaria a las viudas"
+        - "Para copiar las Escrituras para las iglesias"
+        - "Para proteger a los apóstoles del Sanedrín"
+      answer_es: "Para encargarse de la distribución diaria a las viudas"
+      ref_es: "Hechos 6:1-3"
     - question: "What did Stephen see as his accusers raged?"
       choices:
         - "The heavens opened and the Son of Man standing at God's right hand"
@@ -1186,6 +2206,14 @@ weeks:
       answer: "The heavens opened and the Son of Man standing at God's right hand"
       ref: "Acts 7:56"
       day: 2
+      question_es: "¿Qué vio Esteban mientras sus acusadores se enfurecían?"
+      choices_es:
+        - "Los cielos abiertos y al Hijo del Hombre de pie a la diestra de Dios"
+        - "Un ángel con una espada desenvainada"
+        - "Una visión de la nueva Jerusalén"
+        - "Fuego que caía sobre el templo"
+      answer_es: "Los cielos abiertos y al Hijo del Hombre de pie a la diestra de Dios"
+      ref_es: "Hechos 7:56"
     - question: "The witnesses who stoned Stephen laid their garments at whose feet?"
       choices:
         - "The high priest's"
@@ -1195,6 +2223,14 @@ weeks:
       answer: "A young man named Saul"
       ref: "Acts 7:58"
       day: 2
+      question_es: "¿A los pies de quién pusieron sus mantos los testigos que apedrearon a Esteban?"
+      choices_es:
+        - "Del sumo sacerdote"
+        - "De un joven llamado Saulo"
+        - "Del capitán de la guardia del templo"
+        - "Del maestro Gamaliel"
+      answer_es: "De un joven llamado Saulo"
+      ref_es: "Hechos 7:58"
     - question: "Whom did Philip meet reading Isaiah in a chariot?"
       choices:
         - "A Roman centurion"
@@ -1204,6 +2240,14 @@ weeks:
       answer: "An Ethiopian eunuch, treasurer to his queen"
       ref: "Acts 8:27-28"
       day: 3
+      question_es: "¿A quién encontró Felipe leyendo a Isaías en un carruaje?"
+      choices_es:
+        - "A un centurión romano"
+        - "A un eunuco etíope, tesorero de su reina"
+        - "A un mercader griego de Damasco"
+        - "A un escriba que regresaba de Egipto"
+      answer_es: "A un eunuco etíope, tesorero de su reina"
+      ref_es: "Hechos 8:27-28"
     - question: "'Be doers of the word, and not ___ only.'"
       choices:
         - "Hearers"
@@ -1213,6 +2257,14 @@ weeks:
       answer: "Hearers"
       ref: "James 1:22"
       day: 4
+      question_es: "\"Sean hacedores de la palabra y no solamente ___\"."
+      choices_es:
+        - "Oidores"
+        - "Habladores"
+        - "Lectores"
+        - "Jueces"
+      answer_es: "Oidores"
+      ref_es: "Santiago 1:22"
     - question: "'Faith by itself, if it does not have works, is ___.'"
       choices:
         - "Dead"
@@ -1222,6 +2274,14 @@ weeks:
       answer: "Dead"
       ref: "James 2:17"
       day: 5
+      question_es: "\"La fe por sí misma, si no tiene obras, está ___\"."
+      choices_es:
+        - "Muerta"
+        - "Débil"
+        - "Escondida"
+        - "Incompleta"
+      answer_es: "Muerta"
+      ref_es: "Santiago 2:17"
   "23":
     - question: "James compares the tongue to a small fire that does what?"
       choices:
@@ -1232,6 +2292,14 @@ weeks:
       answer: "Sets a great forest ablaze"
       ref: "James 3:5"
       day: 1
+      question_es: "Santiago compara la lengua con un fuego pequeño. ¿Qué hace ese fuego?"
+      choices_es:
+        - "Calienta toda la casa"
+        - "Incendia un gran bosque"
+        - "Refina el oro"
+        - "Enciende el candelero"
+      answer_es: "Incendia un gran bosque"
+      ref_es: "Santiago 3:5"
     - question: "'Draw near to God, and ___.'"
       choices:
         - "He will draw near to you"
@@ -1241,6 +2309,14 @@ weeks:
       answer: "He will draw near to you"
       ref: "James 4:8"
       day: 2
+      question_es: "\"Acérquense a Dios, y ___\"."
+      choices_es:
+        - "Él se acercará a ustedes"
+        - "Él los levantará"
+        - "Él les dará descanso"
+        - "Él oirá sus oraciones"
+      answer_es: "Él se acercará a ustedes"
+      ref_es: "Santiago 4:8"
     - question: "Which prophet does James name as a man with a nature like ours whose prayer shut the sky?"
       choices:
         - "Moses"
@@ -1250,6 +2326,14 @@ weeks:
       answer: "Elijah"
       ref: "James 5:17"
       day: 3
+      question_es: "¿Qué profeta menciona Santiago como un hombre de pasiones semejantes a las nuestras, cuya oración cerró el cielo?"
+      choices_es:
+        - "Moisés"
+        - "Elías"
+        - "Jonás"
+        - "Daniel"
+      answer_es: "Elías"
+      ref_es: "Santiago 5:17"
     - question: "What did Saul hear on the road to Damascus?"
       choices:
         - "Saul, Saul, why are you persecuting me?"
@@ -1259,6 +2343,14 @@ weeks:
       answer: "Saul, Saul, why are you persecuting me?"
       ref: "Acts 9:4"
       day: 4
+      question_es: "¿Qué oyó Saulo en el camino a Damasco?"
+      choices_es:
+        - "Saulo, Saulo, ¿por qué me persigues?"
+        - "Levántate, tus pecados te son perdonados"
+        - "Este es Mi Hijo amado; óiganlo a Él"
+        - "Ve lejos, a los gentiles"
+      answer_es: "Saulo, Saulo, ¿por qué me persigues?"
+      ref_es: "Hechos 9:4"
     - question: "Who was sent to lay hands on the blinded Saul in Damascus?"
       choices:
         - "Barnabas"
@@ -1268,6 +2360,14 @@ weeks:
       answer: "Ananias"
       ref: "Acts 9:17"
       day: 4
+      question_es: "¿A quién enviaron en Damasco a poner las manos sobre Saulo, que estaba ciego?"
+      choices_es:
+        - "A Bernabé"
+        - "A Ananías"
+        - "A Felipe"
+        - "A Pedro"
+      answer_es: "A Ananías"
+      ref_es: "Hechos 9:17"
     - question: "What did Peter see in his rooftop vision at Joppa?"
       choices:
         - "A ladder reaching to heaven"
@@ -1277,6 +2377,14 @@ weeks:
       answer: "A great sheet let down, full of all kinds of animals"
       ref: "Acts 10:11-13"
       day: 5
+      question_es: "¿Qué vio Pedro en su visión en la azotea, en Jope?"
+      choices_es:
+        - "Una escalera que llegaba al cielo"
+        - "Un gran lienzo que descendía, lleno de toda clase de animales"
+        - "Un hombre de Macedonia que pedía ayuda"
+        - "Siete candeleros de oro"
+      answer_es: "Un gran lienzo que descendía, lleno de toda clase de animales"
+      ref_es: "Hechos 10:11-13"
   "24":
     - question: "In what city were the disciples first called Christians?"
       choices:
@@ -1287,6 +2395,14 @@ weeks:
       answer: "Antioch"
       ref: "Acts 11:26"
       day: 1
+      question_es: "¿En qué ciudad se llamó cristianos a los discípulos por primera vez?"
+      choices_es:
+        - "Jerusalén"
+        - "Antioquía"
+        - "Damasco"
+        - "Éfeso"
+      answer_es: "Antioquía"
+      ref_es: "Hechos 11:26"
     - question: "When the freed Peter knocked at the gate, what did the servant girl Rhoda do?"
       choices:
         - "Refused to believe it was him"
@@ -1296,6 +2412,14 @@ weeks:
       answer: "In her joy she left him standing there and ran to tell the others"
       ref: "Acts 12:14"
       day: 2
+      question_es: "Cuando Pedro, ya libre, llamó a la puerta, ¿qué hizo la sirvienta Rode?"
+      choices_es:
+        - "Se negó a creer que era él"
+        - "De alegría no le abrió, sino que corrió adentro a avisar a los demás"
+        - "Despertó a toda la casa con un grito"
+        - "Pensó que era un soldado y se escondió"
+      answer_es: "De alegría no le abrió, sino que corrió adentro a avisar a los demás"
+      ref_es: "Hechos 12:14"
     - question: "At Antioch, whom did the Holy Spirit say to set apart for the work?"
       choices:
         - "Barnabas and Saul"
@@ -1305,6 +2429,14 @@ weeks:
       answer: "Barnabas and Saul"
       ref: "Acts 13:2"
       day: 3
+      question_es: "En Antioquía, ¿a quiénes dijo el Espíritu Santo que apartaran para la obra?"
+      choices_es:
+        - "A Bernabé y a Saulo"
+        - "A Pedro y a Juan"
+        - "A Judas y a Silas"
+        - "A Timoteo y a Tito"
+      answer_es: "A Bernabé y a Saulo"
+      ref_es: "Hechos 13:2"
     - question: "After the healing at Lystra, what did the crowds call Barnabas and Paul?"
       choices:
         - "Prophets of the Most High"
@@ -1314,6 +2446,14 @@ weeks:
       answer: "The gods Zeus and Hermes"
       ref: "Acts 14:12"
       day: 4
+      question_es: "Después de la sanidad en Listra, ¿cómo llamaron las multitudes a Bernabé y a Pablo?"
+      choices_es:
+        - "Profetas del Altísimo"
+        - "Los dioses Zeus y Hermes"
+        - "Hijos de Abraham"
+        - "Médicos del oriente"
+      answer_es: "Los dioses Zeus y Hermes"
+      ref_es: "Hechos 14:12"
     - question: "What happened to Paul at Lystra when the crowd turned?"
       choices:
         - "He was thrown into prison"
@@ -1323,6 +2463,14 @@ weeks:
       answer: "He was stoned and dragged out of the city as dead"
       ref: "Acts 14:19"
       day: 4
+      question_es: "¿Qué le sucedió a Pablo en Listra cuando la multitud se volvió contra él?"
+      choices_es:
+        - "Lo echaron en la cárcel"
+        - "Lo apedrearon y lo arrastraron fuera de la ciudad, creyéndolo muerto"
+        - "Lo expulsaron de noche"
+        - "Lo azotaron con varas"
+      answer_es: "Lo apedrearon y lo arrastraron fuera de la ciudad, creyéndolo muerto"
+      ref_es: "Hechos 14:19"
     - question: "What astonished Paul about the Galatians at the letter's opening?"
       choices:
         - "How quickly they were deserting to a different gospel"
@@ -1332,6 +2480,14 @@ weeks:
       answer: "How quickly they were deserting to a different gospel"
       ref: "Galatians 1:6"
       day: 5
+      question_es: "Al comienzo de la carta, ¿qué asombraba a Pablo de los gálatas?"
+      choices_es:
+        - "Lo pronto que se estaban pasando a un evangelio diferente"
+        - "Lo generosamente que habían ofrendado"
+        - "Lo firmes que se mantenían en la persecución"
+        - "Cuántos habían creído de una vez"
+      answer_es: "Lo pronto que se estaban pasando a un evangelio diferente"
+      ref_es: "Gálatas 1:6"
   "25":
     - question: "Whom did Paul oppose to his face at Antioch for drawing back from Gentile believers?"
       choices:
@@ -1342,6 +2498,14 @@ weeks:
       answer: "Cephas"
       ref: "Galatians 2:11"
       day: 1
+      question_es: "¿A quién se opuso Pablo cara a cara en Antioquía por apartarse de los creyentes gentiles?"
+      choices_es:
+        - "A Bernabé"
+        - "A Pedro"
+        - "A Santiago"
+        - "A Apolos"
+      answer_es: "A Pedro"
+      ref_es: "Gálatas 2:11"
     - question: "'I have been crucified with Christ. It is no longer I who live, but ___.'"
       choices:
         - "Christ who lives in me"
@@ -1351,6 +2515,14 @@ weeks:
       answer: "Christ who lives in me"
       ref: "Galatians 2:20"
       day: 1
+      question_es: "\"Con Cristo he sido crucificado, y ya no soy yo el que vive, sino ___\"."
+      choices_es:
+        - "Que Cristo vive en mí"
+        - "Que el Espíritu habita en mí"
+        - "Que el hombre nuevo vive en mí"
+        - "La fe que obra por amor"
+      answer_es: "Que Cristo vive en mí"
+      ref_es: "Gálatas 2:20"
     - question: "'There is neither Jew nor Greek, there is neither slave nor free... for you are all ___ in Christ Jesus.'"
       choices:
         - "One"
@@ -1360,6 +2532,14 @@ weeks:
       answer: "One"
       ref: "Galatians 3:28"
       day: 2
+      question_es: "\"No hay judío ni griego; no hay esclavo ni libre... porque todos son ___ en Cristo Jesús\"."
+      choices_es:
+        - "Uno"
+        - "Libres"
+        - "Herederos"
+        - "Escogidos"
+      answer_es: "Uno"
+      ref_es: "Gálatas 3:28"
     - question: "In Paul's allegory, Hagar and Sarah stand for what?"
       choices:
         - "Two covenants"
@@ -1369,6 +2549,14 @@ weeks:
       answer: "Two covenants"
       ref: "Galatians 4:24"
       day: 3
+      question_es: "En la alegoría de Pablo, ¿qué representan Agar y Sara?"
+      choices_es:
+        - "Dos pactos"
+        - "Dos templos"
+        - "Dos naciones en guerra"
+        - "La fe y la duda"
+      answer_es: "Dos pactos"
+      ref_es: "Gálatas 4:24"
     - question: "The fruit of the Spirit begins with which three?"
       choices:
         - "Love, joy, peace"
@@ -1378,6 +2566,14 @@ weeks:
       answer: "Love, joy, peace"
       ref: "Galatians 5:22"
       day: 4
+      question_es: "¿Con cuáles tres comienza el fruto del Espíritu?"
+      choices_es:
+        - "Amor, gozo, paz"
+        - "Fe, esperanza, amor"
+        - "Benignidad, bondad, mansedumbre"
+        - "Sabiduría, conocimiento, entendimiento"
+      answer_es: "Amor, gozo, paz"
+      ref_es: "Gálatas 5:22"
     - question: "'Do not be deceived: God is not mocked, for whatever one sows, ___.'"
       choices:
         - "That will he also reap"
@@ -1387,6 +2583,14 @@ weeks:
       answer: "That will he also reap"
       ref: "Galatians 6:7"
       day: 5
+      question_es: "\"No se dejen engañar, de Dios nadie se burla; pues todo lo que el hombre siembre, ___\"."
+      choices_es:
+        - "Eso también segará"
+        - "El Señor lo pagará"
+        - "Será probado por el fuego"
+        - "Crece mientras él duerme"
+      answer_es: "Eso también segará"
+      ref_es: "Gálatas 6:7"
   "26":
     - question: "What question did the Jerusalem Council meet to settle?"
       choices:
@@ -1397,6 +2601,14 @@ weeks:
       answer: "Whether Gentile believers must be circumcised and keep the law of Moses"
       ref: "Acts 15:5-6"
       day: 1
+      question_es: "¿Qué cuestión se reunió a resolver el concilio de Jerusalén?"
+      choices_es:
+        - "Si los creyentes gentiles debían circuncidarse y guardar la ley de Moisés"
+        - "Si Pablo era de verdad un apóstol"
+        - "Si los creyentes podían comer con los incrédulos"
+        - "Qué ciudad dirigiría a las iglesias"
+      answer_es: "Si los creyentes gentiles debían circuncidarse y guardar la ley de Moisés"
+      ref_es: "Hechos 15:5-6"
     - question: "What vision redirected Paul's journey at Troas?"
       choices:
         - "An angel pointing toward Rome"
@@ -1406,6 +2618,14 @@ weeks:
       answer: "A man of Macedonia urging, \"Come over to Macedonia and help us\""
       ref: "Acts 16:9"
       day: 2
+      question_es: "¿Qué visión cambió el rumbo del viaje de Pablo en Troas?"
+      choices_es:
+        - "Un ángel que señalaba hacia Roma"
+        - "Un hombre de Macedonia que le suplicaba: \"Pasa a Macedonia y ayúdanos\""
+        - "Un gran lienzo con animales inmundos"
+        - "El Señor resucitado de pie junto a él"
+      answer_es: "Un hombre de Macedonia que le suplicaba: \"Pasa a Macedonia y ayúdanos\""
+      ref_es: "Hechos 16:9"
     - question: "Who was the seller of purple goods whose heart the Lord opened at Philippi?"
       choices:
         - "Phoebe"
@@ -1415,6 +2635,14 @@ weeks:
       answer: "Lydia"
       ref: "Acts 16:14"
       day: 2
+      question_es: "¿Quién era la vendedora de telas de púrpura cuyo corazón abrió el Señor en Filipos?"
+      choices_es:
+        - "Febe"
+        - "Lidia"
+        - "Priscila"
+        - "Dorcas"
+      answer_es: "Lidia"
+      ref_es: "Hechos 16:14"
     - question: "After the earthquake, what did the Philippian jailer ask?"
       choices:
         - "Sirs, what must I do to be saved?"
@@ -1424,6 +2652,14 @@ weeks:
       answer: "Sirs, what must I do to be saved?"
       ref: "Acts 16:30"
       day: 3
+      question_es: "Después del terremoto, ¿qué preguntó el carcelero de Filipos?"
+      choices_es:
+        - "Señores, ¿qué debo hacer para ser salvo?"
+        - "¿Están aquí todos los presos?"
+        - "¿Por qué no escaparon?"
+        - "¿A qué dios sirven?"
+      answer_es: "Señores, ¿qué debo hacer para ser salvo?"
+      ref_es: "Hechos 16:30"
     - question: "Why were the Bereans called more noble than the Thessalonians?"
       choices:
         - "They received the word eagerly and examined the Scriptures daily"
@@ -1433,6 +2669,14 @@ weeks:
       answer: "They received the word eagerly and examined the Scriptures daily"
       ref: "Acts 17:11"
       day: 4
+      question_es: "¿Por qué se dice que los bereanos eran más nobles que los de Tesalónica?"
+      choices_es:
+        - "Recibieron la palabra con toda solicitud y escudriñaban diariamente las Escrituras"
+        - "Ofrendaron con más generosidad para los pobres"
+        - "Sufrieron la persecución sin quejarse"
+        - "Despidieron a Pablo en paz"
+      answer_es: "Recibieron la palabra con toda solicitud y escudriñaban diariamente las Escrituras"
+      ref_es: "Hechos 17:11"
     - question: "In Athens, Paul preached from an altar bearing what inscription?"
       choices:
         - "To the unknown god"
@@ -1442,6 +2686,14 @@ weeks:
       answer: "To the unknown god"
       ref: "Acts 17:23"
       day: 5
+      question_es: "En Atenas, Pablo predicó a partir de un altar. ¿Qué inscripción tenía?"
+      choices_es:
+        - "Al Dios desconocido"
+        - "A Zeus, padre de todos"
+        - "Al Dios de los hebreos"
+        - "A la sabiduría"
+      answer_es: "Al Dios desconocido"
+      ref_es: "Hechos 17:23"
   "27":
     - question: "What trade did Paul share with Aquila and Priscilla in Corinth?"
       choices:
@@ -1452,6 +2704,14 @@ weeks:
       answer: "Tentmaking"
       ref: "Acts 18:3"
       day: 1
+      question_es: "¿Qué oficio compartía Pablo con Aquila y Priscila en Corinto?"
+      choices_es:
+        - "La pesca"
+        - "Hacer tiendas de campaña"
+        - "Tejer telas de púrpura"
+        - "La carpintería"
+      answer_es: "Hacer tiendas de campaña"
+      ref_es: "Hechos 18:3"
     - question: "Why did the Lord tell Paul in a vision not to be afraid in Corinth?"
       choices:
         - "I have many in this city who are my people"
@@ -1461,6 +2721,14 @@ weeks:
       answer: "I have many in this city who are my people"
       ref: "Acts 18:9-10"
       day: 1
+      question_es: "¿Por qué el Señor le dijo a Pablo en una visión que no temiera en Corinto?"
+      choices_es:
+        - "Yo tengo mucha gente en esta ciudad"
+        - "Galión juzgará a tu favor"
+        - "Pronto partirás hacia Roma"
+        - "Nadie puede hacerle daño a un apóstol"
+      answer_es: "Yo tengo mucha gente en esta ciudad"
+      ref_es: "Hechos 18:9-10"
     - question: "Paul says the Thessalonians turned to God from what?"
       choices:
         - "Idols, to serve the living and true God"
@@ -1470,6 +2738,14 @@ weeks:
       answer: "Idols, to serve the living and true God"
       ref: "1 Thessalonians 1:9"
       day: 2
+      question_es: "Según Pablo, ¿de qué se convirtieron a Dios los tesalonicenses?"
+      choices_es:
+        - "De los ídolos, para servir al Dios vivo y verdadero"
+        - "De la ley, para vivir por la fe"
+        - "De las riquezas, para compartir con los pobres"
+        - "De la filosofía, para abrazar la cruz"
+      answer_es: "De los ídolos, para servir al Dios vivo y verdadero"
+      ref_es: "1 Tesalonicenses 1:9"
     - question: "Paul says he was gentle among the Thessalonians, like what?"
       choices:
         - "A shepherd among the flock"
@@ -1479,6 +2755,14 @@ weeks:
       answer: "A nursing mother caring for her own children"
       ref: "1 Thessalonians 2:7"
       day: 3
+      question_es: "Pablo dice que fue benigno entre los tesalonicenses, ¿como quién?"
+      choices_es:
+        - "Como un pastor en medio del rebaño"
+        - "Como una madre que cría con ternura a sus propios hijos"
+        - "Como un siervo que sirve a la mesa"
+        - "Como un anciano entre sus hijos"
+      answer_es: "Como una madre que cría con ternura a sus propios hijos"
+      ref_es: "1 Tesalonicenses 2:7"
     - question: "Who brought Paul the good news of the Thessalonians' faith and love?"
       choices:
         - "Silas"
@@ -1488,6 +2772,14 @@ weeks:
       answer: "Timothy"
       ref: "1 Thessalonians 3:6"
       day: 4
+      question_es: "¿Quién le trajo a Pablo las buenas noticias de la fe y el amor de los tesalonicenses?"
+      choices_es:
+        - "Silas"
+        - "Timoteo"
+        - "Tito"
+        - "Epafras"
+      answer_es: "Timoteo"
+      ref_es: "1 Tesalonicenses 3:6"
     - question: "Concerning those who have fallen asleep, Paul says believers do not grieve like whom?"
       choices:
         - "Others who have no hope"
@@ -1497,6 +2789,14 @@ weeks:
       answer: "Others who have no hope"
       ref: "1 Thessalonians 4:13"
       day: 5
+      question_es: "Acerca de los que duermen, ¿como quiénes dice Pablo que los creyentes no se entristecen?"
+      choices_es:
+        - "Como los demás que no tienen esperanza"
+        - "Como las plañideras contratadas"
+        - "Como los que están bajo la ley"
+        - "Como las naciones que se olvidan de Dios"
+      answer_es: "Como los demás que no tienen esperanza"
+      ref_es: "1 Tesalonicenses 4:13"
   "28":
     - question: "The day of the Lord will come like what?"
       choices:
@@ -1507,6 +2807,14 @@ weeks:
       answer: "A thief in the night"
       ref: "1 Thessalonians 5:2"
       day: 1
+      question_es: "¿Cómo vendrá el día del Señor?"
+      choices_es:
+        - "Como un ladrón en la noche"
+        - "Como el relámpago que sale del oriente"
+        - "Como una trompeta al amanecer"
+        - "Como el diluvio en los días de Noé"
+      answer_es: "Como un ladrón en la noche"
+      ref_es: "1 Tesalonicenses 5:2"
     - question: "'Rejoice always, pray without ceasing, give thanks ___.'"
       choices:
         - "In all circumstances"
@@ -1516,6 +2824,14 @@ weeks:
       answer: "In all circumstances"
       ref: "1 Thessalonians 5:16-18"
       day: 1
+      question_es: "\"Estén siempre gozosos. Oren sin cesar. Den gracias ___\"."
+      choices_es:
+        - "En todo"
+        - "Con cada ofrenda"
+        - "En todas las fiestas señaladas"
+        - "Cuando el Señor regrese"
+      answer_es: "En todo"
+      ref_es: "1 Tesalonicenses 5:16-18"
     - question: "Paul says the day of the Lord will not come until what happens first?"
       choices:
         - "The rebellion comes and the man of lawlessness is revealed"
@@ -1525,6 +2841,14 @@ weeks:
       answer: "The rebellion comes and the man of lawlessness is revealed"
       ref: "2 Thessalonians 2:3"
       day: 3
+      question_es: "Según Pablo, ¿qué tiene que suceder primero para que venga el día del Señor?"
+      choices_es:
+        - "Que venga la apostasía y sea revelado el hombre de pecado"
+        - "Que el evangelio llegue a todas las naciones"
+        - "Que el templo sea reconstruido en Jerusalén"
+        - "Que Elías regrese"
+      answer_es: "Que venga la apostasía y sea revelado el hombre de pecado"
+      ref_es: "2 Tesalonicenses 2:3"
     - question: "'If anyone is not willing to work, let him ___.'"
       choices:
         - "Not eat"
@@ -1534,6 +2858,14 @@ weeks:
       answer: "Not eat"
       ref: "2 Thessalonians 3:10"
       day: 4
+      question_es: "\"Si alguien no quiere trabajar, que ___\"."
+      choices_es:
+        - "Tampoco coma"
+        - "Sea amonestado dos veces"
+        - "Se aparte de entre ustedes"
+        - "Aprenda de la hormiga"
+      answer_es: "Tampoco coma"
+      ref_es: "2 Tesalonicenses 3:10"
     - question: "Apollos was eloquent and competent in the Scriptures, but he knew only what?"
       choices:
         - "The baptism of John"
@@ -1543,6 +2875,14 @@ weeks:
       answer: "The baptism of John"
       ref: "Acts 18:24-25"
       day: 5
+      question_es: "Apolos era elocuente y poderoso en las Escrituras, pero ¿qué era lo único que conocía?"
+      choices_es:
+        - "El bautismo de Juan"
+        - "La ley de Moisés"
+        - "Los filósofos griegos"
+        - "Los salmos de David"
+      answer_es: "El bautismo de Juan"
+      ref_es: "Hechos 18:24-25"
     - question: "Who took Apollos aside and explained the way of God more accurately?"
       choices:
         - "Paul and Barnabas"
@@ -1552,6 +2892,14 @@ weeks:
       answer: "Priscilla and Aquila"
       ref: "Acts 18:26"
       day: 5
+      question_es: "¿Quiénes llevaron aparte a Apolos y le explicaron con mayor exactitud el camino de Dios?"
+      choices_es:
+        - "Pablo y Bernabé"
+        - "Priscila y Aquila"
+        - "Timoteo y Silas"
+        - "Los ancianos de Éfeso"
+      answer_es: "Priscila y Aquila"
+      ref_es: "Hechos 18:26"
   "29":
     - question: "What did the evil spirit say to the seven sons of Sceva?"
       choices:
@@ -1562,6 +2910,14 @@ weeks:
       answer: "Jesus I know, and Paul I recognize, but who are you?"
       ref: "Acts 19:15"
       day: 1
+      question_es: "¿Qué les dijo el espíritu malo a los siete hijos de Esceva?"
+      choices_es:
+        - "A Jesús conozco, y sé quién es Pablo, pero ustedes, ¿quiénes son?"
+        - "¿Han venido aquí para atormentarnos antes del tiempo?"
+        - "¿Qué hay entre ustedes y nosotros, hijos del sacerdote?"
+        - "Váyanse, porque este poder no es de ustedes"
+      answer_es: "A Jesús conozco, y sé quién es Pablo, pero ustedes, ¿quiénes son?"
+      ref_es: "Hechos 19:15"
     - question: "The riot in Ephesus was stirred up by silversmiths who made shrines of which goddess?"
       choices:
         - "Athena"
@@ -1571,6 +2927,14 @@ weeks:
       answer: "Artemis"
       ref: "Acts 19:24-28"
       day: 1
+      question_es: "El motín de Éfeso lo provocaron unos plateros que labraban templecillos de plata. ¿De qué diosa?"
+      choices_es:
+        - "Atenea"
+        - "Artemisa"
+        - "Afrodita"
+        - "Roma"
+      answer_es: "Artemisa"
+      ref_es: "Hechos 19:24-28"
     - question: "'The word of the cross is folly to those who are perishing, but to us who are being saved it is ___.'"
       choices:
         - "The power of God"
@@ -1580,6 +2944,14 @@ weeks:
       answer: "The power of God"
       ref: "1 Corinthians 1:18"
       day: 2
+      question_es: "\"La palabra de la cruz es necedad para los que se pierden, pero para nosotros los salvos es ___\"."
+      choices_es:
+        - "Poder de Dios"
+        - "Sabiduría de los siglos"
+        - "Piedra de tropiezo"
+        - "Luz del mundo"
+      answer_es: "Poder de Dios"
+      ref_es: "1 Corintios 1:18"
     - question: "What did Paul resolve to know among the Corinthians?"
       choices:
         - "Nothing except Jesus Christ and him crucified"
@@ -1589,6 +2961,14 @@ weeks:
       answer: "Nothing except Jesus Christ and him crucified"
       ref: "1 Corinthians 2:2"
       day: 3
+      question_es: "¿Qué se propuso saber Pablo entre los corintios?"
+      choices_es:
+        - "Nada, excepto a Jesucristo, y Este crucificado"
+        - "La sabiduría de los griegos"
+        - "Todo el propósito de Dios"
+        - "Las tradiciones de los padres"
+      answer_es: "Nada, excepto a Jesucristo, y Este crucificado"
+      ref_es: "1 Corintios 2:2"
     - question: "'I planted, Apollos watered, but ___.'"
       choices:
         - "God gave the growth"
@@ -1598,6 +2978,14 @@ weeks:
       answer: "God gave the growth"
       ref: "1 Corinthians 3:6"
       day: 4
+      question_es: "\"Yo planté, Apolos regó, pero ___\"."
+      choices_es:
+        - "Dios ha dado el crecimiento"
+        - "La cosecha es del Señor"
+        - "El campo pertenece a Cristo"
+        - "Ustedes son el fruto"
+      answer_es: "Dios ha dado el crecimiento"
+      ref_es: "1 Corintios 3:6"
     - question: "Paul says the kingdom of God does not consist in talk but in what?"
       choices:
         - "Power"
@@ -1607,6 +2995,14 @@ weeks:
       answer: "Power"
       ref: "1 Corinthians 4:20"
       day: 5
+      question_es: "Pablo dice que el reino de Dios no consiste en palabras, sino ¿en qué?"
+      choices_es:
+        - "En poder"
+        - "En sabiduría"
+        - "En justicia"
+        - "En señales"
+      answer_es: "En poder"
+      ref_es: "1 Corintios 4:20"
   "30":
     - question: "'A little leaven ___.'"
       choices:
@@ -1617,6 +3013,14 @@ weeks:
       answer: "Leavens the whole lump"
       ref: "1 Corinthians 5:6"
       day: 1
+      question_es: "\"Un poco de levadura ___\"."
+      choices_es:
+        - "Fermenta toda la masa"
+        - "Pronto se olvida"
+        - "Endulza el pan"
+        - "Se echa a perder en un día"
+      answer_es: "Fermenta toda la masa"
+      ref_es: "1 Corintios 5:6"
     - question: "'Your body is a temple of ___.'"
       choices:
         - "The Holy Spirit"
@@ -1626,6 +3030,14 @@ weeks:
       answer: "The Holy Spirit"
       ref: "1 Corinthians 6:19"
       day: 2
+      question_es: "\"Su cuerpo es templo ___\"."
+      choices_es:
+        - "Del Espíritu Santo"
+        - "Del Dios vivo"
+        - "De la sabiduría"
+        - "Del nuevo pacto"
+      answer_es: "Del Espíritu Santo"
+      ref_es: "1 Corintios 6:19"
     - question: "What does Paul say to the unmarried and the widows?"
       choices:
         - "It is good for them to remain single, as he is"
@@ -1635,6 +3047,14 @@ weeks:
       answer: "It is good for them to remain single, as he is"
       ref: "1 Corinthians 7:8"
       day: 3
+      question_es: "¿Qué les dice Pablo a los solteros y a las viudas?"
+      choices_es:
+        - "Que es bueno para ellos quedarse como él"
+        - "Que deben casarse en cuanto puedan"
+        - "Que deben hacer votos de servicio"
+        - "Que deben vivir en la casa de un pariente"
+      answer_es: "Que es bueno para ellos quedarse como él"
+      ref_es: "1 Corintios 7:8"
     - question: "'Knowledge puffs up, but love ___.'"
       choices:
         - "Builds up"
@@ -1644,6 +3064,14 @@ weeks:
       answer: "Builds up"
       ref: "1 Corinthians 8:1"
       day: 4
+      question_es: "\"El conocimiento envanece, pero el amor ___\"."
+      choices_es:
+        - "Edifica"
+        - "Nunca deja de ser"
+        - "Todo lo sufre"
+        - "Humilla a los sabios"
+      answer_es: "Edifica"
+      ref_es: "1 Corintios 8:1"
     - question: "'I have become all things to all people, that ___.'"
       choices:
         - "By all means I might save some"
@@ -1653,6 +3081,14 @@ weeks:
       answer: "By all means I might save some"
       ref: "1 Corinthians 9:22"
       day: 5
+      question_es: "\"A todos me he hecho todo, para que ___\"."
+      choices_es:
+        - "Por todos los medios salve a algunos"
+        - "Nadie pueda acusarme"
+        - "El evangelio sea sin costo"
+        - "Agrade a todos"
+      answer_es: "Por todos los medios salve a algunos"
+      ref_es: "1 Corintios 9:22"
     - question: "Paul says athletes run to receive a perishable wreath, but believers run for what?"
       choices:
         - "An imperishable one"
@@ -1662,6 +3098,14 @@ weeks:
       answer: "An imperishable one"
       ref: "1 Corinthians 9:25"
       day: 5
+      question_es: "Pablo dice que los atletas compiten para recibir una corona corruptible. ¿Y los creyentes, para recibir qué?"
+      choices_es:
+        - "Una incorruptible"
+        - "La alabanza de Dios"
+        - "La corona de justicia"
+        - "El premio del descanso celestial"
+      answer_es: "Una incorruptible"
+      ref_es: "1 Corintios 9:25"
   "31":
     - question: "With every temptation, what does Paul say God will also provide?"
       choices:
@@ -1672,6 +3116,14 @@ weeks:
       answer: "The way of escape"
       ref: "1 Corinthians 10:13"
       day: 1
+      question_es: "Con cada tentación, ¿qué dice Pablo que Dios proveerá también?"
+      choices_es:
+        - "La vía de escape"
+        - "Una fe más fuerte"
+        - "Un ángel que te guarde"
+        - "Gracia para olvidarla"
+      answer_es: "La vía de escape"
+      ref_es: "1 Corintios 10:13"
     - question: "As often as you eat the bread and drink the cup, what do you proclaim until he comes?"
       choices:
         - "The Lord's death"
@@ -1681,6 +3133,14 @@ weeks:
       answer: "The Lord's death"
       ref: "1 Corinthians 11:26"
       day: 2
+      question_es: "Todas las veces que comes este pan y bebes esta copa, ¿qué proclamas hasta que Él venga?"
+      choices_es:
+        - "La muerte del Señor"
+        - "El reino del Señor"
+        - "El perdón de los pecados"
+        - "La unidad de la iglesia"
+      answer_es: "La muerte del Señor"
+      ref_es: "1 Corintios 11:26"
     - question: "In Paul's picture of the body, what can the eye not say to the hand?"
       choices:
         - "I have no need of you"
@@ -1690,6 +3150,14 @@ weeks:
       answer: "I have no need of you"
       ref: "1 Corinthians 12:21"
       day: 3
+      question_es: "En la imagen del cuerpo que usa Pablo, ¿qué no puede decirle el ojo a la mano?"
+      choices_es:
+        - "No te necesito"
+        - "Tú eres el miembro menor"
+        - "Haz lo que yo veo"
+        - "Quédate en tu lugar"
+      answer_es: "No te necesito"
+      ref_es: "1 Corintios 12:21"
     - question: "'So now faith, hope, and love abide, these three; but the greatest of these is ___.'"
       choices:
         - "Love"
@@ -1699,6 +3167,14 @@ weeks:
       answer: "Love"
       ref: "1 Corinthians 13:13"
       day: 4
+      question_es: "\"Y ahora permanecen la fe, la esperanza, el amor: estos tres; pero el mayor de ellos es ___\"."
+      choices_es:
+        - "El amor"
+        - "La fe"
+        - "La esperanza"
+        - "Son iguales"
+      answer_es: "El amor"
+      ref_es: "1 Corintios 13:13"
     - question: "Without love, speaking in the tongues of men and of angels makes one what?"
       choices:
         - "A noisy gong or a clanging cymbal"
@@ -1708,6 +3184,14 @@ weeks:
       answer: "A noisy gong or a clanging cymbal"
       ref: "1 Corinthians 13:1"
       day: 4
+      question_es: "Sin amor, hablar lenguas humanas y angélicas lo convierte a uno ¿en qué?"
+      choices_es:
+        - "En metal que resuena o címbalo que retiñe"
+        - "En la voz del que clama en el desierto"
+        - "En un susurro en la tormenta"
+        - "En una vasija vacía"
+      answer_es: "En metal que resuena o címbalo que retiñe"
+      ref_es: "1 Corintios 13:1"
     - question: "'All things should be done decently and ___.'"
       choices:
         - "In order"
@@ -1717,6 +3201,14 @@ weeks:
       answer: "In order"
       ref: "1 Corinthians 14:40"
       day: 5
+      question_es: "\"Que todo se haga decentemente y ___\"."
+      choices_es:
+        - "Con orden"
+        - "Con amor"
+        - "En el Espíritu"
+        - "Sin murmuraciones"
+      answer_es: "Con orden"
+      ref_es: "1 Corintios 14:40"
   "32":
     - question: "If Christ has not been raised, what does Paul say about our faith?"
       choices:
@@ -1727,6 +3219,14 @@ weeks:
       answer: "It is futile and we are still in our sins"
       ref: "1 Corinthians 15:17"
       day: 1
+      question_es: "Si Cristo no ha resucitado, ¿qué dice Pablo de nuestra fe?"
+      choices_es:
+        - "Que es falsa, y todavía estamos en nuestros pecados"
+        - "Que aun así salva, porque Dios es misericordioso"
+        - "Que descansa más bien en los profetas"
+        - "Que será probada en el juicio"
+      answer_es: "Que es falsa, y todavía estamos en nuestros pecados"
+      ref_es: "1 Corintios 15:17"
     - question: "'O death, where is your victory? O death, where is your ___?'"
       choices:
         - "Sting"
@@ -1736,6 +3236,14 @@ weeks:
       answer: "Sting"
       ref: "1 Corinthians 15:55"
       day: 1
+      question_es: "\"¿Dónde está, oh muerte, tu victoria? ¿Dónde, oh sepulcro, tu ___?\""
+      choices_es:
+        - "Aguijón"
+        - "Poder"
+        - "Terror"
+        - "Reino"
+      answer_es: "Aguijón"
+      ref_es: "1 Corintios 15:55"
     - question: "'Let all that you do be done in ___.'"
       choices:
         - "Love"
@@ -1745,6 +3253,14 @@ weeks:
       answer: "Love"
       ref: "1 Corinthians 16:14"
       day: 2
+      question_es: "\"Todas sus cosas sean hechas ___\"."
+      choices_es:
+        - "Con amor"
+        - "Con fe"
+        - "Con orden"
+        - "En el nombre de Jesús"
+      answer_es: "Con amor"
+      ref_es: "1 Corintios 16:14"
     - question: "Why does the God of all comfort comfort us in affliction?"
       choices:
         - "So that we can comfort those in any affliction"
@@ -1754,6 +3270,14 @@ weeks:
       answer: "So that we can comfort those in any affliction"
       ref: "2 Corinthians 1:4"
       day: 3
+      question_es: "¿Por qué el Dios de toda consolación nos consuela en nuestras tribulaciones?"
+      choices_es:
+        - "Para que podamos consolar a los que están en cualquier aflicción"
+        - "Para que nuestra fe no falle"
+        - "Para probar nuestra sinceridad"
+        - "Para librarnos de pruebas futuras"
+      answer_es: "Para que podamos consolar a los que están en cualquier aflicción"
+      ref_es: "2 Corintios 1:4"
     - question: "Paul says believers are the aroma of whom, spreading everywhere?"
       choices:
         - "Christ"
@@ -1763,6 +3287,14 @@ weeks:
       answer: "Christ"
       ref: "2 Corinthians 2:15"
       day: 4
+      question_es: "Pablo dice que los creyentes son el fragante aroma ¿de quién?"
+      choices_es:
+        - "De Cristo"
+        - "Del incienso del templo"
+        - "Del nuevo pacto"
+        - "Del Espíritu"
+      answer_es: "De Cristo"
+      ref_es: "2 Corintios 2:15"
     - question: "'The letter kills, but ___.'"
       choices:
         - "The Spirit gives life"
@@ -1772,6 +3304,14 @@ weeks:
       answer: "The Spirit gives life"
       ref: "2 Corinthians 3:6"
       day: 5
+      question_es: "\"La letra mata, pero ___\"."
+      choices_es:
+        - "El Espíritu da vida"
+        - "La palabra permanece"
+        - "La gracia redime"
+        - "El amor nunca deja de ser"
+      answer_es: "El Espíritu da vida"
+      ref_es: "2 Corintios 3:6"
   "33":
     - question: "'We have this treasure in ___, to show that the surpassing power belongs to God.'"
       choices:
@@ -1782,6 +3322,14 @@ weeks:
       answer: "Jars of clay"
       ref: "2 Corinthians 4:7"
       day: 1
+      question_es: "\"Tenemos este tesoro en ___, para que la extraordinaria grandeza del poder sea de Dios\"."
+      choices_es:
+        - "Vasos de barro"
+        - "Vasos de oro"
+        - "Lámparas de barro"
+        - "Cisternas agrietadas"
+      answer_es: "Vasos de barro"
+      ref_es: "2 Corintios 4:7"
     - question: "'If anyone is in Christ, he is ___.'"
       choices:
         - "A new creation"
@@ -1791,6 +3339,14 @@ weeks:
       answer: "A new creation"
       ref: "2 Corinthians 5:17"
       day: 2
+      question_es: "\"Si alguno está en Cristo, ___ es\"."
+      choices_es:
+        - "Nueva criatura"
+        - "Heredero de la promesa"
+        - "Ciudadano del cielo"
+        - "Templo de Dios"
+      answer_es: "Nueva criatura"
+      ref_es: "2 Corintios 5:17"
     - question: "Paul says we are ___ for Christ, God making his appeal through us."
       choices:
         - "Ambassadors"
@@ -1800,6 +3356,14 @@ weeks:
       answer: "Ambassadors"
       ref: "2 Corinthians 5:20"
       day: 2
+      question_es: "Pablo dice que somos ___ de Cristo, como si Dios rogara por medio de nosotros."
+      choices_es:
+        - "Embajadores"
+        - "Testigos"
+        - "Siervos"
+        - "Atalayas"
+      answer_es: "Embajadores"
+      ref_es: "2 Corintios 5:20"
     - question: "'Do not be unequally yoked with ___.'"
       choices:
         - "Unbelievers"
@@ -1809,6 +3373,14 @@ weeks:
       answer: "Unbelievers"
       ref: "2 Corinthians 6:14"
       day: 3
+      question_es: "\"No estén unidos en yugo desigual con ___\"."
+      choices_es:
+        - "Los incrédulos"
+        - "Los ociosos"
+        - "Los ricos"
+        - "Los falsos apóstoles"
+      answer_es: "Los incrédulos"
+      ref_es: "2 Corintios 6:14"
     - question: "What does godly grief produce?"
       choices:
         - "Repentance that leads to salvation without regret"
@@ -1818,6 +3390,14 @@ weeks:
       answer: "Repentance that leads to salvation without regret"
       ref: "2 Corinthians 7:10"
       day: 4
+      question_es: "¿Qué produce la tristeza que es conforme a la voluntad de Dios?"
+      choices_es:
+        - "Un arrepentimiento que conduce a la salvación, sin dejar pesar"
+        - "Un corazón contrito y humillado"
+        - "Paciencia en la aflicción"
+        - "El temor del Señor"
+      answer_es: "Un arrepentimiento que conduce a la salvación, sin dejar pesar"
+      ref_es: "2 Corintios 7:10"
     - question: "Out of what did the Macedonian churches give so richly?"
       choices:
         - "Their abundance of harvest"
@@ -1827,6 +3407,14 @@ weeks:
       answer: "Extreme poverty, with an abundance of joy"
       ref: "2 Corinthians 8:2"
       day: 5
+      question_es: "¿De qué dieron con tanta generosidad las iglesias de Macedonia?"
+      choices_es:
+        - "De la abundancia de su cosecha"
+        - "De su profunda pobreza, con abundancia de gozo"
+        - "Del tesoro del templo"
+        - "De los regalos de iglesias que los visitaban"
+      answer_es: "De su profunda pobreza, con abundancia de gozo"
+      ref_es: "2 Corintios 8:2"
   "34":
     - question: "'God loves a ___ giver.'"
       choices:
@@ -1837,6 +3425,14 @@ weeks:
       answer: "Cheerful"
       ref: "2 Corinthians 9:7"
       day: 1
+      question_es: "\"Dios ama al que da con ___\"."
+      choices_es:
+        - "Alegría"
+        - "Generosidad"
+        - "Discreción"
+        - "Fidelidad"
+      answer_es: "Alegría"
+      ref_es: "2 Corintios 9:7"
     - question: "The weapons of our warfare are not of the flesh but have divine power to do what?"
       choices:
         - "Destroy strongholds"
@@ -1846,6 +3442,14 @@ weeks:
       answer: "Destroy strongholds"
       ref: "2 Corinthians 10:4"
       day: 2
+      question_es: "Las armas de nuestra contienda no son carnales, sino poderosas en Dios ¿para qué?"
+      choices_es:
+        - "Para la destrucción de fortalezas"
+        - "Para dividir el alma y el espíritu"
+        - "Para apagar todos los dardos encendidos"
+        - "Para atar al hombre fuerte"
+      answer_es: "Para la destrucción de fortalezas"
+      ref_es: "2 Corintios 10:4"
     - question: "How did Paul escape from Damascus?"
       choices:
         - "He was lowered in a basket through a window in the wall"
@@ -1855,6 +3459,14 @@ weeks:
       answer: "He was lowered in a basket through a window in the wall"
       ref: "2 Corinthians 11:33"
       day: 3
+      question_es: "¿Cómo escapó Pablo de Damasco?"
+      choices_es:
+        - "Lo bajaron en un cesto por una ventana en la muralla"
+        - "Se escabulló entre los mercaderes de una caravana"
+        - "Unos soldados romanos lo escoltaron de noche"
+        - "Un terremoto abrió la puerta de la ciudad"
+      answer_es: "Lo bajaron en un cesto por una ventana en la muralla"
+      ref_es: "2 Corintios 11:33"
     - question: "What answer did Paul receive when he pleaded about his thorn in the flesh?"
       choices:
         - "My grace is sufficient for you, for my power is made perfect in weakness"
@@ -1864,6 +3476,14 @@ weeks:
       answer: "My grace is sufficient for you, for my power is made perfect in weakness"
       ref: "2 Corinthians 12:9"
       day: 4
+      question_es: "¿Qué respuesta recibió Pablo cuando rogó por su espina en la carne?"
+      choices_es:
+        - "Te basta Mi gracia, pues Mi poder se perfecciona en la debilidad"
+        - "Tu fe te ha sanado"
+        - "La espina será quitada a su debido tiempo"
+        - "Sopórtala como buen soldado de Cristo"
+      answer_es: "Te basta Mi gracia, pues Mi poder se perfecciona en la debilidad"
+      ref_es: "2 Corintios 12:9"
     - question: "How many times did Paul plead for the thorn to leave him?"
       choices:
         - "Once"
@@ -1873,6 +3493,14 @@ weeks:
       answer: "Three times"
       ref: "2 Corinthians 12:8"
       day: 4
+      question_es: "¿Cuántas veces rogó Pablo que la espina le fuera quitada?"
+      choices_es:
+        - "Una vez"
+        - "Tres veces"
+        - "Siete veces"
+        - "Cada día durante un año"
+      answer_es: "Tres veces"
+      ref_es: "2 Corintios 12:8"
     - question: "Paul's closing benediction names the grace of the Lord Jesus, the love of God, and the fellowship of whom?"
       choices:
         - "The Holy Spirit"
@@ -1882,6 +3510,14 @@ weeks:
       answer: "The Holy Spirit"
       ref: "2 Corinthians 13:14"
       day: 5
+      question_es: "La bendición final de Pablo nombra la gracia del Señor Jesucristo, el amor de Dios y la comunión ¿de quién?"
+      choices_es:
+        - "Del Espíritu Santo"
+        - "De los santos"
+        - "De las iglesias"
+        - "Del Padre"
+      answer_es: "Del Espíritu Santo"
+      ref_es: "2 Corintios 13:14"
   "35":
     - question: "Why did Paul change his plans and return through Macedonia instead of sailing for Syria?"
       choices:
@@ -1892,6 +3528,14 @@ weeks:
       answer: "A plot was made against him by the Jews"
       ref: "Acts 20:3"
       day: 1
+      question_es: "¿Por qué cambió Pablo sus planes y regresó por Macedonia en vez de embarcarse para Siria?"
+      choices_es:
+        - "Los judíos tramaron un plan en su contra"
+        - "Una tormenta cerró las rutas del mar"
+        - "Las iglesias le rogaron que se quedara"
+        - "Cayó enfermo en Corinto"
+      answer_es: "Los judíos tramaron un plan en su contra"
+      ref_es: "Hechos 20:3"
     - question: "'I am not ashamed of the gospel, for it is ___ for salvation to everyone who believes.'"
       choices:
         - "The power of God"
@@ -1901,6 +3545,14 @@ weeks:
       answer: "The power of God"
       ref: "Romans 1:16"
       day: 2
+      question_es: "\"No me avergüenzo del evangelio, pues es ___ para la salvación de todo el que cree\"."
+      choices_es:
+        - "El poder de Dios"
+        - "La sabiduría de Dios"
+        - "El regalo de Dios"
+        - "La justicia de Dios"
+      answer_es: "El poder de Dios"
+      ref_es: "Romanos 1:16"
     - question: "'The righteous shall live by ___.'"
       choices:
         - "Faith"
@@ -1910,6 +3562,14 @@ weeks:
       answer: "Faith"
       ref: "Romans 1:17"
       day: 2
+      question_es: "\"Mas el justo por ___ vivirá\"."
+      choices_es:
+        - "La fe"
+        - "La ley"
+        - "La esperanza"
+        - "Toda palabra de Dios"
+      answer_es: "La fe"
+      ref_es: "Romanos 1:17"
     - question: "What is God's kindness meant to lead you to?"
       choices:
         - "Repentance"
@@ -1919,6 +3579,14 @@ weeks:
       answer: "Repentance"
       ref: "Romans 2:4"
       day: 3
+      question_es: "¿A qué te guía la bondad de Dios?"
+      choices_es:
+        - "Al arrepentimiento"
+        - "A la gratitud"
+        - "A la obediencia"
+        - "A la sabiduría"
+      answer_es: "Al arrepentimiento"
+      ref_es: "Romanos 2:4"
     - question: "'For all have sinned and ___.'"
       choices:
         - "Fall short of the glory of God"
@@ -1928,6 +3596,14 @@ weeks:
       answer: "Fall short of the glory of God"
       ref: "Romans 3:23"
       day: 4
+      question_es: "\"Por cuanto todos pecaron y ___\"."
+      choices_es:
+        - "No alcanzan la gloria de Dios"
+        - "Están bajo la maldición de la ley"
+        - "Se apartaron cada cual por su camino"
+        - "No tienen excusa"
+      answer_es: "No alcanzan la gloria de Dios"
+      ref_es: "Romanos 3:23"
     - question: "Abraham believed God, and it was counted to him as what?"
       choices:
         - "Righteousness"
@@ -1937,6 +3613,14 @@ weeks:
       answer: "Righteousness"
       ref: "Romans 4:3"
       day: 5
+      question_es: "Abraham creyó a Dios, y eso le fue contado ¿como qué?"
+      choices_es:
+        - "Como justicia"
+        - "Como obediencia"
+        - "Como un pacto"
+        - "Como sabiduría"
+      answer_es: "Como justicia"
+      ref_es: "Romanos 4:3"
   "36":
     - question: "'God shows his love for us in that while we were still sinners, ___.'"
       choices:
@@ -1947,6 +3631,14 @@ weeks:
       answer: "Christ died for us"
       ref: "Romans 5:8"
       day: 1
+      question_es: "\"Dios demuestra su amor para con nosotros, en que siendo aún pecadores, ___\"."
+      choices_es:
+        - "Cristo murió por nosotros"
+        - "Nos envió a Sus profetas"
+        - "Detuvo Su juicio"
+        - "Nos llamó Sus amigos"
+      answer_es: "Cristo murió por nosotros"
+      ref_es: "Romanos 5:8"
     - question: "'The wages of sin is death, but the free gift of God is ___.'"
       choices:
         - "Eternal life in Christ Jesus our Lord"
@@ -1956,6 +3648,14 @@ weeks:
       answer: "Eternal life in Christ Jesus our Lord"
       ref: "Romans 6:23"
       day: 2
+      question_es: "\"La paga del pecado es muerte, pero la dádiva de Dios es ___\"."
+      choices_es:
+        - "Vida eterna en Cristo Jesús Señor nuestro"
+        - "El perdón para los arrepentidos"
+        - "La justicia de la ley"
+        - "La paz que sobrepasa todo entendimiento"
+      answer_es: "Vida eterna en Cristo Jesús Señor nuestro"
+      ref_es: "Romanos 6:23"
     - question: "How does Paul describe his inner struggle in Romans 7?"
       choices:
         - "I do not do the good I want, but the evil I do not want is what I keep on doing"
@@ -1965,6 +3665,14 @@ weeks:
       answer: "I do not do the good I want, but the evil I do not want is what I keep on doing"
       ref: "Romans 7:19"
       day: 3
+      question_es: "¿Cómo describe Pablo su lucha interior en Romanos 7?"
+      choices_es:
+        - "No hago el bien que deseo, sino el mal que no quiero, eso practico"
+        - "Mi espíritu lucha contra las potestades del aire"
+        - "He peleado la buena batalla y me he cansado"
+        - "La ley es demasiado difícil para que alguien la cumpla"
+      answer_es: "No hago el bien que deseo, sino el mal que no quiero, eso practico"
+      ref_es: "Romanos 7:19"
     - question: "'There is therefore now no ___ for those who are in Christ Jesus.'"
       choices:
         - "Condemnation"
@@ -1974,6 +3682,14 @@ weeks:
       answer: "Condemnation"
       ref: "Romans 8:1"
       day: 4
+      question_es: "\"Por tanto, ahora no hay ___ para los que están en Cristo Jesús\"."
+      choices_es:
+        - "Condenación"
+        - "Separación"
+        - "Temor"
+        - "Ley"
+      answer_es: "Condenación"
+      ref_es: "Romanos 8:1"
     - question: "What does Paul conclude can separate us from the love of God in Christ Jesus?"
       choices:
         - "Nothing in all creation"
@@ -1983,6 +3699,14 @@ weeks:
       answer: "Nothing in all creation"
       ref: "Romans 8:38-39"
       day: 4
+      question_es: "¿Qué concluye Pablo que puede separarnos del amor de Dios que es en Cristo Jesús?"
+      choices_es:
+        - "Nada en toda la creación"
+        - "Solo nuestra propia incredulidad"
+        - "Solo la muerte"
+        - "Los poderes de las tinieblas, por un tiempo"
+      answer_es: "Nada en toda la creación"
+      ref_es: "Romanos 8:38-39"
     - question: "In Romans 9, what right does the potter have over the clay?"
       choices:
         - "To make from the same lump one vessel for honorable use and another for dishonorable"
@@ -1992,6 +3716,14 @@ weeks:
       answer: "To make from the same lump one vessel for honorable use and another for dishonorable"
       ref: "Romans 9:21"
       day: 5
+      question_es: "En Romanos 9, ¿qué derecho tiene el alfarero sobre el barro?"
+      choices_es:
+        - "Hacer de la misma masa un vaso para uso honorable y otro para uso ordinario"
+        - "Desechar lo que se ha estropeado sin remedio"
+        - "Exhibir su mejor obra en el templo"
+        - "Rehacer todos los vasos al final"
+      answer_es: "Hacer de la misma masa un vaso para uso honorable y otro para uso ordinario"
+      ref_es: "Romanos 9:21"
   "37":
     - question: "'If you confess with your mouth that Jesus is Lord and believe in your heart that ___, you will be saved.'"
       choices:
@@ -2002,6 +3734,14 @@ weeks:
       answer: "God raised him from the dead"
       ref: "Romans 10:9"
       day: 1
+      question_es: "\"Si confiesas con tu boca a Jesús por Señor, y crees en tu corazón que ___, serás salvo\"."
+      choices_es:
+        - "Dios lo resucitó de entre los muertos"
+        - "Él murió por tus pecados"
+        - "Él es el Hijo de Dios"
+        - "Él vendrá otra vez"
+      answer_es: "Dios lo resucitó de entre los muertos"
+      ref_es: "Romanos 10:9"
     - question: "'Faith comes from hearing, and hearing through ___.'"
       choices:
         - "The word of Christ"
@@ -2011,6 +3751,14 @@ weeks:
       answer: "The word of Christ"
       ref: "Romans 10:17"
       day: 1
+      question_es: "\"La fe viene del oír, y el oír, por ___\"."
+      choices_es:
+        - "La palabra de Cristo"
+        - "La predicación de los profetas"
+        - "La lectura de la ley"
+        - "Señales y prodigios"
+      answer_es: "La palabra de Cristo"
+      ref_es: "Romanos 10:17"
     - question: "How does Paul picture the Gentiles' place in God's people?"
       choices:
         - "Wild olive branches grafted into the cultivated tree"
@@ -2020,6 +3768,14 @@ weeks:
       answer: "Wild olive branches grafted into the cultivated tree"
       ref: "Romans 11:17"
       day: 2
+      question_es: "¿Cómo ilustra Pablo el lugar de los gentiles en el pueblo de Dios?"
+      choices_es:
+        - "Ramas de olivo silvestre injertadas en el olivo cultivado"
+        - "Un segundo rebaño en un nuevo redil"
+        - "Piedras añadidas a un templo ya terminado"
+        - "Invitados sentados al otro extremo de la mesa"
+      answer_es: "Ramas de olivo silvestre injertadas en el olivo cultivado"
+      ref_es: "Romanos 11:17"
     - question: "'Present your bodies as a ___, holy and acceptable to God.'"
       choices:
         - "Living sacrifice"
@@ -2029,6 +3785,14 @@ weeks:
       answer: "Living sacrifice"
       ref: "Romans 12:1"
       day: 3
+      question_es: "\"Presenten sus cuerpos como ___, santo y aceptable a Dios\"."
+      choices_es:
+        - "Sacrificio vivo"
+        - "Holocausto agradable"
+        - "Vaso para honra"
+        - "Templo de alabanza"
+      answer_es: "Sacrificio vivo"
+      ref_es: "Romanos 12:1"
     - question: "'Love is the fulfilling of ___.'"
       choices:
         - "The law"
@@ -2038,6 +3802,14 @@ weeks:
       answer: "The law"
       ref: "Romans 13:10"
       day: 4
+      question_es: "\"El amor es el cumplimiento de ___\"."
+      choices_es:
+        - "La ley"
+        - "Toda justicia"
+        - "La promesa"
+        - "El mandamiento"
+      answer_es: "La ley"
+      ref_es: "Romanos 13:10"
     - question: "On disputable matters like special days, what does Paul say each person should be?"
       choices:
         - "Fully convinced in his own mind"
@@ -2047,6 +3819,14 @@ weeks:
       answer: "Fully convinced in his own mind"
       ref: "Romans 14:5"
       day: 5
+      question_es: "En cuestiones discutibles, como los días especiales, ¿cómo dice Pablo que debe estar cada uno?"
+      choices_es:
+        - "Plenamente convencido según su propio sentir"
+        - "Callado hasta que decidan los ancianos"
+        - "Guiado por el hermano más fuerte"
+        - "Sujeto a las costumbres de su iglesia"
+      answer_es: "Plenamente convencido según su propio sentir"
+      ref_es: "Romanos 14:5"
   "38":
     - question: "What was Paul's stated ambition as a preacher?"
       choices:
@@ -2057,6 +3837,14 @@ weeks:
       answer: "To preach the gospel where Christ had not been named"
       ref: "Romans 15:20"
       day: 1
+      question_es: "¿Cuál era la ambición declarada de Pablo como predicador?"
+      choices_es:
+        - "Anunciar el evangelio donde Cristo no era conocido"
+        - "Llevar el evangelio ante el mismo César"
+        - "Fundar una iglesia en cada provincia"
+        - "Ganar primero a su propio pueblo, Israel"
+      answer_es: "Anunciar el evangelio donde Cristo no era conocido"
+      ref_es: "Romanos 15:20"
     - question: "Who is commended at the start of Romans 16, a servant of the church at Cenchreae?"
       choices:
         - "Phoebe"
@@ -2066,6 +3854,14 @@ weeks:
       answer: "Phoebe"
       ref: "Romans 16:1"
       day: 2
+      question_es: "¿A quién recomienda Pablo al comienzo de Romanos 16, diaconisa de la iglesia en Cencrea?"
+      choices_es:
+        - "Febe"
+        - "Junia"
+        - "Priscila"
+        - "Lidia"
+      answer_es: "Febe"
+      ref_es: "Romanos 16:1"
     - question: "What happened to Eutychus as Paul talked on toward midnight?"
       choices:
         - "He fell asleep and fell from the third-story window"
@@ -2075,6 +3871,14 @@ weeks:
       answer: "He fell asleep and fell from the third-story window"
       ref: "Acts 20:9"
       day: 3
+      question_es: "¿Qué le pasó a Eutico mientras Pablo seguía hablando hasta la medianoche?"
+      choices_es:
+        - "Se quedó dormido y cayó por la ventana desde el tercer piso"
+        - "Interrumpió con una profecía"
+        - "Volcó las lámparas del aposento alto"
+        - "Salió a vigilar la puerta"
+      answer_es: "Se quedó dormido y cayó por la ventana desde el tercer piso"
+      ref_es: "Hechos 20:9"
     - question: "Paul reminded the Ephesian elders of which words of the Lord Jesus?"
       choices:
         - "It is more blessed to give than to receive"
@@ -2084,6 +3888,14 @@ weeks:
       answer: "It is more blessed to give than to receive"
       ref: "Acts 20:35"
       day: 3
+      question_es: "¿Qué palabras del Señor Jesús les recordó Pablo a los ancianos de Éfeso?"
+      choices_es:
+        - "Más bienaventurado es dar que recibir"
+        - "El obrero es digno de su salario"
+        - "Apacienta Mis ovejas"
+        - "De gracia recibieron, den de gracia"
+      answer_es: "Más bienaventurado es dar que recibir"
+      ref_es: "Hechos 20:35"
     - question: "What did the prophet Agabus do with Paul's belt?"
       choices:
         - "Bound his own hands and feet to foretell Paul's arrest"
@@ -2093,6 +3905,14 @@ weeks:
       answer: "Bound his own hands and feet to foretell Paul's arrest"
       ref: "Acts 21:11"
       day: 4
+      question_es: "¿Qué hizo el profeta Agabo con el cinto de Pablo?"
+      choices_es:
+        - "Se ató con él las manos y los pies para anunciar el arresto de Pablo"
+        - "Lo rasgó en dos delante de la asamblea"
+        - "Lo puso sobre los enfermos para sanarlos"
+        - "Lo envió a los ancianos de Jerusalén"
+      answer_es: "Se ató con él las manos y los pies para anunciar el arresto de Pablo"
+      ref_es: "Hechos 21:11"
     - question: "What spared Paul from being examined by flogging?"
       choices:
         - "He was a Roman citizen by birth"
@@ -2102,6 +3922,14 @@ weeks:
       answer: "He was a Roman citizen by birth"
       ref: "Acts 22:25-28"
       day: 5
+      question_es: "¿Qué libró a Pablo de ser interrogado con azotes?"
+      choices_es:
+        - "Era ciudadano romano de nacimiento"
+        - "El tribuno lo reconoció como rabino"
+        - "La multitud exigió que lo soltaran"
+        - "Ya había caído la noche"
+      answer_es: "Era ciudadano romano de nacimiento"
+      ref_es: "Hechos 22:25-28"
   "39":
     - question: "How many men bound themselves by oath not to eat or drink until they had killed Paul?"
       choices:
@@ -2112,6 +3940,14 @@ weeks:
       answer: "More than forty"
       ref: "Acts 23:13"
       day: 1
+      question_es: "¿Cuántos hombres se comprometieron bajo juramento a no comer ni beber hasta haber matado a Pablo?"
+      choices_es:
+        - "Más de cuarenta"
+        - "Doce"
+        - "Setenta"
+        - "Diez"
+      answer_es: "Más de cuarenta"
+      ref_es: "Hechos 23:13"
     - question: "Who uncovered the plot and warned the tribune?"
       choices:
         - "Paul's sister's son"
@@ -2121,6 +3957,14 @@ weeks:
       answer: "Paul's sister's son"
       ref: "Acts 23:16"
       day: 1
+      question_es: "¿Quién descubrió el complot y avisó al tribuno?"
+      choices_es:
+        - "El hijo de la hermana de Pablo"
+        - "Un conspirador arrepentido"
+        - "Un siervo del sumo sacerdote"
+        - "Un espía romano en el concilio"
+      answer_es: "El hijo de la hermana de Pablo"
+      ref_es: "Hechos 23:16"
     - question: "Why did Felix keep sending for Paul during his two years in custody?"
       choices:
         - "He hoped Paul would offer him money"
@@ -2130,6 +3974,14 @@ weeks:
       answer: "He hoped Paul would offer him money"
       ref: "Acts 24:26"
       day: 2
+      question_es: "¿Por qué Félix mandaba llamar a Pablo con frecuencia durante sus dos años bajo custodia?"
+      choices_es:
+        - "Esperaba que Pablo le diera dinero"
+        - "Quería aprender las Escrituras hebreas"
+        - "Temía al concilio de Jerusalén"
+        - "Planeaba soltarlo en secreto"
+      answer_es: "Esperaba que Pablo le diera dinero"
+      ref_es: "Hechos 24:26"
     - question: "What appeal did Paul make before Festus?"
       choices:
         - "I appeal to Caesar"
@@ -2139,6 +3991,14 @@ weeks:
       answer: "I appeal to Caesar"
       ref: "Acts 25:11"
       day: 3
+      question_es: "¿Qué apelación hizo Pablo ante Festo?"
+      choices_es:
+        - "Apelo a César"
+        - "Apelo a la ley de Moisés"
+        - "Envíenme de vuelta a Tarso"
+        - "Que me juzgue el rey Agripa"
+      answer_es: "Apelo a César"
+      ref_es: "Hechos 25:11"
     - question: "How did King Agrippa respond to Paul's defense?"
       choices:
         - "In a short time would you persuade me to be a Christian?"
@@ -2148,6 +4008,14 @@ weeks:
       answer: "In a short time would you persuade me to be a Christian?"
       ref: "Acts 26:28"
       day: 4
+      question_es: "¿Cómo respondió el rey Agripa a la defensa de Pablo?"
+      choices_es:
+        - "En poco tiempo me persuadirás a que me haga cristiano"
+        - "Este hombre está loco"
+        - "Llévenselo; merece la muerte"
+        - "No encuentro ningún delito en él"
+      answer_es: "En poco tiempo me persuadirás a que me haga cristiano"
+      ref_es: "Hechos 26:28"
     - question: "In the storm at sea, what did the angel tell Paul?"
       choices:
         - "He must stand before Caesar, and all sailing with him would live"
@@ -2157,6 +4025,14 @@ weeks:
       answer: "He must stand before Caesar, and all sailing with him would live"
       ref: "Acts 27:23-24"
       day: 5
+      question_es: "En la tormenta en el mar, ¿qué le dijo el ángel a Pablo?"
+      choices_es:
+        - "Que debía comparecer ante César, y que todos los que navegaban con él vivirían"
+        - "Que la nave llegaría a Roma sin daño"
+        - "Que solo los fieles a bordo se salvarían"
+        - "Que debía tomar el mando de la nave"
+      answer_es: "Que debía comparecer ante César, y que todos los que navegaban con él vivirían"
+      ref_es: "Hechos 27:23-24"
   "40":
     - question: "What happened when a viper fastened on Paul's hand on Malta?"
       choices:
@@ -2167,6 +4043,14 @@ weeks:
       answer: "He shook it off into the fire and suffered no harm"
       ref: "Acts 28:3-5"
       day: 1
+      question_es: "¿Qué pasó cuando una víbora se le prendió en la mano a Pablo en Malta?"
+      choices_es:
+        - "La sacudió al fuego y no sufrió ningún daño"
+        - "Estuvo enfermo tres días y se recuperó"
+        - "Lucas, el médico, le sacó el veneno"
+        - "Los isleños lo echaron por considerarlo maldito"
+      answer_es: "La sacudió al fuego y no sufrió ningún daño"
+      ref_es: "Hechos 28:3-5"
     - question: "When did God choose us in Christ, according to Ephesians?"
       choices:
         - "Before the foundation of the world"
@@ -2176,6 +4060,14 @@ weeks:
       answer: "Before the foundation of the world"
       ref: "Ephesians 1:4"
       day: 2
+      question_es: "Según Efesios, ¿cuándo nos escogió Dios en Cristo?"
+      choices_es:
+        - "Antes de la fundación del mundo"
+        - "Cuando se dio la ley"
+        - "Cuando creímos por primera vez"
+        - "El día de Pentecostés"
+      answer_es: "Antes de la fundación del mundo"
+      ref_es: "Efesios 1:4"
     - question: "'By grace you have been saved through faith. And this is not your own doing; it is ___.'"
       choices:
         - "The gift of God"
@@ -2185,6 +4077,14 @@ weeks:
       answer: "The gift of God"
       ref: "Ephesians 2:8"
       day: 3
+      question_es: "\"Porque por gracia ustedes han sido salvados por medio de la fe, y esto no procede de ustedes, sino que es ___\"."
+      choices_es:
+        - "Don de Dios"
+        - "La recompensa de los fieles"
+        - "El fruto de la obediencia"
+        - "La promesa hecha a Abraham"
+      answer_es: "Don de Dios"
+      ref_es: "Efesios 2:8"
     - question: "'We are his ___, created in Christ Jesus for good works.'"
       choices:
         - "Workmanship"
@@ -2194,6 +4094,14 @@ weeks:
       answer: "Workmanship"
       ref: "Ephesians 2:10"
       day: 3
+      question_es: "\"Porque somos ___, creados en Cristo Jesús para hacer buenas obras\"."
+      choices_es:
+        - "Hechura Suya"
+        - "Herencia Suya"
+        - "Testigos Suyos"
+        - "Morada Suya"
+      answer_es: "Hechura Suya"
+      ref_es: "Efesios 2:10"
     - question: "'There is one Lord, one faith, one ___.'"
       choices:
         - "Baptism"
@@ -2203,6 +4111,14 @@ weeks:
       answer: "Baptism"
       ref: "Ephesians 4:5"
       day: 5
+      question_es: "\"Un solo Señor, una sola fe, ___\"."
+      choices_es:
+        - "Un solo bautismo"
+        - "Una sola iglesia"
+        - "Una sola esperanza"
+        - "Un solo Espíritu"
+      answer_es: "Un solo bautismo"
+      ref_es: "Efesios 4:5"
     - question: "'Be angry and do not sin; do not let the sun go down on ___.'"
       choices:
         - "Your anger"
@@ -2212,6 +4128,14 @@ weeks:
       answer: "Your anger"
       ref: "Ephesians 4:26"
       day: 5
+      question_es: "\"Enójense, pero no pequen; no se ponga el sol sobre ___\"."
+      choices_es:
+        - "Su enojo"
+        - "Su pleito"
+        - "Un corazón que no perdona"
+        - "La ofensa de su hermano"
+      answer_es: "Su enojo"
+      ref_es: "Efesios 4:26"
   "41":
     - question: "'Walk in love, as Christ loved us and ___.'"
       choices:
@@ -2222,6 +4146,14 @@ weeks:
       answer: "Gave himself up for us"
       ref: "Ephesians 5:2"
       day: 1
+      question_es: "\"Anden en amor, así como también Cristo les amó y ___\"."
+      choices_es:
+        - "Se dio a sí mismo por nosotros"
+        - "Nos llamó Sus amigos"
+        - "Nos lavó en el agua de la palabra"
+        - "Llevó nuestras enfermedades"
+      answer_es: "Se dio a sí mismo por nosotros"
+      ref_es: "Efesios 5:2"
     - question: "In the armor of God, what is the sword of the Spirit?"
       choices:
         - "The word of God"
@@ -2231,6 +4163,14 @@ weeks:
       answer: "The word of God"
       ref: "Ephesians 6:17"
       day: 2
+      question_es: "En la armadura de Dios, ¿qué es la espada del Espíritu?"
+      choices_es:
+        - "La palabra de Dios"
+        - "El evangelio de la paz"
+        - "La fe que apaga los dardos"
+        - "La oración en todo tiempo"
+      answer_es: "La palabra de Dios"
+      ref_es: "Efesios 6:17"
     - question: "'For to me to live is Christ, and to die is ___.'"
       choices:
         - "Gain"
@@ -2240,6 +4180,14 @@ weeks:
       answer: "Gain"
       ref: "Philippians 1:21"
       day: 3
+      question_es: "\"Pues para mí, el vivir es Cristo y el morir es ___\"."
+      choices_es:
+        - "Ganancia"
+        - "Descanso"
+        - "Gloria"
+        - "Estar con Él"
+      answer_es: "Ganancia"
+      ref_es: "Filipenses 1:21"
     - question: "In the Christ hymn, Jesus emptied himself by taking the form of a what?"
       choices:
         - "Servant"
@@ -2249,6 +4197,14 @@ weeks:
       answer: "Servant"
       ref: "Philippians 2:7"
       day: 4
+      question_es: "En el himno a Cristo, ¿de qué tomó forma Jesús al despojarse a Sí mismo?"
+      choices_es:
+        - "De siervo"
+        - "De varón de dolores"
+        - "De cordero"
+        - "De hijo de Adán"
+      answer_es: "De siervo"
+      ref_es: "Filipenses 2:7"
     - question: "At the name of Jesus every knee shall bow and every tongue confess what?"
       choices:
         - "That Jesus Christ is Lord"
@@ -2258,6 +4214,14 @@ weeks:
       answer: "That Jesus Christ is Lord"
       ref: "Philippians 2:10-11"
       day: 4
+      question_es: "Al nombre de Jesús se doblará toda rodilla, y toda lengua confesará ¿qué?"
+      choices_es:
+        - "Que Jesucristo es Señor"
+        - "Que Dios es uno"
+        - "Que el reino ha llegado"
+        - "Que la gracia ha triunfado"
+      answer_es: "Que Jesucristo es Señor"
+      ref_es: "Filipenses 2:10-11"
     - question: "Compared to knowing Christ, how did Paul count all his former gains?"
       choices:
         - "As loss, as rubbish"
@@ -2267,6 +4231,14 @@ weeks:
       answer: "As loss, as rubbish"
       ref: "Philippians 3:8"
       day: 5
+      question_es: "En comparación con conocer a Cristo, ¿cómo estimaba Pablo todo lo que antes había sido ganancia para él?"
+      choices_es:
+        - "Como pérdida, como basura"
+        - "Como una deuda saldada"
+        - "Como lecciones que lo prepararon"
+        - "Como tesoros puestos a un lado"
+      answer_es: "Como pérdida, como basura"
+      ref_es: "Filipenses 3:8"
   "42":
     - question: "'I can do all things through ___.'"
       choices:
@@ -2277,6 +4249,14 @@ weeks:
       answer: "Him who strengthens me"
       ref: "Philippians 4:13"
       day: 1
+      question_es: "\"Todo lo puedo en ___\"."
+      choices_es:
+        - "Cristo que me fortalece"
+        - "El poder del Espíritu"
+        - "La oración y el ayuno"
+        - "La gracia que me fue dada"
+      answer_es: "Cristo que me fortalece"
+      ref_es: "Filipenses 4:13"
     - question: "When prayer replaces anxiety, what does Paul say will guard your hearts and minds?"
       choices:
         - "The peace of God, which surpasses all understanding"
@@ -2286,6 +4266,14 @@ weeks:
       answer: "The peace of God, which surpasses all understanding"
       ref: "Philippians 4:6-7"
       day: 1
+      question_es: "Cuando la oración reemplaza la ansiedad, ¿qué dice Pablo que guardará tu corazón y tu mente?"
+      choices_es:
+        - "La paz de Dios, que sobrepasa todo entendimiento"
+        - "Las armas de la luz"
+        - "El gozo del Señor"
+        - "Los ángeles del cielo"
+      answer_es: "La paz de Dios, que sobrepasa todo entendimiento"
+      ref_es: "Filipenses 4:6-7"
     - question: "'He is the image of the invisible God, the ___ of all creation.'"
       choices:
         - "Firstborn"
@@ -2295,6 +4283,14 @@ weeks:
       answer: "Firstborn"
       ref: "Colossians 1:15"
       day: 2
+      question_es: "\"Él es la imagen del Dios invisible, ___ de toda creación\"."
+      choices_es:
+        - "El primogénito"
+        - "El Hacedor"
+        - "La luz"
+        - "El principio"
+      answer_es: "El primogénito"
+      ref_es: "Colosenses 1:15"
     - question: "'For in him the whole fullness of ___ dwells bodily.'"
       choices:
         - "Deity"
@@ -2304,6 +4300,14 @@ weeks:
       answer: "Deity"
       ref: "Colossians 2:9"
       day: 3
+      question_es: "\"Porque toda la plenitud de la ___ reside corporalmente en Él\"."
+      choices_es:
+        - "Deidad"
+        - "Sabiduría"
+        - "Gloria"
+        - "Gracia"
+      answer_es: "Deidad"
+      ref_es: "Colosenses 2:9"
     - question: "'Set your minds on things that are ___, not on things that are on earth.'"
       choices:
         - "Above"
@@ -2313,6 +4317,14 @@ weeks:
       answer: "Above"
       ref: "Colossians 3:2"
       day: 4
+      question_es: "\"Pongan la mira en las cosas ___, no en las de la tierra\"."
+      choices_es:
+        - "De arriba"
+        - "Eternas"
+        - "Puras"
+        - "Por venir"
+      answer_es: "De arriba"
+      ref_es: "Colosenses 3:2"
     - question: "On whose behalf did Paul write his letter to Philemon?"
       choices:
         - "Onesimus, a runaway slave"
@@ -2322,6 +4334,14 @@ weeks:
       answer: "Onesimus, a runaway slave"
       ref: "Philemon 10"
       day: 5
+      question_es: "¿A favor de quién escribió Pablo su carta a Filemón?"
+      choices_es:
+        - "Onésimo, un esclavo fugitivo"
+        - "Epafras, compañero de prisión"
+        - "Tíquico, el portador de la carta"
+        - "Arquipo, un joven ministro"
+      answer_es: "Onésimo, un esclavo fugitivo"
+      ref_es: "Filemón 10"
   "43":
     - question: "'Christ Jesus came into the world to save sinners, of whom I am ___.'"
       choices:
@@ -2332,6 +4352,14 @@ weeks:
       answer: "The foremost"
       ref: "1 Timothy 1:15"
       day: 1
+      question_es: "\"Cristo Jesús vino al mundo para salvar a los pecadores, entre los cuales yo soy ___\"."
+      choices_es:
+        - "El primero"
+        - "El menos digno"
+        - "Un testigo"
+        - "El último en ser llamado"
+      answer_es: "El primero"
+      ref_es: "1 Timoteo 1:15"
     - question: "'There is one God, and there is one mediator between God and men, ___.'"
       choices:
         - "The man Christ Jesus"
@@ -2341,6 +4369,14 @@ weeks:
       answer: "The man Christ Jesus"
       ref: "1 Timothy 2:5"
       day: 2
+      question_es: "\"Hay un solo Dios, y también un solo Mediador entre Dios y los hombres, ___\"."
+      choices_es:
+        - "Cristo Jesús hombre"
+        - "El Espíritu de verdad"
+        - "El ángel del pacto"
+        - "El gran sumo sacerdote"
+      answer_es: "Cristo Jesús hombre"
+      ref_es: "1 Timoteo 2:5"
     - question: "What is the first qualification Paul lists for an overseer?"
       choices:
         - "Above reproach"
@@ -2350,6 +4386,14 @@ weeks:
       answer: "Above reproach"
       ref: "1 Timothy 3:2"
       day: 3
+      question_es: "¿Cuál es el primer requisito que Pablo menciona para un obispo?"
+      choices_es:
+        - "Ser irreprochable"
+        - "Ser buen orador"
+        - "Ser lo bastante rico para dar"
+        - "Ser de familia sacerdotal"
+      answer_es: "Ser irreprochable"
+      ref_es: "1 Timoteo 3:2"
     - question: "'Train yourself for ___.'"
       choices:
         - "Godliness"
@@ -2359,6 +4403,14 @@ weeks:
       answer: "Godliness"
       ref: "1 Timothy 4:7"
       day: 4
+      question_es: "\"Disciplínate a ti mismo para la ___\"."
+      choices_es:
+        - "Piedad"
+        - "Carrera que tienes por delante"
+        - "Sana doctrina"
+        - "Obra del ministerio"
+      answer_es: "Piedad"
+      ref_es: "1 Timoteo 4:7"
     - question: "What did Paul tell Timothy to let no one despise?"
       choices:
         - "His youth"
@@ -2368,6 +4420,14 @@ weeks:
       answer: "His youth"
       ref: "1 Timothy 4:12"
       day: 4
+      question_es: "¿Qué le dijo Pablo a Timoteo que no permitiera que nadie menospreciara?"
+      choices_es:
+        - "Su juventud"
+        - "Su estómago delicado"
+        - "Su manera sencilla de hablar"
+        - "Su ascendencia mixta"
+      answer_es: "Su juventud"
+      ref_es: "1 Timoteo 4:12"
     - question: "Elders who rule well are counted worthy of what?"
       choices:
         - "Double honor"
@@ -2377,6 +4437,14 @@ weeks:
       answer: "Double honor"
       ref: "1 Timothy 5:17"
       day: 5
+      question_es: "Los ancianos que gobiernan bien son considerados dignos de ¿qué?"
+      choices_es:
+        - "Doble honor"
+        - "El primer asiento"
+        - "Una porción diaria"
+        - "La imposición de manos"
+      answer_es: "Doble honor"
+      ref_es: "1 Timoteo 5:17"
   "44":
     - question: "'Godliness with ___ is great gain.'"
       choices:
@@ -2387,6 +4455,14 @@ weeks:
       answer: "Contentment"
       ref: "1 Timothy 6:6"
       day: 1
+      question_es: "\"La piedad, en efecto, es un medio de gran ganancia cuando va acompañada de ___\"."
+      choices_es:
+        - "Contentamiento"
+        - "Humildad"
+        - "Sabiduría"
+        - "Caridad"
+      answer_es: "Contentamiento"
+      ref_es: "1 Timoteo 6:6"
     - question: "What does Paul call a root of all kinds of evils?"
       choices:
         - "The love of money"
@@ -2396,6 +4472,14 @@ weeks:
       answer: "The love of money"
       ref: "1 Timothy 6:10"
       day: 1
+      question_es: "¿Qué dice Pablo que es la raíz de todos los males?"
+      choices_es:
+        - "El amor al dinero"
+        - "La arrogancia de la vida"
+        - "Las palabras ociosas"
+        - "Los deseos de la carne"
+      answer_es: "El amor al dinero"
+      ref_es: "1 Timoteo 6:10"
     - question: "Where did Paul leave Titus to put what remained into order?"
       choices:
         - "Crete"
@@ -2405,6 +4489,14 @@ weeks:
       answer: "Crete"
       ref: "Titus 1:5"
       day: 2
+      question_es: "¿Dónde dejó Pablo a Tito para que pusiera en orden lo que quedaba?"
+      choices_es:
+        - "En Creta"
+        - "En Chipre"
+        - "En Corinto"
+        - "En Éfeso"
+      answer_es: "En Creta"
+      ref_es: "Tito 1:5"
     - question: "Titus says God saved us not because of works done in righteousness, but according to what?"
       choices:
         - "His own mercy"
@@ -2414,6 +4506,14 @@ weeks:
       answer: "His own mercy"
       ref: "Titus 3:5"
       day: 4
+      question_es: "Tito dice que Dios nos salvó, no por las obras de justicia que hubiéramos hecho, sino conforme a ¿qué?"
+      choices_es:
+        - "Su misericordia"
+        - "Nuestra confesión de fe"
+        - "La promesa hecha a los padres"
+        - "La obediencia de Cristo"
+      answer_es: "Su misericordia"
+      ref_es: "Tito 3:5"
     - question: "In whom did Timothy's sincere faith first dwell?"
       choices:
         - "His grandmother Lois and his mother Eunice"
@@ -2423,6 +4523,14 @@ weeks:
       answer: "His grandmother Lois and his mother Eunice"
       ref: "2 Timothy 1:5"
       day: 5
+      question_es: "¿En quiénes habitó primero la fe sincera de Timoteo?"
+      choices_es:
+        - "En su abuela Loida y en su madre Eunice"
+        - "En su padre, un griego piadoso"
+        - "En los ancianos de Listra"
+        - "En Pablo y Bernabé"
+      answer_es: "En su abuela Loida y en su madre Eunice"
+      ref_es: "2 Timoteo 1:5"
     - question: "'God gave us a spirit not of fear but of ___.'"
       choices:
         - "Power and love and self-control"
@@ -2432,6 +4540,14 @@ weeks:
       answer: "Power and love and self-control"
       ref: "2 Timothy 1:7"
       day: 5
+      question_es: "\"No nos ha dado Dios espíritu de cobardía, sino de ___\"."
+      choices_es:
+        - "Poder, de amor y de dominio propio"
+        - "Sabiduría y de revelación"
+        - "Gracia y de verdad"
+        - "Fe, de esperanza y de amor"
+      answer_es: "Poder, de amor y de dominio propio"
+      ref_es: "2 Timoteo 1:7"
   "45":
     - question: "Which three working figures does Paul set before Timothy?"
       choices:
@@ -2442,6 +4558,14 @@ weeks:
       answer: "Soldier, athlete, farmer"
       ref: "2 Timothy 2:3-6"
       day: 1
+      question_es: "¿Qué tres figuras de trabajo le presenta Pablo a Timoteo?"
+      choices_es:
+        - "Soldado, atleta, labrador"
+        - "Pastor, constructor, centinela"
+        - "Corredor, luchador, marinero"
+        - "Sacerdote, profeta, rey"
+      answer_es: "Soldado, atleta, labrador"
+      ref_es: "2 Timoteo 2:3-6"
     - question: "'All Scripture is ___ and profitable for teaching, for reproof, for correction, and for training in righteousness.'"
       choices:
         - "Breathed out by God"
@@ -2451,6 +4575,14 @@ weeks:
       answer: "Breathed out by God"
       ref: "2 Timothy 3:16"
       day: 2
+      question_es: "\"Toda Escritura es ___ y útil para enseñar, para reprender, para corregir, para instruir en justicia\"."
+      choices_es:
+        - "Inspirada por Dios"
+        - "Escrita para nuestra enseñanza"
+        - "Lámpara a nuestros pies"
+        - "Viva y eficaz"
+      answer_es: "Inspirada por Dios"
+      ref_es: "2 Timoteo 3:16"
     - question: "'I have fought the good fight, I have finished the race, I have ___.'"
       choices:
         - "Kept the faith"
@@ -2460,6 +4592,14 @@ weeks:
       answer: "Kept the faith"
       ref: "2 Timothy 4:7"
       day: 3
+      question_es: "\"He peleado la buena batalla, he terminado la carrera, he ___\"."
+      choices_es:
+        - "Guardado la fe"
+        - "Corrido con paciencia"
+        - "Ganado la corona"
+        - "Retenido la palabra"
+      answer_es: "Guardado la fe"
+      ref_es: "2 Timoteo 4:7"
     - question: "Who deserted Paul, being in love with this present world?"
       choices:
         - "Demas"
@@ -2469,6 +4609,14 @@ weeks:
       answer: "Demas"
       ref: "2 Timothy 4:10"
       day: 3
+      question_es: "¿Quién abandonó a Pablo por amar este mundo presente?"
+      choices_es:
+        - "Demas"
+        - "Alejandro el calderero"
+        - "Himeneo"
+        - "Crescente"
+      answer_es: "Demas"
+      ref_es: "2 Timoteo 4:10"
     - question: "Long ago God spoke by the prophets, but in these last days he has spoken to us by whom?"
       choices:
         - "His Son"
@@ -2478,6 +4626,14 @@ weeks:
       answer: "His Son"
       ref: "Hebrews 1:2"
       day: 4
+      question_es: "Hace mucho tiempo Dios habló por los profetas, pero en estos últimos días nos ha hablado por medio de ¿quién?"
+      choices_es:
+        - "Su Hijo"
+        - "Sus ángeles"
+        - "Los apóstoles"
+        - "El Espíritu de verdad"
+      answer_es: "Su Hijo"
+      ref_es: "Hebreos 1:2"
     - question: "'How shall we escape if we neglect such a great ___?'"
       choices:
         - "Salvation"
@@ -2487,6 +4643,14 @@ weeks:
       answer: "Salvation"
       ref: "Hebrews 2:3"
       day: 5
+      question_es: "\"¿Cómo escaparemos nosotros si descuidamos una ___ tan grande?\""
+      choices_es:
+        - "Salvación"
+        - "Herencia"
+        - "Vocación"
+        - "Luz"
+      answer_es: "Salvación"
+      ref_es: "Hebreos 2:3"
   "46":
     - question: "Hebrews says Jesus is counted worthy of more glory than whom, as the builder outranks the house?"
       choices:
@@ -2497,6 +4661,14 @@ weeks:
       answer: "Moses"
       ref: "Hebrews 3:3"
       day: 1
+      question_es: "Así como el constructor tiene más honra que la casa, ¿de más gloria que quién es digno Jesús, según Hebreos?"
+      choices_es:
+        - "Moisés"
+        - "Abraham"
+        - "Aarón"
+        - "Los ángeles"
+      answer_es: "Moisés"
+      ref_es: "Hebreos 3:3"
     - question: "'The word of God is living and active, sharper than any ___.'"
       choices:
         - "Two-edged sword"
@@ -2506,6 +4678,14 @@ weeks:
       answer: "Two-edged sword"
       ref: "Hebrews 4:12"
       day: 2
+      question_es: "\"La palabra de Dios es viva y eficaz, y más cortante que cualquier ___\"."
+      choices_es:
+        - "Espada de dos filos"
+        - "Fuego de fundidor"
+        - "Flecha del guerrero"
+        - "Bisturí de cirujano"
+      answer_es: "Espada de dos filos"
+      ref_es: "Hebreos 4:12"
     - question: "How are we invited to approach the throne of grace?"
       choices:
         - "With confidence"
@@ -2515,6 +4695,14 @@ weeks:
       answer: "With confidence"
       ref: "Hebrews 4:16"
       day: 2
+      question_es: "¿Cómo se nos invita a acercarnos al trono de la gracia?"
+      choices_es:
+        - "Con confianza"
+        - "Con temor y temblor"
+        - "Con el rostro cubierto"
+        - "Por medio de los sacerdotes"
+      answer_es: "Con confianza"
+      ref_es: "Hebreos 4:16"
     - question: "Though he was a son, how did Jesus learn obedience?"
       choices:
         - "Through what he suffered"
@@ -2524,6 +4712,14 @@ weeks:
       answer: "Through what he suffered"
       ref: "Hebrews 5:8"
       day: 3
+      question_es: "Aunque era Hijo, ¿cómo aprendió Jesús obediencia?"
+      choices_es:
+        - "Por lo que padeció"
+        - "Estudiando la ley"
+        - "De Sus padres terrenales"
+        - "En cuarenta días de ayuno"
+      answer_es: "Por lo que padeció"
+      ref_es: "Hebreos 5:8"
     - question: "Hebrews calls our hope what kind of anchor?"
       choices:
         - "A sure and steadfast anchor of the soul"
@@ -2533,6 +4729,14 @@ weeks:
       answer: "A sure and steadfast anchor of the soul"
       ref: "Hebrews 6:19"
       day: 4
+      question_es: "¿Qué clase de ancla llama Hebreos a nuestra esperanza?"
+      choices_es:
+        - "Un ancla del alma, segura y firme"
+        - "Un ancla echada hacia el cielo"
+        - "Un ancla que resiste toda tormenta"
+        - "Un ancla forjada por la fe"
+      answer_es: "Un ancla del alma, segura y firme"
+      ref_es: "Hebreos 6:19"
     - question: "Melchizedek was king of Salem and also what?"
       choices:
         - "Priest of the Most High God"
@@ -2542,6 +4746,14 @@ weeks:
       answer: "Priest of the Most High God"
       ref: "Hebrews 7:1"
       day: 5
+      question_es: "Melquisedec era rey de Salem y también ¿qué?"
+      choices_es:
+        - "Sacerdote del Dios Altísimo"
+        - "Profeta del pacto"
+        - "Comandante de los aliados de Abraham"
+        - "Descendiente del linaje de Aarón"
+      answer_es: "Sacerdote del Dios Altísimo"
+      ref_es: "Hebreos 7:1"
   "47":
     - question: "In the new covenant, where does God promise to write his laws?"
       choices:
@@ -2552,6 +4764,14 @@ weeks:
       answer: "On their hearts"
       ref: "Hebrews 8:10"
       day: 1
+      question_es: "En el nuevo pacto, ¿dónde promete Dios escribir Sus leyes?"
+      choices_es:
+        - "Sobre sus corazones"
+        - "En tablas de piedra"
+        - "En el libro de la vida"
+        - "En los postes de sus casas"
+      answer_es: "Sobre sus corazones"
+      ref_es: "Hebreos 8:10"
     - question: "By what means did Christ enter the holy places once for all?"
       choices:
         - "His own blood"
@@ -2561,6 +4781,14 @@ weeks:
       answer: "His own blood"
       ref: "Hebrews 9:12"
       day: 2
+      question_es: "¿Por medio de qué entró Cristo al Lugar Santísimo una vez para siempre?"
+      choices_es:
+        - "Su propia sangre"
+        - "La sangre de machos cabríos y de becerros"
+        - "El incienso del altar"
+        - "Las oraciones de los santos"
+      answer_es: "Su propia sangre"
+      ref_es: "Hebreos 9:12"
     - question: "After offering a single sacrifice for sins for all time, what did Christ do?"
       choices:
         - "Sat down at the right hand of God"
@@ -2570,6 +4798,14 @@ weeks:
       answer: "Sat down at the right hand of God"
       ref: "Hebrews 10:12"
       day: 3
+      question_es: "Después de ofrecer un solo sacrificio por los pecados para siempre, ¿qué hizo Cristo?"
+      choices_es:
+        - "Se sentó a la diestra de Dios"
+        - "Volvió cada año al tabernáculo"
+        - "Envió al Espíritu como segunda ofrenda"
+        - "Rasgó el velo del templo"
+      answer_es: "Se sentó a la diestra de Dios"
+      ref_es: "Hebreos 10:12"
     - question: "'Faith is the assurance of things hoped for, ___.'"
       choices:
         - "The conviction of things not seen"
@@ -2579,6 +4815,14 @@ weeks:
       answer: "The conviction of things not seen"
       ref: "Hebrews 11:1"
       day: 4
+      question_es: "\"La fe es la certeza de lo que se espera, ___\"."
+      choices_es:
+        - "La convicción de lo que no se ve"
+        - "La sustancia de las promesas"
+        - "La evidencia del pacto"
+        - "La recompensa de los diligentes"
+      answer_es: "La convicción de lo que no se ve"
+      ref_es: "Hebreos 11:1"
     - question: "Which unlikely woman stands in the hall of faith for welcoming the spies?"
       choices:
         - "Rahab"
@@ -2588,6 +4832,14 @@ weeks:
       answer: "Rahab"
       ref: "Hebrews 11:31"
       day: 4
+      question_es: "¿Qué mujer improbable figura en la galería de los héroes de la fe por haber recibido a los espías?"
+      choices_es:
+        - "Rahab"
+        - "Rut"
+        - "Débora"
+        - "Tamar"
+      answer_es: "Rahab"
+      ref_es: "Hebreos 11:31"
     - question: "'Let us run with endurance the race that is set before us, looking to ___.'"
       choices:
         - "Jesus, the founder and perfecter of our faith"
@@ -2597,6 +4849,14 @@ weeks:
       answer: "Jesus, the founder and perfecter of our faith"
       ref: "Hebrews 12:1-2"
       day: 5
+      question_es: "\"Corramos con paciencia la carrera que tenemos por delante, puestos los ojos en ___\"."
+      choices_es:
+        - "Jesús, el autor y consumador de la fe"
+        - "La nube de testigos que nos rodea"
+        - "El premio del supremo llamamiento"
+        - "La ciudad que tiene cimientos"
+      answer_es: "Jesús, el autor y consumador de la fe"
+      ref_es: "Hebreos 12:1-2"
   "48":
     - question: "'Do not neglect to show hospitality to strangers, for thereby some have entertained ___.'"
       choices:
@@ -2607,6 +4867,14 @@ weeks:
       answer: "Angels unawares"
       ref: "Hebrews 13:2"
       day: 1
+      question_es: "\"No se olviden de mostrar hospitalidad, porque por ella algunos, sin saberlo, hospedaron ___\"."
+      choices_es:
+        - "Ángeles"
+        - "Al Señor mismo"
+        - "Profetas disfrazados"
+        - "A los herederos del reino"
+      answer_es: "Ángeles"
+      ref_es: "Hebreos 13:2"
     - question: "'Jesus Christ is the same yesterday and today and ___.'"
       choices:
         - "Forever"
@@ -2616,6 +4884,14 @@ weeks:
       answer: "Forever"
       ref: "Hebrews 13:8"
       day: 1
+      question_es: "\"Jesucristo es el mismo ayer y hoy y ___\"."
+      choices_es:
+        - "Por los siglos"
+        - "Hasta el fin"
+        - "En toda época"
+        - "Por siempre jamás"
+      answer_es: "Por los siglos"
+      ref_es: "Hebreos 13:8"
     - question: "Peter says we are born again to a living hope through what?"
       choices:
         - "The resurrection of Jesus Christ from the dead"
@@ -2625,6 +4901,14 @@ weeks:
       answer: "The resurrection of Jesus Christ from the dead"
       ref: "1 Peter 1:3"
       day: 2
+      question_es: "Pedro dice que nacimos de nuevo a una esperanza viva mediante ¿qué?"
+      choices_es:
+        - "La resurrección de Jesucristo de entre los muertos"
+        - "El lavamiento del bautismo"
+        - "La predicación de los apóstoles"
+        - "La misericordia prometida a los padres"
+      answer_es: "La resurrección de Jesucristo de entre los muertos"
+      ref_es: "1 Pedro 1:3"
     - question: "'You are a chosen race, a royal ___, a holy nation.'"
       choices:
         - "Priesthood"
@@ -2634,6 +4918,14 @@ weeks:
       answer: "Priesthood"
       ref: "1 Peter 2:9"
       day: 3
+      question_es: "\"Ustedes son linaje escogido, real ___, nación santa\"."
+      choices_es:
+        - "Sacerdocio"
+        - "Pueblo"
+        - "Casa"
+        - "Asamblea"
+      answer_es: "Sacerdocio"
+      ref_es: "1 Pedro 2:9"
     - question: "What should believers always be prepared to give to anyone who asks?"
       choices:
         - "A reason for the hope that is in you, with gentleness and respect"
@@ -2643,6 +4935,14 @@ weeks:
       answer: "A reason for the hope that is in you, with gentleness and respect"
       ref: "1 Peter 3:15"
       day: 4
+      question_es: "¿Qué deben estar siempre preparados para dar los creyentes a todo el que pregunte?"
+      choices_es:
+        - "Razón de la esperanza que hay en ellos, con mansedumbre y reverencia"
+        - "Limosnas de lo que poseen"
+        - "Una bendición a cambio del insulto"
+        - "También la capa, además de la túnica"
+      answer_es: "Razón de la esperanza que hay en ellos, con mansedumbre y reverencia"
+      ref_es: "1 Pedro 3:15"
     - question: "'Love covers a multitude of ___.'"
       choices:
         - "Sins"
@@ -2652,6 +4952,14 @@ weeks:
       answer: "Sins"
       ref: "1 Peter 4:8"
       day: 5
+      question_es: "\"El amor cubre multitud de ___\"."
+      choices_es:
+        - "Pecados"
+        - "Penas"
+        - "Faltas"
+        - "Heridas"
+      answer_es: "Pecados"
+      ref_es: "1 Pedro 4:8"
   "49":
     - question: "'Cast all your anxieties on him, because ___.'"
       choices:
@@ -2662,6 +4970,14 @@ weeks:
       answer: "He cares for you"
       ref: "1 Peter 5:7"
       day: 1
+      question_es: "\"Echando toda su ansiedad sobre Él, porque ___\"."
+      choices_es:
+        - "Él tiene cuidado de ustedes"
+        - "Su yugo es fácil"
+        - "Él sabe de qué estamos hechos"
+        - "Él da descanso a los cansados"
+      answer_es: "Él tiene cuidado de ustedes"
+      ref_es: "1 Pedro 5:7"
     - question: "How does Peter describe the devil on the prowl?"
       choices:
         - "A roaring lion, seeking someone to devour"
@@ -2671,6 +4987,14 @@ weeks:
       answer: "A roaring lion, seeking someone to devour"
       ref: "1 Peter 5:8"
       day: 1
+      question_es: "¿Cómo describe Pedro al diablo que anda al acecho?"
+      choices_es:
+        - "Como león rugiente, buscando a quien devorar"
+        - "Como serpiente en el huerto"
+        - "Como lobo en medio del rebaño"
+        - "Como ángel de luz"
+      answer_es: "Como león rugiente, buscando a quien devorar"
+      ref_es: "1 Pedro 5:8"
     - question: "Of what event does Peter say he was an eyewitness on the holy mountain?"
       choices:
         - "The transfiguration, when Jesus received honor and glory from the Father"
@@ -2680,6 +5004,14 @@ weeks:
       answer: "The transfiguration, when Jesus received honor and glory from the Father"
       ref: "2 Peter 1:16-18"
       day: 2
+      question_es: "¿De qué acontecimiento dice Pedro que fue testigo ocular en el monte santo?"
+      choices_es:
+        - "La transfiguración, cuando Jesús recibió honor y gloria de Dios Padre"
+        - "La ascensión al cielo"
+        - "La entrega de la ley a Moisés"
+        - "El bautismo en el Jordán"
+      answer_es: "La transfiguración, cuando Jesús recibió honor y gloria de Dios Padre"
+      ref_es: "2 Pedro 1:16-18"
     - question: "'With the Lord one day is as ___.'"
       choices:
         - "A thousand years"
@@ -2689,6 +5021,14 @@ weeks:
       answer: "A thousand years"
       ref: "2 Peter 3:8"
       day: 4
+      question_es: "\"Para el Señor un día es como ___\"."
+      choices_es:
+        - "Mil años"
+        - "Una vigilia de la noche"
+        - "Un abrir y cerrar de ojos"
+        - "La niebla de la mañana"
+      answer_es: "Mil años"
+      ref_es: "2 Pedro 3:8"
     - question: "Why is the Lord patient about his promise, according to Peter?"
       choices:
         - "Not wishing that any should perish, but that all should reach repentance"
@@ -2698,6 +5038,14 @@ weeks:
       answer: "Not wishing that any should perish, but that all should reach repentance"
       ref: "2 Peter 3:9"
       day: 4
+      question_es: "Según Pedro, ¿por qué es paciente el Señor en cumplir Su promesa?"
+      choices_es:
+        - "No quiere que nadie perezca, sino que todos vengan al arrepentimiento"
+        - "Para que entre la plenitud de los gentiles"
+        - "La cosecha aún no está madura"
+        - "Quiere probar la fe de los escogidos"
+      answer_es: "No quiere que nadie perezca, sino que todos vengan al arrepentimiento"
+      ref_es: "2 Pedro 3:9"
     - question: "What does Jude urge his readers to do?"
       choices:
         - "Contend for the faith once for all delivered to the saints"
@@ -2707,6 +5055,14 @@ weeks:
       answer: "Contend for the faith once for all delivered to the saints"
       ref: "Jude 3"
       day: 5
+      question_es: "¿Qué exhorta Judas a sus lectores a hacer?"
+      choices_es:
+        - "Luchar ardientemente por la fe que de una vez para siempre fue entregada a los santos"
+        - "Apartarse de todo falso maestro"
+        - "Esperar en silencio el día del Señor"
+        - "Probar los espíritus por sus frutos"
+      answer_es: "Luchar ardientemente por la fe que de una vez para siempre fue entregada a los santos"
+      ref_es: "Judas 3"
   "50":
     - question: "'If we confess our sins, he is faithful and just to ___.'"
       choices:
@@ -2717,6 +5073,14 @@ weeks:
       answer: "Forgive us our sins and cleanse us from all unrighteousness"
       ref: "1 John 1:9"
       day: 1
+      question_es: "\"Si confesamos nuestros pecados, Él es fiel y justo para ___\"."
+      choices_es:
+        - "Perdonarnos los pecados y limpiarnos de toda maldad"
+        - "No acordarse más de ellos"
+        - "Devolvernos a la luz"
+        - "Borrar el registro en nuestra contra"
+      answer_es: "Perdonarnos los pecados y limpiarnos de toda maldad"
+      ref_es: "1 Juan 1:9"
     - question: "If anyone does sin, whom do we have as an advocate with the Father?"
       choices:
         - "Jesus Christ the righteous"
@@ -2726,6 +5090,14 @@ weeks:
       answer: "Jesus Christ the righteous"
       ref: "1 John 2:1"
       day: 2
+      question_es: "Si alguien peca, ¿qué Abogado tenemos para con el Padre?"
+      choices_es:
+        - "Jesucristo el Justo"
+        - "El Espíritu que intercede"
+        - "Los ángeles que sirven"
+        - "Las oraciones de los santos"
+      answer_es: "Jesucristo el Justo"
+      ref_es: "1 Juan 2:1"
     - question: "'See what kind of love the Father has given to us, that we should be called ___.'"
       choices:
         - "Children of God"
@@ -2735,6 +5107,14 @@ weeks:
       answer: "Children of God"
       ref: "1 John 3:1"
       day: 3
+      question_es: "\"Miren cuán gran amor nos ha otorgado el Padre: que seamos llamados ___\"."
+      choices_es:
+        - "Hijos de Dios"
+        - "Amigos de Cristo"
+        - "Herederos del reino"
+        - "Un pueblo santo"
+      answer_es: "Hijos de Dios"
+      ref_es: "1 Juan 3:1"
     - question: "By this you know the Spirit of God: every spirit that confesses what?"
       choices:
         - "That Jesus Christ has come in the flesh"
@@ -2744,6 +5124,14 @@ weeks:
       answer: "That Jesus Christ has come in the flesh"
       ref: "1 John 4:2"
       day: 4
+      question_es: "En esto conocen el Espíritu de Dios: todo espíritu que confiesa ¿qué?"
+      choices_es:
+        - "Que Jesucristo ha venido en carne"
+        - "Que Dios es uno"
+        - "Que el Hijo vendrá en gloria"
+        - "Que la Escritura no se puede violar"
+      answer_es: "Que Jesucristo ha venido en carne"
+      ref_es: "1 Juan 4:2"
     - question: "'There is no fear in love, but perfect love ___.'"
       choices:
         - "Casts out fear"
@@ -2753,6 +5141,14 @@ weeks:
       answer: "Casts out fear"
       ref: "1 John 4:18"
       day: 4
+      question_es: "\"En el amor no hay temor, sino que el perfecto amor ___\"."
+      choices_es:
+        - "Echa fuera el temor"
+        - "Todo lo vence"
+        - "Cubre todo pecado"
+        - "Permanece para siempre"
+      answer_es: "Echa fuera el temor"
+      ref_es: "1 Juan 4:18"
     - question: "John writes he has no greater joy than to hear what of his children?"
       choices:
         - "That they are walking in the truth"
@@ -2762,6 +5158,14 @@ weeks:
       answer: "That they are walking in the truth"
       ref: "3 John 4"
       day: 5
+      question_es: "Juan escribe que no tiene mayor gozo que oír ¿qué de sus hijos?"
+      choices_es:
+        - "Que andan en la verdad"
+        - "Que se aman unos a otros"
+        - "Que han vencido al maligno"
+        - "Que permanecen en la iglesia"
+      answer_es: "Que andan en la verdad"
+      ref_es: "3 Juan 4"
   "51":
     - question: "Where was John when he received his vision of the risen Christ?"
       choices:
@@ -2772,6 +5176,14 @@ weeks:
       answer: "The island of Patmos"
       ref: "Revelation 1:9"
       day: 1
+      question_es: "¿Dónde estaba Juan cuando recibió su visión del Cristo resucitado?"
+      choices_es:
+        - "En la isla de Patmos"
+        - "En una cárcel de Roma"
+        - "En el desierto de Judea"
+        - "En Éfeso"
+      answer_es: "En la isla de Patmos"
+      ref_es: "Apocalipsis 1:9"
     - question: "Which church was told, 'You have abandoned the love you had at first'?"
       choices:
         - "Ephesus"
@@ -2781,6 +5193,14 @@ weeks:
       answer: "Ephesus"
       ref: "Revelation 2:4"
       day: 2
+      question_es: "¿A qué iglesia se le dijo: \"Has dejado tu primer amor\"?"
+      choices_es:
+        - "Éfeso"
+        - "Esmirna"
+        - "Pérgamo"
+        - "Tiatira"
+      answer_es: "Éfeso"
+      ref_es: "Apocalipsis 2:4"
     - question: "Which church was neither hot nor cold, but lukewarm?"
       choices:
         - "Laodicea"
@@ -2790,6 +5210,14 @@ weeks:
       answer: "Laodicea"
       ref: "Revelation 3:15-16"
       day: 3
+      question_es: "¿Qué iglesia no era ni fría ni caliente, sino tibia?"
+      choices_es:
+        - "Laodicea"
+        - "Sardis"
+        - "Filadelfia"
+        - "Esmirna"
+      answer_es: "Laodicea"
+      ref_es: "Apocalipsis 3:15-16"
     - question: "'Behold, I stand at the door and ___.'"
       choices:
         - "Knock"
@@ -2799,6 +5227,14 @@ weeks:
       answer: "Knock"
       ref: "Revelation 3:20"
       day: 3
+      question_es: "\"Yo estoy a la puerta y ___\"."
+      choices_es:
+        - "Llamo"
+        - "Espero"
+        - "Clamo"
+        - "Vigilo"
+      answer_es: "Llamo"
+      ref_es: "Apocalipsis 3:20"
     - question: "What do the four living creatures never cease to say?"
       choices:
         - "Holy, holy, holy, is the Lord God Almighty"
@@ -2808,6 +5244,14 @@ weeks:
       answer: "Holy, holy, holy, is the Lord God Almighty"
       ref: "Revelation 4:8"
       day: 4
+      question_es: "¿Qué no cesan de decir los cuatro seres vivientes?"
+      choices_es:
+        - "Santo, Santo, Santo es el Señor Dios, el Todopoderoso"
+        - "El Cordero que fue inmolado es digno"
+        - "Grandes y maravillosas son Tus obras"
+        - "Aleluya, porque el Señor reina"
+      answer_es: "Santo, Santo, Santo es el Señor Dios, el Todopoderoso"
+      ref_es: "Apocalipsis 4:8"
     - question: "Who alone was found worthy to take the scroll and open its seals?"
       choices:
         - "The Lamb who was slain, the Lion of the tribe of Judah"
@@ -2817,6 +5261,14 @@ weeks:
       answer: "The Lamb who was slain, the Lion of the tribe of Judah"
       ref: "Revelation 5:5-9"
       day: 5
+      question_es: "¿Quién fue el único hallado digno de tomar el libro y abrir sus sellos?"
+      choices_es:
+        - "El Cordero que fue inmolado, el León de la tribu de Judá"
+        - "El ángel con el incensario de oro"
+        - "Uno de los veinticuatro ancianos"
+        - "El arcángel Miguel"
+      answer_es: "El Cordero que fue inmolado, el León de la tribu de Judá"
+      ref_es: "Apocalipsis 5:5-9"
   "52":
     - question: "How did the great multitude in white robes make them white?"
       choices:
@@ -2827,6 +5279,14 @@ weeks:
       answer: "They washed them in the blood of the Lamb"
       ref: "Revelation 7:14"
       day: 1
+      question_es: "¿Cómo emblanquecieron sus vestiduras los de la gran multitud vestida de blanco?"
+      choices_es:
+        - "Las lavaron en la sangre del Cordero"
+        - "Las mantuvieron sin mancha durante la tribulación"
+        - "Los ángeles los vistieron ante el trono"
+        - "Cambiaron sus vestiduras viejas por otras nuevas"
+      answer_es: "Las lavaron en la sangre del Cordero"
+      ref_es: "Apocalipsis 7:14"
     - question: "What happened in heaven when the seventh seal was opened?"
       choices:
         - "Silence for about half an hour"
@@ -2836,6 +5296,14 @@ weeks:
       answer: "Silence for about half an hour"
       ref: "Revelation 8:1"
       day: 2
+      question_es: "¿Qué sucedió en el cielo cuando se abrió el séptimo sello?"
+      choices_es:
+        - "Hubo silencio como por media hora"
+        - "Hubo un gran grito de victoria"
+        - "Sonaron truenos y siete trompetas a la vez"
+        - "Se abrió el templo"
+      answer_es: "Hubo silencio como por media hora"
+      ref_es: "Apocalipsis 8:1"
     - question: "What was John told to do with the little scroll?"
       choices:
         - "Take and eat it; sweet in the mouth, bitter in the stomach"
@@ -2845,6 +5313,14 @@ weeks:
       answer: "Take and eat it; sweet in the mouth, bitter in the stomach"
       ref: "Revelation 10:9-10"
       day: 3
+      question_es: "¿Qué se le dijo a Juan que hiciera con el librito?"
+      choices_es:
+        - "Tomarlo y devorarlo; dulce en la boca, amargo en las entrañas"
+        - "Sellarlo hasta el tiempo señalado"
+        - "Leerlo en voz alta a las siete iglesias"
+        - "Arrojarlo al mar"
+      answer_es: "Tomarlo y devorarlo; dulce en la boca, amargo en las entrañas"
+      ref_es: "Apocalipsis 10:9-10"
     - question: "The great dragon thrown down is identified as whom?"
       choices:
         - "That ancient serpent, called the devil and Satan"
@@ -2854,6 +5330,14 @@ weeks:
       answer: "That ancient serpent, called the devil and Satan"
       ref: "Revelation 12:9"
       day: 4
+      question_es: "¿Quién es el gran dragón que fue arrojado?"
+      choices_es:
+        - "La serpiente antigua que se llama Diablo y Satanás"
+        - "La bestia que sube del mar"
+        - "El rey de Babilonia"
+        - "El ángel del abismo"
+      answer_es: "La serpiente antigua que se llama Diablo y Satanás"
+      ref_es: "Apocalipsis 12:9"
     - question: "In the new creation, what will God wipe away from every eye?"
       choices:
         - "Every tear"
@@ -2863,6 +5347,14 @@ weeks:
       answer: "Every tear"
       ref: "Revelation 21:4"
       day: 5
+      question_es: "En la nueva creación, ¿qué enjugará Dios de los ojos de Su pueblo?"
+      choices_es:
+        - "Toda lágrima"
+        - "Toda sombra"
+        - "Toda marca del pecado"
+        - "Todo recuerdo de dolor"
+      answer_es: "Toda lágrima"
+      ref_es: "Apocalipsis 21:4"
     - question: "'The Spirit and the Bride say, ___.'"
       choices:
         - "Come"
@@ -2872,3 +5364,11 @@ weeks:
       answer: "Come"
       ref: "Revelation 22:17"
       day: 5
+      question_es: "\"El Espíritu y la esposa dicen: ___\"."
+      choices_es:
+        - "Ven"
+        - "Amén"
+        - "Digno"
+        - "Regocíjense"
+      answer_es: "Ven"
+      ref_es: "Apocalipsis 22:17"

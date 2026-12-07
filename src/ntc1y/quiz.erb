@@ -3,6 +3,13 @@ title: Warm-Up Quiz
 layout: default
 study_slug: ntc1y
 permalink: /ntc1y/quiz/
+# Rendered once per language; the words come from quiz.* and quiz_js.* in
+# src/_locales, the questions from the matching fields of quiz.yml.
+locale: multi
+locale_overrides:
+  es:
+    title: Cuestionario de repaso
+    permalink: /es/ntc1y/quiz/
 ---
 
 <%= render "quiz" %>

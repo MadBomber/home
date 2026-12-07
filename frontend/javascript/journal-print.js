@@ -9,6 +9,11 @@ import {
   formatTimestamp,
   sortedEntries,
 } from "./journal-entry.js"
+import { loadMessages } from "./messages.js"
+
+// Every word this script shows comes from journal_print_js in src/_locales,
+// injected by _journal_print.erb as #journal-print-messages.
+const { msg, msgCount } = loadMessages("journal-print-messages")
 
 // --- Study data (injected by default.erb) ---
 
@@ -46,7 +51,7 @@ function dayFacts(week, day) {
 function entrySection(key, entry) {
   const position = entryPosition(key)
   const facts = position ? dayFacts(position.week, position.day) : { title: "", reading: "" }
-  const label = position ? `Week ${position.week}, Day ${position.day}` : key
+  const label = position ? msg("entry_label", { week: position.week, day: position.day }) : key
   const title = entry.title || facts.title
   const reading = entry.reading || facts.reading
 
@@ -76,7 +81,7 @@ function entrySection(key, entry) {
 function renderEmpty(container) {
   const p = document.createElement("p")
   p.className = "journal-print-empty"
-  p.textContent = "There are no journal entries in this browser for this study yet."
+  p.textContent = msg("empty")
   container.appendChild(p)
 }
 
@@ -92,7 +97,7 @@ function render() {
   if (summary) {
     summary.textContent = count === 0
       ? ""
-      : `${count} ${count === 1 ? "entry" : "entries"} · printed ${formatTimestamp(new Date())}`
+      : msgCount("summary", count, { printed: formatTimestamp(new Date()) })
   }
 
   if (count === 0) {

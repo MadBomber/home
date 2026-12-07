@@ -11,7 +11,8 @@ permalink: /ntc1y/timeline/
      src/_data/{study}/timeline.yml, and the listing renders the same data
      as linked text, so the content is never locked inside the graphic. A
      future study's timeline page can copy this file and change only the
-     front matter (and the prose). -->
+     front matter (and the prose). The Spanish page is timeline.es.erb
+     beside this one: same structure, its own prose. -->
 
 <p>
   The maps on the location pages answer the question <em>where am I?</em> This
@@ -33,30 +34,6 @@ permalink: /ntc1y/timeline/
 
 <%= render "timeline", study: data.study_slug %>
 
-<%
-  study    = data.study_slug
-  study_tl = site.data.send(study.gsub("-", "_")).timeline
-  wp       = site.data.send(study.gsub("-", "_")).week_phases
-
-  week_url = ->(wk) do
-    sec = wp[wk] || wp[wk.to_s] || wp[wk.to_i]
-    relative_url "/#{study}/#{sec}/week-#{format('%02d', wk.to_i)}/overview/"
-  end
-
-  entry_li = ->(ev) do
-    name  = ev[:name] || ev[:label]
-    inner = ev[:slug] ? %(<a href="#{relative_url(ev[:slug])}"><strong>#{name}</strong></a>) : "<strong>#{name}</strong>"
-    line  = %(#{inner} <span class="tl-dates">(#{ev[:dates]})</span>)
-    line += %( -- #{ev[:note]}) if ev[:note]
-    line += %( <a class="tl-week-link" href="#{week_url.(ev[:week])}">Read in Week #{ev[:week]}</a>) if ev[:week]
-    line
-  end
-
-  render_list = ->(events) do
-    items = events.map { |ev| "<li>#{entry_li.(ev)}</li>" }.join("\n")
-    %(<ul class="location-index">\n#{items}\n</ul>)
-  end
-%>
 
 <h2>Rulers</h2>
 
@@ -67,19 +44,19 @@ permalink: /ntc1y/timeline/
 </p>
 
 <h3>Emperors of Rome</h3>
-<%== render_list.(study_tl.emperors) %>
+<%= render "timeline_list", study: data.study_slug, group: :emperors %>
 
 <h3>Judea</h3>
-<%== render_list.(study_tl.judea) %>
+<%= render "timeline_list", study: data.study_slug, group: :judea %>
 
 <h3>Galilee and the North</h3>
-<%== render_list.(study_tl.galilee) %>
+<%= render "timeline_list", study: data.study_slug, group: :galilee %>
 
 <h2>The Life of Jesus</h2>
-<%== render_list.(study_tl.jesus) %>
+<%= render "timeline_list", study: data.study_slug, group: :jesus %>
 
 <h2>The Church</h2>
-<%== render_list.(study_tl.church) %>
+<%= render "timeline_list", study: data.study_slug, group: :church %>
 
 <h2>When the Books Were Written</h2>
 
@@ -90,4 +67,4 @@ permalink: /ntc1y/timeline/
   uncertainty, not slow writing.
 </p>
 
-<%== render_list.(study_tl.books) %>
+<%= render "timeline_list", study: data.study_slug, group: :books %>

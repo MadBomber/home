@@ -22,7 +22,10 @@ export function entryTimestamp(entry) {
 }
 
 export function formatTimestamp(date) {
-  return date.toLocaleString(undefined, { dateStyle: "long", timeStyle: "short" })
+  // English pages keep the browser's own date format, as they always have; a
+  // page in another language formats the date in that language.
+  const lang = document.documentElement.lang
+  return date.toLocaleString(lang && lang !== "en" ? lang : undefined, { dateStyle: "long", timeStyle: "short" })
 }
 
 // Keys are "w{week}-d{day}". Sorting them as strings puts week 10 before week

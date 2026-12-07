@@ -317,6 +317,81 @@ en:
   speak_js:
     start: Read page aloud
     stop: Stop reading
+  quiz:
+    title: Warm-Up Quiz
+    intro: A few quick questions to reconnect you with the story before you read on. There are no grades and no record of misses -- every answer points back to the passage it came from.
+    picker_label: "Or pick the week you are about to start:"
+    picker_aria: The week you are about to start
+    start: Start quiz
+  quiz_js:
+    score_perfect: Perfect score. The crowd goes wild!
+    score_good: Well done. The story is sticking with you.
+    score_ok: Not bad, and every miss showed you right where to reread.
+    score_low: The readings will feel like old friends the second time through.
+    print_title: Warm-Up Quiz
+    print_head: "Warm-Up Quiz · %{context}"
+    printed: printed %{date}
+    answer_key: Answer Key
+    key_line: "%{number}. %{answer} (%{ref}, Week %{week}, Day %{day})"
+    progress: Question %{number} of %{total}
+    correct: Correct!
+    incorrect: "Not quite. The answer: %{answer}"
+    from_ref: "That's from %{ref}. "
+    read_again: "Read it again: "
+    day_link: Week %{week}, Day %{day}
+    next: Next question
+    see_score: See your score
+    score: You got %{count} of %{total}.
+    try_again: Try again
+    none_for_weeks: Questions for those weeks haven't been written yet.
+    starting: "Starting week %{week}: questions from %{coverage}."
+    onward: On to week %{week}
+    intro: Reconnect with the story before you read on.
+    so_far: Quiz me on what I've read (%{coverage})
+    looking_back: "Looking back: questions from %{coverage}."
+    week_option: Week %{week}
+    coverage_many: weeks %{from} to %{to}
+    coverage_one: week %{week}
+    none_for_study: No quiz questions have been written for this study yet.
+    week_one: "Week 1 is the very beginning: there is nothing behind you to quiz yet. Come back when you start week 2."
+  timeline:
+    alt: "Timeline from about 5 BC to AD 100 showing four bands: Roman emperors and the rulers of Judea and Galilee; the life of Jesus from His birth around 5 BC to the crucifixion, resurrection, and ascension in AD 30; the church's spread from Pentecost through Paul's journeys to John's exile on Patmos; and the composition dates of the New Testament books. The full list of events follows the graphic."
+    ten_years: 10 years
+    lane_rulers: Rulers
+    lane_jesus: The Life of Jesus
+    lane_church: The Church
+    lane_books: New Testament Writings
+    tick_bc: "%{year} BC"
+    tick_ad: "AD %{year}"
+    compressed_html: AD 1&#8211;26 compressed
+    caption_html: Nearly every date on this chart is approximate; ranges reflect mainstream scholarship, not certainty. The layout follows the AD&nbsp;30 crucifixion date -- some scholars place it at AD&nbsp;33, which would shift the ministry and the earliest church events about three years later. The shaded band marks the quiet years AD&nbsp;1&#8211;26, drawn compressed so the crowded apostolic decades have room.
+    read_in_week: Read in Week %{week}
+  journal:
+    title: Journal
+    privacy: Your journal is stored in this browser only. It is never sent to this site's server.
+    entry_label: Journal entry
+    pick_week: "Select a week to view or add journal entries:"
+    go: Go
+    backup_note_html: '<a href="%{print_url}">View the whole journal</a> to read, print, or save it as a PDF. Clearing your browser data will erase these entries — use the Export button on the <a href="%{settings_url}">Settings</a> page to keep a copy.'
+    print_button: Print / Save as PDF
+    print_hint: Your browser's print dialog can save this page as a PDF — choose “Save as PDF” as the destination.
+  journal_js:
+    prompt_menu_label: Insert a prompt into this entry
+    prompt_menu: Insert a prompt…
+    random_question: Random question
+    entry_fallback: Journal Entry
+    day_heading: "Week %{week}, Day %{day}: %{title}"
+    reading: "Reading: %{reading}"
+    saved: Saved
+    week_heading: Week %{week} Journal
+    day_tab: Day %{day}
+    entry_label_day: Journal entry for day %{day}
+    week_option: Week %{week}
+  journal_print_js:
+    entry_label: Week %{week}, Day %{day}
+    empty: There are no journal entries in this browser for this study yet.
+    summary_one: "%{count} entry · printed %{printed}"
+    summary_other: "%{count} entries · printed %{printed}"
   translation:
     # Shown at the top of every page in a language still awaiting review by a
     # native speaker. Empty here: English is the original.

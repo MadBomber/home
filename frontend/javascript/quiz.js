@@ -6,6 +6,12 @@
 // on screen, for the moment.
 
 import { SETTINGS_KEY } from "./storage-keys.js"
+import { loadMessages } from "./messages.js"
+
+// Every word this script shows comes from quiz_js in src/_locales, injected by
+// _quiz.erb as #quiz-messages in the page's language.
+const { msg } = loadMessages("quiz-messages")
+const PAGE_LANG = document.documentElement.lang || "en"
 
 // How many questions per quiz and how many weeks back to draw from are the
 // reader's to set on the settings page. Clamped here as well as there, so a
@@ -46,7 +52,10 @@ function weekPath(week) {
   const wk = String(week).padStart(2, "0")
   const basePath = document.body?.dataset?.basePath || ""
   const studySlug = getStudySlug()
-  const studyPfx = studySlug ? `/${studySlug}` : ""
+  // A study page exists in a language only when the whole study does, so a
+  // quiz in Spanish links back to the Spanish day pages.
+  const langPfx = PAGE_LANG === "en" ? "" : `/${PAGE_LANG}`
+  const studyPfx = studySlug ? `${langPfx}/${studySlug}` : ""
   return `${basePath}${studyPfx}/${section.slug}/week-${wk}`
 }
 
@@ -85,7 +94,7 @@ function coverageLabel(pool, from, upTo) {
   const weeks = authoredWeeks(pool).filter(w => w >= from && w <= upTo)
   const lo = weeks[0]
   const hi = weeks[weeks.length - 1]
-  return weeks.length > 1 ? `weeks ${lo} to ${hi}` : `week ${hi}`
+  return weeks.length > 1 ? msg("coverage_many", { from: lo, to: hi }) : msg("coverage_one", { week: hi })
 }
 
 // --- Reading progress (read-only; progress.js owns this key) ---
@@ -129,10 +138,10 @@ function showEmpty(message) {
 
 function scoreLine(correct, total) {
   const ratio = correct / total
-  if (ratio === 1) return "Perfect score. The crowd goes wild!"
-  if (ratio >= 0.75) return "Well done. The story is sticking with you."
-  if (ratio >= 0.5) return "Not bad, and every miss showed you right where to reread."
-  return "The readings will feel like old friends the second time through."
+  if (ratio === 1) return msg("score_perfect")
+  if (ratio >= 0.75) return msg("score_good")
+  if (ratio >= 0.5) return msg("score_ok")
+  return msg("score_low")
 }
 
 // --- Print worksheet ---
@@ -158,15 +167,15 @@ function buildPrintSheet(questions, contextLine) {
   const thead = table.createTHead()
   const headCell = document.createElement("td")
   headCell.classList.add("quiz-print-pagehead")
-  headCell.textContent = contextLine ? `Warm-Up Quiz · ${contextLine}` : "Warm-Up Quiz"
+  headCell.textContent = contextLine ? msg("print_head", { context: contextLine }) : msg("print_title")
   thead.insertRow().appendChild(headCell)
 
   const tfoot = table.createTFoot()
   const footCell = document.createElement("td")
   footCell.classList.add("quiz-print-pagefoot")
   const siteName = (document.title.split("|").pop() || "").trim()
-  const printedOn = new Date().toLocaleDateString(undefined, { year: "numeric", month: "long", day: "numeric" })
-  footCell.textContent = [siteName, `printed ${printedOn}`].filter(Boolean).join(" · ")
+  const printedOn = new Date().toLocaleDateString(PAGE_LANG, { year: "numeric", month: "long", day: "numeric" })
+  footCell.textContent = [siteName, msg("printed", { date: printedOn })].filter(Boolean).join(" · ")
   tfoot.insertRow().appendChild(footCell)
 
   const tbody = document.createElement("tbody")
@@ -207,13 +216,13 @@ function buildPrintSheet(questions, contextLine) {
   key.classList.add("quiz-print-answers")
 
   const keyHeading = document.createElement("h2")
-  keyHeading.textContent = "Answer Key"
+  keyHeading.textContent = msg("answer_key")
   key.appendChild(keyHeading)
 
   questions.forEach((q, i) => {
     const line = document.createElement("p")
     line.classList.add("quiz-print-answer")
-    line.textContent = `${i + 1}. ${q.answer} (${q.ref}, Week ${q.week}, Day ${q.day})`
+    line.textContent = msg("key_line", { number: i + 1, answer: q.answer, ref: q.ref, week: q.week, day: q.day })
     key.appendChild(line)
   })
 
@@ -249,7 +258,7 @@ function runQuiz(pool, fromWeek, upToWeek, contextLine, onward) {
 
   function renderQuestion() {
     const q = questions[index]
-    progressEl.textContent = `Question ${index + 1} of ${questions.length}`
+    progressEl.textContent = msg("progress", { number: index + 1, total: questions.length })
     questionEl.textContent = q.question
     choicesEl.innerHTML = ""
     feedbackEl.innerHTML = ""
@@ -280,23 +289,23 @@ function runQuiz(pool, fromWeek, upToWeek, contextLine, onward) {
 
     const verdict = document.createElement("p")
     verdict.classList.add("quiz-verdict", right ? "correct" : "incorrect")
-    verdict.textContent = right ? "Correct!" : `Not quite. The answer: ${q.answer}`
+    verdict.textContent = right ? msg("correct") : msg("incorrect", { answer: q.answer })
     feedbackEl.appendChild(verdict)
 
     const ref = document.createElement("p")
     ref.classList.add("quiz-ref")
     ref.setAttribute("data-speak-pause", "")
-    ref.append(`That's from ${q.ref}. `)
+    ref.append(msg("from_ref", { ref: q.ref }))
     if (q.day) {
-      ref.append("Read it again: ")
+      ref.append(msg("read_again"))
       const link = document.createElement("a")
       link.href = `${weekPath(q.week)}/day-${q.day}/`
-      link.textContent = `Week ${q.week}, Day ${q.day}`
+      link.textContent = msg("day_link", { week: q.week, day: q.day })
       ref.appendChild(link)
     }
     feedbackEl.appendChild(ref)
 
-    nextBtn.textContent = index + 1 < questions.length ? "Next question" : "See your score"
+    nextBtn.textContent = index + 1 < questions.length ? msg("next") : msg("see_score")
     nextBtn.style.display = "inline-block"
     nextBtn.focus()
   }
@@ -307,7 +316,7 @@ function runQuiz(pool, fromWeek, upToWeek, contextLine, onward) {
     els.results.innerHTML = ""
 
     const heading = document.createElement("h2")
-    heading.textContent = `You got ${correctCount} of ${questions.length}.`
+    heading.textContent = msg("score", { count: correctCount, total: questions.length })
     els.results.appendChild(heading)
 
     const line = document.createElement("p")
@@ -320,7 +329,7 @@ function runQuiz(pool, fromWeek, upToWeek, contextLine, onward) {
     const again = document.createElement("button")
     again.type = "button"
     again.classList.add("quiz-go-btn")
-    again.textContent = "Try again"
+    again.textContent = msg("try_again")
     again.addEventListener("click", () => {
       runQuiz(pool, fromWeek, upToWeek, contextLine, onward)
     })
@@ -353,13 +362,13 @@ function startWeekQuiz(pool, week) {
   const upTo = week - 1
   const from = Math.max(1, week - getQuizSettings().lookback)
   if (questionsBetween(pool, from, upTo).length === 0) {
-    showEmpty("Questions for those weeks haven't been written yet.")
+    showEmpty(msg("none_for_weeks"))
     return
   }
 
-  const contextLine = `Starting week ${week}: questions from ${coverageLabel(pool, from, upTo)}.`
+  const contextLine = msg("starting", { week, coverage: coverageLabel(pool, from, upTo) })
   const onward = week <= getTotalWeeks()
-    ? { url: `${weekPath(week)}/overview/`, label: `On to week ${week}` }
+    ? { url: `${weekPath(week)}/overview/`, label: msg("onward", { week }) }
     : null
   runQuiz(pool, from, upTo, contextLine, onward)
 }
@@ -368,7 +377,7 @@ function startWeekQuiz(pool, week) {
 
 function initStart(pool) {
   const els = viewEls()
-  els.context.textContent = "Reconnect with the story before you read on."
+  els.context.textContent = msg("intro")
   els.start.style.display = "block"
 
   // "Quiz me on what I've read": only shown once progress reaches a week
@@ -378,10 +387,10 @@ function initStart(pool) {
   const from = Math.max(1, touched - getQuizSettings().lookback + 1)
   if (touched >= 1 && questionsBetween(pool, from, touched).length > 0) {
     const soFar = document.getElementById("quiz-so-far")
-    soFar.textContent = `Quiz me on what I've read (${coverageLabel(pool, from, touched)})`
+    soFar.textContent = msg("so_far", { coverage: coverageLabel(pool, from, touched) })
     soFar.style.display = "inline-block"
     soFar.addEventListener("click", () => {
-      const contextLine = `Looking back: questions from ${coverageLabel(pool, from, touched)}.`
+      const contextLine = msg("looking_back", { coverage: coverageLabel(pool, from, touched) })
       runQuiz(pool, from, touched, contextLine, null)
     })
   }
@@ -390,7 +399,7 @@ function initStart(pool) {
   for (let w = 2; w <= getTotalWeeks(); w++) {
     const opt = document.createElement("option")
     opt.value = w
-    opt.textContent = `Week ${w}`
+    opt.textContent = msg("week_option", { week: w })
     select.appendChild(opt)
   }
 
@@ -406,7 +415,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const pool = getQuizPool()
   if (authoredWeeks(pool).length === 0) {
-    showEmpty("No quiz questions have been written for this study yet.")
+    showEmpty(msg("none_for_study"))
     return
   }
 
@@ -416,7 +425,7 @@ document.addEventListener("DOMContentLoaded", () => {
   if (week && week > 1) {
     startWeekQuiz(pool, week)
   } else if (week === 1) {
-    showEmpty("Week 1 is the very beginning: there is nothing behind you to quiz yet. Come back when you start week 2.")
+    showEmpty(msg("week_one"))
   } else {
     initStart(pool)
   }

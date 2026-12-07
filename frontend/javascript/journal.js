@@ -12,6 +12,11 @@ import {
   formatTimestamp,
   hasText,
 } from "./journal-entry.js"
+import { loadMessages } from "./messages.js"
+
+// Every word this script shows comes from journal_js in src/_locales, injected
+// by _journal_form.erb as #journal-messages in the page's language.
+const { msg } = loadMessages("journal-messages")
 
 // --- Storage keys (derived from injected study config) ---
 
@@ -106,13 +111,13 @@ function addPromptMenu(textarea, onChange) {
 
   const select = document.createElement("select")
   select.className = "journal-prompt-menu"
-  select.setAttribute("aria-label", "Insert a prompt into this entry")
+  select.setAttribute("aria-label", msg("prompt_menu_label"))
 
   const options = [
-    { value: "", label: "Insert a prompt…" },
+    { value: "", label: msg("prompt_menu") },
     ...PROMPT_METHODS.map(method => ({ value: `method:${method.id}`, label: method.name })),
   ]
-  if (hasLibrary) options.push({ value: "random", label: "Random question" })
+  if (hasLibrary) options.push({ value: "random", label: msg("random_question") })
 
   for (const option of options) {
     const el = document.createElement("option")
@@ -217,7 +222,11 @@ function weekPath(week) {
   const wk = String(week).padStart(2, "0")
   const basePath = document.body?.dataset?.basePath || ""
   const studySlug = getStudySlug()
-  const studyPfx = studySlug ? `/${studySlug}` : ""
+  // A study page exists in a language only when the whole study does, so a
+  // Spanish journal links back to the Spanish day pages.
+  const lang = document.documentElement.lang || "en"
+  const langPfx = lang === "en" ? "" : `/${lang}`
+  const studyPfx = studySlug ? `${langPfx}/${studySlug}` : ""
   return `${basePath}${studyPfx}/${section.slug}/week-${wk}`
 }
 
@@ -241,10 +250,10 @@ function initDayForm(week, day, reading, title) {
   const form = document.getElementById("journal-day-form")
   const statusEl = document.getElementById("journal-status")
 
-  const dTitle = title || dayTitle(week, day) || "Journal Entry"
+  const dTitle = title || dayTitle(week, day) || msg("entry_fallback")
   const dReading = reading || dayReading(week, day)
-  titleEl.textContent = `Week ${week}, Day ${day}: ${dTitle}`
-  if (dReading) contextEl.textContent = `Reading: ${dReading}`
+  titleEl.textContent = msg("day_heading", { week, day, title: dTitle })
+  if (dReading) contextEl.textContent = msg("reading", { reading: dReading })
   form.style.display = "block"
 
   const textarea = document.getElementById("journal-text")
@@ -262,7 +271,7 @@ function initDayForm(week, day, reading, title) {
     // Read back rather than trust the entry just built: an emptied box deletes
     // it, and the header falls back to the current date and time.
     showTimestamp(timestampEl, getEntry(week, day))
-    showStatus(statusEl, "Saved")
+    showStatus(statusEl, msg("saved"))
   }
 
   let saveTimeout = null
@@ -289,7 +298,7 @@ function initWeekView(week) {
   const entriesEl = document.getElementById("journal-week-entries")
 
   const wTitle = weekTitle(week)
-  titleEl.textContent = `Week ${week} Journal`
+  titleEl.textContent = msg("week_heading", { week })
   if (wTitle) {
     const contextEl = document.getElementById("journal-context")
     contextEl.textContent = wTitle
@@ -303,7 +312,7 @@ function initWeekView(week) {
 
   for (let d = 1; d <= 5; d++) {
     const entry = getEntry(week, d) || {}
-    const dTitle = dayTitle(week, d) || entry.title || `Day ${d}`
+    const dTitle = dayTitle(week, d) || entry.title || msg("day_tab", { day: d })
     const dReading = dayReading(week, d) || entry.reading || ""
     const hasContent = hasText(entry)
 
@@ -311,7 +320,10 @@ function initWeekView(week) {
     tab.classList.add("journal-tab")
     tab.setAttribute("role", "tab")
     tab.setAttribute("aria-selected", d === 1 ? "true" : "false")
-    tab.innerHTML = `<span class="journal-tab-num">Day ${d}</span>`
+    const tabNum = document.createElement("span")
+    tabNum.classList.add("journal-tab-num")
+    tabNum.textContent = msg("day_tab", { day: d })
+    tab.appendChild(tabNum)
     if (hasContent) tab.classList.add("has-entry")
     tabBar.appendChild(tab)
 
@@ -348,7 +360,7 @@ function initWeekView(week) {
     const textarea = document.createElement("textarea")
     textarea.classList.add("journal-entry")
     textarea.rows = 12
-    textarea.setAttribute("aria-label", `Journal entry for day ${d}`)
+    textarea.setAttribute("aria-label", msg("entry_label_day", { day: d }))
     textarea.placeholder = getJournalPlaceholder()
     textarea.value = entryText(entry)
 
@@ -361,7 +373,7 @@ function initWeekView(week) {
       const edited = buildEntry(getEntry(week, d), textarea.value, dReading, dTitle)
       saveEntry(week, d, edited)
       showTimestamp(timestampEl, getEntry(week, d))
-      showStatus(statusEl, "Saved")
+      showStatus(statusEl, msg("saved"))
       tab.classList.toggle("has-entry", hasText(edited))
     }
 
@@ -416,7 +428,7 @@ function initNoParams() {
     for (let d = 1; d <= 5; d++) {
       if (hasText(journal[entryKey(w, d)])) { hasEntry = true; break }
     }
-    opt.textContent = `Week ${w}${hasEntry ? " *" : ""}`
+    opt.textContent = `${msg("week_option", { week: w })}${hasEntry ? " *" : ""}`
     select.appendChild(opt)
   }
 

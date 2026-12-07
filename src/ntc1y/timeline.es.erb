@@ -1,0 +1,70 @@
+---
+layout: page
+title: Línea de tiempo
+study_slug: ntc1y
+permalink: /es/ntc1y/timeline/
+---
+
+<!-- The Spanish timeline: the same structure as timeline.erb beside it, with
+     its own prose. The graphic and the event listing come from the same
+     partials and the same timeline.yml, reading its *_es fields. -->
+
+<p>
+  Los mapas de las páginas de lugares responden a la pregunta <em>¿dónde
+  estoy?</em> Esta página responde a su compañera: <em>¿en qué momento
+  estamos?</em> Un solo siglo abarca todo el Nuevo Testamento -- desde un
+  nacimiento en Belén cerca del final del reinado de Herodes el Grande hasta
+  las visiones de un anciano en Patmos --, y ver los acontecimientos en orden
+  cambia la manera de leer las cartas. Romanos se sitúa entre las cartas a los
+  corintios y el arresto en Jerusalén; el Apocalipsis llega toda una vida
+  después de Pentecostés.
+</p>
+
+<p>
+  Una palabra de honestidad antes del gráfico: casi todas las fechas son
+  aproximadas. Las fuentes antiguas rara vez nos dan un año, así que los
+  estudiosos lo deducen a partir de los reinados de los gobernantes, las
+  fiestas y las notas de viaje de las propias cartas. Los rangos se muestran
+  como rangos a propósito. Este gráfico sigue la fecha del año 30 d. C. para la
+  crucifixión; la principal alternativa, el 33 d. C., desplazaría el ministerio
+  y los primeros años de la iglesia unos tres años más tarde, sin cambiar la
+  forma de la historia.
+</p>
+
+<%= render "timeline", study: data.study_slug %>
+
+<h2>Gobernantes</h2>
+
+<p>
+  Las páginas de personajes mencionan una y otra vez a emperadores, Herodes y
+  gobernadores; aquí está el lugar de cada uno. Sus reinados se cruzan con la
+  historia en cada punto -- un censo bajo Augusto, un juicio bajo Tiberio y
+  Pilato, una apelación a Nerón.
+</p>
+
+<h3>Emperadores de Roma</h3>
+<%= render "timeline_list", study: data.study_slug, group: :emperors %>
+
+<h3>Judea</h3>
+<%= render "timeline_list", study: data.study_slug, group: :judea %>
+
+<h3>Galilea y el norte</h3>
+<%= render "timeline_list", study: data.study_slug, group: :galilee %>
+
+<h2>La vida de Jesús</h2>
+<%= render "timeline_list", study: data.study_slug, group: :jesus %>
+
+<h2>La iglesia</h2>
+<%= render "timeline_list", study: data.study_slug, group: :church %>
+
+<h2>Cuándo se escribieron los libros</h2>
+
+<p>
+  El Nuevo Testamento no se escribió en el orden en que está encuadernado.
+  Probablemente Santiago fue el primero y el Apocalipsis el último, y las
+  cartas de Pablo brotaron de los viajes y los encarcelamientos que se ven
+  arriba en el gráfico. Las barras anchas indican una verdadera incertidumbre
+  entre los estudiosos, no una escritura lenta.
+</p>
+
+<%= render "timeline_list", study: data.study_slug, group: :books %>

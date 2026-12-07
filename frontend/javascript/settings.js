@@ -1,6 +1,8 @@
 import {
   CUSTOM_METHOD,
   DEFAULT_JOURNAL_PLACEHOLDER,
+  defaultPlaceholder,
+  isDefaultPlaceholder,
   PROMPT_METHODS,
   findMethod,
   methodPlaceholder,
@@ -149,7 +151,7 @@ function initJournalPlaceholder() {
     select.appendChild(el)
   }
 
-  field.placeholder = DEFAULT_JOURNAL_PLACEHOLDER
+  field.placeholder = defaultPlaceholder()
 
   // The one textarea does double duty: it previews a chosen method (read only,
   // since the method owns its wording) and edits the reader's own prompt.
@@ -157,7 +159,8 @@ function initJournalPlaceholder() {
     const method = findMethod(id)
     field.readOnly = !!method
     field.classList.toggle("settings-textarea-readonly", !!method)
-    field.value = method ? methodPlaceholder(method) : getSettings().journalPlaceholder
+    const own = getSettings().journalPlaceholder
+    field.value = method ? methodPlaceholder(method) : (isDefaultPlaceholder(own) ? defaultPlaceholder() : own)
     field.rows = method ? method.steps.length : 4
   }
 
@@ -181,7 +184,7 @@ function initJournalPlaceholder() {
     saveTimeout = setTimeout(() => {
       // A blank field falls back to the default rather than leaving an empty
       // box with no prompt at all.
-      const text = field.value.trim() || DEFAULT_JOURNAL_PLACEHOLDER
+      const text = field.value.trim() || defaultPlaceholder()
       const s = getSettings()
       s.journalPlaceholder = text
       saveSettings(s)
@@ -190,7 +193,7 @@ function initJournalPlaceholder() {
   })
 
   field.addEventListener("blur", () => {
-    if (!field.readOnly && !field.value.trim()) field.value = DEFAULT_JOURNAL_PLACEHOLDER
+    if (!field.readOnly && !field.value.trim()) field.value = defaultPlaceholder()
   })
 }
 

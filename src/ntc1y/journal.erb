@@ -3,6 +3,13 @@ title: Journal
 layout: default
 study_slug: ntc1y
 permalink: /ntc1y/journal/
+# Rendered once per language; the words come from journal.* and journal_js.*
+# in src/_locales.
+locale: multi
+locale_overrides:
+  es:
+    title: Diario
+    permalink: /es/ntc1y/journal/
 ---
 
 <%= render "journal_form" %>

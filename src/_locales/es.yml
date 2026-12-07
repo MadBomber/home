@@ -307,6 +307,81 @@ es:
   speak_js:
     start: Leer la página en voz alta
     stop: Dejar de leer
+  quiz:
+    title: Cuestionario de repaso
+    intro: Unas pocas preguntas rápidas para volver a conectar con la historia antes de seguir leyendo. No hay calificaciones ni se guarda registro de los errores -- cada respuesta te remite al pasaje del que proviene.
+    picker_label: "O elige la semana que vas a empezar:"
+    picker_aria: La semana que vas a empezar
+    start: Empezar el cuestionario
+  quiz_js:
+    score_perfect: Puntuación perfecta. ¡El público enloquece!
+    score_good: Muy bien. La historia se te está quedando.
+    score_ok: Nada mal, y cada error te mostró justo dónde volver a leer.
+    score_low: La segunda vez, las lecturas te parecerán viejas amigas.
+    print_title: Cuestionario de repaso
+    print_head: "Cuestionario de repaso · %{context}"
+    printed: impreso el %{date}
+    answer_key: Respuestas
+    key_line: "%{number}. %{answer} (%{ref}, semana %{week}, día %{day})"
+    progress: Pregunta %{number} de %{total}
+    correct: ¡Correcto!
+    incorrect: "No exactamente. La respuesta: %{answer}"
+    from_ref: "Está en %{ref}. "
+    read_again: "Vuelve a leerlo: "
+    day_link: Semana %{week}, día %{day}
+    next: Siguiente pregunta
+    see_score: Ver tu puntuación
+    score: Acertaste %{count} de %{total}.
+    try_again: Intentar de nuevo
+    none_for_weeks: Todavía no se han escrito preguntas para esas semanas.
+    starting: "Comienzas la semana %{week}: preguntas de %{coverage}."
+    onward: Adelante a la semana %{week}
+    intro: Vuelve a conectar con la historia antes de seguir leyendo.
+    so_far: Pregúntame sobre lo que he leído (%{coverage})
+    looking_back: "Mirando atrás: preguntas de %{coverage}."
+    week_option: Semana %{week}
+    coverage_many: las semanas %{from} a %{to}
+    coverage_one: la semana %{week}
+    none_for_study: Todavía no se han escrito preguntas para este estudio.
+    week_one: "La semana 1 es el comienzo: aún no hay nada detrás de ti sobre qué preguntar. Vuelve cuando empieces la semana 2."
+  timeline:
+    alt: "Línea de tiempo desde aproximadamente el 5 a. C. hasta el 100 d. C., con cuatro franjas: los emperadores romanos y los gobernantes de Judea y Galilea; la vida de Jesús, desde Su nacimiento hacia el 5 a. C. hasta la crucifixión, la resurrección y la ascensión en el 30 d. C.; la expansión de la iglesia, desde Pentecostés y los viajes de Pablo hasta el destierro de Juan en Patmos; y las fechas en que se escribieron los libros del Nuevo Testamento. La lista completa de acontecimientos sigue al gráfico."
+    ten_years: 10 años
+    lane_rulers: Gobernantes
+    lane_jesus: La vida de Jesús
+    lane_church: La iglesia
+    lane_books: Escritos del Nuevo Testamento
+    tick_bc: "%{year} a. C."
+    tick_ad: "%{year} d. C."
+    compressed_html: 1&#8211;26 d. C., comprimido
+    caption_html: Casi todas las fechas de este gráfico son aproximadas; los rangos reflejan el consenso académico general, no certeza. El diseño sigue la fecha del año 30&nbsp;d.&nbsp;C. para la crucifixión -- algunos estudiosos la sitúan en el 33&nbsp;d.&nbsp;C., lo que desplazaría el ministerio y los primeros acontecimientos de la iglesia unos tres años más tarde. La franja sombreada marca los años tranquilos 1&#8211;26&nbsp;d.&nbsp;C., dibujados comprimidos para que las décadas apostólicas, tan llenas de acontecimientos, tengan espacio.
+    read_in_week: Leer en la semana %{week}
+  journal:
+    title: Diario
+    privacy: Tu diario se guarda solo en este navegador. Nunca se envía al servidor de este sitio.
+    entry_label: Entrada del diario
+    pick_week: "Elige una semana para ver o añadir entradas del diario:"
+    go: Ir
+    backup_note_html: '<a href="%{print_url}">Ve el diario completo</a> para leerlo, imprimirlo o guardarlo como PDF. Si borras los datos del navegador, se borrarán estas entradas — usa el botón Exportar de la página de <a href="%{settings_url}">Ajustes</a> para guardar una copia.'
+    print_button: Imprimir / Guardar como PDF
+    print_hint: El cuadro de impresión de tu navegador puede guardar esta página como PDF — elige “Guardar como PDF” como destino.
+  journal_js:
+    prompt_menu_label: Insertar una guía en esta entrada
+    prompt_menu: Insertar una guía…
+    random_question: Pregunta al azar
+    entry_fallback: Entrada del diario
+    day_heading: "Semana %{week}, día %{day}: %{title}"
+    reading: "Lectura: %{reading}"
+    saved: Guardado
+    week_heading: Diario de la semana %{week}
+    day_tab: Día %{day}
+    entry_label_day: Entrada del diario del día %{day}
+    week_option: Semana %{week}
+  journal_print_js:
+    entry_label: Semana %{week}, día %{day}
+    empty: Todavía no hay entradas del diario de este estudio en este navegador.
+    summary_one: "%{count} entrada · impreso el %{printed}"
+    summary_other: "%{count} entradas · impreso el %{printed}"
   translation:
     # Se muestra arriba de cada página mientras la traducción espera la
     # revisión de un hablante nativo. Vaciar esta cadena quita el aviso.
