@@ -437,9 +437,10 @@ es:
     scale_holy_land: "40"
     scale_mediterranean: "300"
   translation:
-    # Se muestra arriba de cada página mientras la traducción espera la
-    # revisión de un hablante nativo. Vaciar esta cadena quita el aviso.
-    notice_html: 'Esta traducción al español es nueva y aún no la ha revisado un hablante nativo. Si algo suena extraño o está mal, <a href="%{url}">envía una corrección</a>; será bienvenida.'
+    # Vacío: el aviso de traducción sin revisar se quitó el 2026-12-06. Para
+    # volver a mostrarlo arriba de cada página, escribe aquí el texto, con
+    # %{url} como enlace a la página de contacto.
+    notice_html: ''
   draft:
     title: Borrador — aún no publicado
     essay: "Este ensayo lleva la fecha del %{date}, que todavía no ha llegado. Sigue en elaboración: la redacción, la estructura o las conclusiones pueden cambiar considerablemente antes de esa fecha, y es posible que esta página no llegue a publicarse en su forma actual."
