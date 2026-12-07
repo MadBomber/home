@@ -26,6 +26,9 @@
 #   slug        -- site path for the person or place ("/characters/...",
 #                  "/locations/...") linked from the text listing.
 #   note        -- one line of context for the text listing.
+#   label_es, name_es, note_es, dates_es
+#               -- the same four in Spanish, used by /es/ntc1y/timeline/; a
+#                  missing one falls back to the English.
 
 emperors:
   - label: Augustus
@@ -34,49 +37,77 @@ emperors:
     end: 14
     dates: "27 BC - AD 14"
     note: The census decree of Luke 2:1 -- emperor when Jesus was born.
+    label_es: "Augusto"
+    name_es: "César Augusto"
+    note_es: "El decreto del censo de Lucas 2:1 -- emperador cuando nació Jesús."
+    dates_es: "27 a. C. - 14 d. C."
   - label: Tiberius
     start: 14
     end: 37
     dates: "AD 14-37"
     note: Emperor through the ministry, crucifixion, and resurrection (Luke 3:1).
+    label_es: "Tiberio"
+    note_es: "Emperador durante el ministerio, la crucifixión y la resurrección (Lucas 3:1)."
+    dates_es: "14-37 d. C."
   - label: Caligula
     start: 37
     end: 41
     dates: "AD 37-41"
     label_pos: above
     note: Emperor during the church's first years of scattering and growth.
+    label_es: "Calígula"
+    note_es: "Emperador durante los primeros años de dispersión y crecimiento de la iglesia."
+    dates_es: "37-41 d. C."
   - label: Claudius
     start: 41
     end: 54
     dates: "AD 41-54"
     note: Expelled the Jews from Rome (Acts 18:2), sending Priscilla and Aquila to Corinth.
+    label_es: "Claudio"
+    note_es: "Expulsó a los judíos de Roma (Hechos 18:2), lo que llevó a Priscila y Aquila a Corinto."
+    dates_es: "41-54 d. C."
   - label: Nero
     start: 54
     end: 68
     dates: "AD 54-68"
     note: The Caesar to whom Paul appealed; launched the persecution of AD 64.
+    label_es: "Nerón"
+    note_es: "El César al que apeló Pablo; desató la persecución del año 64 d. C."
+    dates_es: "54-68 d. C."
   - label: Year of the Four Emperors
     start: 68
     end: 69
     dates: "AD 68-69"
     label_pos: none
     note: Galba, Otho, and Vitellius rose and fell within months of Nero's death.
+    label_es: "Año de los cuatro emperadores"
+    note_es: "Galba, Otón y Vitelio subieron y cayeron a pocos meses de la muerte de Nerón."
+    dates_es: "68-69 d. C."
   - label: Vespasian
     start: 69
     end: 79
     dates: "AD 69-79"
     note: Began the siege of Jerusalem as a general; emperor when the city fell.
+    label_es: "Vespasiano"
+    note_es: "Comenzó el sitio de Jerusalén como general; era emperador cuando cayó la ciudad."
+    dates_es: "69-79 d. C."
   - label: Titus
     start: 79
     end: 81
     dates: "AD 79-81"
     label_pos: above
     note: Destroyed the temple in AD 70 while still his father's general.
+    label_es: "Tito"
+    note_es: "Destruyó el templo en el año 70 d. C., cuando aún era general de su padre."
+    dates_es: "79-81 d. C."
   - label: Domitian
     start: 81
     end: 96
     dates: "AD 81-96"
     note: The emperor of Revelation's world; John's exile is usually placed in his reign.
+    label_es: "Domiciano"
+    note_es: "El emperador del mundo de Apocalipsis; el destierro de Juan suele situarse en su reinado."
+    dates_es: "81-96 d. C."
   - label: Nerva - Trajan
     name: Nerva and Trajan
     start: 96
@@ -84,6 +115,10 @@ emperors:
     dates: "AD 96-117"
     label_pos: above-end
     note: The empire beyond the chart's edge; John's final years fall here.
+    label_es: "Nerva - Trajano"
+    name_es: "Nerva y Trajano"
+    note_es: "El imperio más allá del borde del gráfico; aquí caen los últimos años de Juan."
+    dates_es: "96-117 d. C."
 
 judea:
   - label: Herod the Great
@@ -94,12 +129,18 @@ judea:
     slug: /characters/herod-the-great/
     week: 2
     note: King when Jesus was born; ordered the massacre at Bethlehem.
+    label_es: "Herodes el Grande"
+    note_es: "Rey cuando nació Jesús; ordenó la matanza de Belén."
+    dates_es: "37-4 a. C."
   - label: Archelaus
     start: -4
     end: 6
     dates: "4 BC - AD 6"
     label_pos: below
     note: The son Joseph feared on returning from Egypt (Matthew 2:22); deposed for Roman governors.
+    label_es: "Arquelao"
+    note_es: "El hijo al que José temió al volver de Egipto (Mateo 2:22); fue depuesto y reemplazado por gobernadores romanos."
+    dates_es: "4 a. C. - 6 d. C."
   - label: Pilate
     name: Pontius Pilate
     start: 26
@@ -108,6 +149,10 @@ judea:
     slug: /characters/pilate/
     week: 18
     note: The governor who sentenced Jesus to the cross.
+    label_es: "Pilato"
+    name_es: "Poncio Pilato"
+    note_es: "El gobernador que sentenció a Jesús a la cruz."
+    dates_es: "26-36 d. C."
   - label: Agrippa I
     name: Herod Agrippa I
     start: 41
@@ -117,6 +162,10 @@ judea:
     slug: /characters/herod-agrippa-i/
     week: 24
     note: Executed James and imprisoned Peter (Acts 12).
+    label_es: "Agripa I"
+    name_es: "Herodes Agripa I"
+    note_es: "Ejecutó a Jacobo y encarceló a Pedro (Hechos 12)."
+    dates_es: "41-44 d. C."
   - label: Felix
     start: 52
     end: 59
@@ -124,6 +173,9 @@ judea:
     slug: /characters/felix/
     week: 39
     note: Held Paul at Caesarea for two years, hoping for a bribe.
+    label_es: "Félix"
+    note_es: "Retuvo a Pablo en Cesarea durante dos años, esperando un soborno."
+    dates_es: "52-59 d. C."
   - label: Festus
     start: 59
     end: 62
@@ -132,6 +184,9 @@ judea:
     slug: /characters/festus/
     week: 39
     note: Heard Paul's appeal to Caesar and sent him to Rome.
+    label_es: "Festo"
+    note_es: "Oyó la apelación de Pablo al César y lo envió a Roma."
+    dates_es: "59-62 d. C."
 
 galilee:
   - label: Herod Antipas - Galilee
@@ -142,6 +197,10 @@ galilee:
     slug: /characters/herod-antipas/
     week: 8
     note: Beheaded John the Baptist; the "fox" who questioned Jesus at His trial.
+    label_es: "Herodes Antipas - Galilea"
+    name_es: "Herodes Antipas (Galilea y Perea)"
+    note_es: "Decapitó a Juan el Bautista; el \"zorro\" que interrogó a Jesús durante Su juicio."
+    dates_es: "4 a. C. - 39 d. C."
   - label: Agrippa II - the north
     name: Herod Agrippa II (northern territories)
     start: 50
@@ -150,6 +209,10 @@ galilee:
     slug: /characters/agrippa-ii/
     week: 39
     note: '"Almost persuaded" by Paul''s defense at Caesarea (Acts 26:28).'
+    label_es: "Agripa II - el norte"
+    name_es: "Herodes Agripa II (territorios del norte)"
+    note_es: "Casi persuadido por la defensa de Pablo en Cesarea: \"En poco tiempo me persuadirás\" (Hechos 26:28)."
+    dates_es: "50-93 d. C."
 
 jesus:
   - label: "Birth (~5 BC)"
@@ -159,6 +222,10 @@ jesus:
     label_pos: above
     week: 2
     note: In Bethlehem, near the end of Herod the Great's reign.
+    label_es: "Nacimiento"
+    name_es: "Nacimiento de Jesús"
+    note_es: "En Belén, cerca del final del reinado de Herodes el Grande."
+    dates_es: "~5 a. C."
   - label: The hidden years
     start: -4
     end: 26
@@ -166,6 +233,9 @@ jesus:
     label_pos: below
     quiet: true
     note: Egypt, Nazareth, the trade of a carpenter -- thirty quiet years the Gospels pass over in a verse.
+    label_es: "Los años ocultos"
+    note_es: "Egipto, Nazaret, el oficio de carpintero -- treinta años tranquilos que los Evangelios resumen en un versículo."
+    dates_es: "~4 a. C. - 26 d. C."
   - label: "Baptism (~AD 27)"
     name: Baptism of Jesus
     start: 27
@@ -173,6 +243,10 @@ jesus:
     label_pos: above
     week: 3
     note: By John in the Jordan; the public ministry begins.
+    label_es: "Bautismo (~27 d. C.)"
+    name_es: "Bautismo de Jesús"
+    note_es: "Por Juan en el Jordán; comienza el ministerio público."
+    dates_es: "~27 d. C."
   - label: "Galilean ministry - road to Jerusalem (27-30)"
     name: The public ministry
     start: 27
@@ -181,6 +255,10 @@ jesus:
     label_pos: below
     week: 5
     note: Roughly three years -- Galilee first, then the long road to Jerusalem.
+    label_es: "Ministerio en Galilea - camino a Jerusalén (27-30)"
+    name_es: "El ministerio público"
+    note_es: "Unos tres años -- primero Galilea, luego el largo camino a Jerusalén."
+    dates_es: "~27-30 d. C."
   - label: "Crucifixion, resurrection & ascension (AD 30)"
     name: Crucifixion, resurrection, and ascension
     start: 30
@@ -188,6 +266,10 @@ jesus:
     label_pos: right
     week: 19
     note: Passover, AD 30 -- the hinge of the whole chart, and of history.
+    label_es: "Crucifixión, resurrección y ascensión (30 d. C.)"
+    name_es: "Crucifixión, resurrección y ascensión"
+    note_es: "Pascua del año 30 d. C. -- la bisagra de todo el gráfico, y de la historia."
+    dates_es: "30 d. C."
 
 church:
   - label: "Pentecost (AD 30)"
@@ -196,6 +278,10 @@ church:
     dates: "AD 30"
     week: 21
     note: The Spirit poured out in Jerusalem fifty days after the resurrection.
+    label_es: "Pentecostés (30 d. C.)"
+    name_es: "Pentecostés"
+    note_es: "El Espíritu derramado en Jerusalén cincuenta días después de la resurrección."
+    dates_es: "30 d. C."
   - label: "Stephen - scattering (~33)"
     name: Stephen's martyrdom and the scattering
     start: 33
@@ -203,6 +289,10 @@ church:
     week: 22
     slug: /characters/stephen/
     note: The first martyr; persecution scatters the church into Judea and Samaria.
+    label_es: "Esteban - dispersión (~33)"
+    name_es: "El martirio de Esteban y la dispersión"
+    note_es: "El primer mártir; la persecución dispersa a la iglesia por Judea y Samaria."
+    dates_es: "~33 d. C."
   - label: "Paul's conversion (~35)"
     name: Paul's conversion
     start: 35
@@ -210,6 +300,10 @@ church:
     week: 23
     slug: /characters/paul/
     note: On the Damascus road; the persecutor becomes the apostle.
+    label_es: "Conversión de Pablo (~35)"
+    name_es: "La conversión de Pablo"
+    note_es: "En el camino a Damasco; el perseguidor se convierte en apóstol."
+    dates_es: "~33-36 d. C."
   - label: "Gentiles at Caesarea (~40)"
     name: The Gentile breakthrough at Caesarea
     start: 40
@@ -217,6 +311,10 @@ church:
     week: 24
     slug: /characters/cornelius/
     note: Peter and Cornelius -- the door opens to the nations.
+    label_es: "Gentiles en Cesarea (~40)"
+    name_es: "La apertura a los gentiles en Cesarea"
+    note_es: "Pedro y Cornelio -- la puerta se abre a las naciones."
+    dates_es: "~40 d. C."
   - label: "1st journey (46-48)"
     name: First missionary journey
     start: 46
@@ -224,6 +322,10 @@ church:
     dates: "~AD 46-48"
     week: 24
     note: Barnabas and Paul through Cyprus and Galatia.
+    label_es: "1.er viaje (46-48)"
+    name_es: "Primer viaje misionero"
+    note_es: "Bernabé y Pablo por Chipre y Galacia."
+    dates_es: "~46-48 d. C."
   - label: "Jerusalem council (49)"
     name: The Jerusalem council
     start: 49
@@ -231,6 +333,10 @@ church:
     label_pos: raised
     week: 26
     note: Acts 15 -- the Gentiles are received without the yoke of the law.
+    label_es: "Concilio de Jerusalén (49)"
+    name_es: "El concilio de Jerusalén"
+    note_es: "Hechos 15 -- los gentiles son recibidos sin el yugo de la ley."
+    dates_es: "~49 d. C."
   - label: "2nd journey (49-52)"
     name: Second missionary journey
     start: 49
@@ -238,6 +344,10 @@ church:
     dates: "~AD 49-52"
     week: 26
     note: The gospel crosses to Macedonia -- Philippi, Thessalonica, Athens, Corinth.
+    label_es: "2.º viaje (49-52)"
+    name_es: "Segundo viaje misionero"
+    note_es: "El evangelio cruza a Macedonia -- Filipos, Tesalónica, Atenas, Corinto."
+    dates_es: "~49-52 d. C."
   - label: "3rd journey (52-57)"
     name: Third missionary journey
     start: 52
@@ -245,6 +355,10 @@ church:
     dates: "~AD 52-57"
     week: 29
     note: Three years centered on Ephesus, ending with the collection for Jerusalem.
+    label_es: "3.er viaje (52-57)"
+    name_es: "Tercer viaje misionero"
+    note_es: "Tres años con centro en Éfeso, que terminan con la ofrenda para Jerusalén."
+    dates_es: "~52-57 d. C."
   - label: "Arrest - Caesarea (57-59)"
     name: Arrest at Jerusalem; imprisonment at Caesarea
     start: 57
@@ -252,6 +366,10 @@ church:
     dates: "AD 57-59"
     week: 38
     note: Seized in the temple; two years before Felix, Festus, and Agrippa.
+    label_es: "Arresto - Cesarea (57-59)"
+    name_es: "Arresto en Jerusalén; prisión en Cesarea"
+    note_es: "Apresado en el templo; dos años ante Félix, Festo y Agripa."
+    dates_es: "57-59 d. C."
   - label: "Voyage - house arrest (59-62)"
     name: Voyage to Rome; house arrest
     start: 59
@@ -260,17 +378,29 @@ church:
     week: 39
     slug: /locations/rome/
     note: Shipwreck at Malta, then two years preaching unhindered in Rome.
+    label_es: "Viaje - arresto domiciliario (59-62)"
+    name_es: "Viaje a Roma; arresto domiciliario"
+    note_es: "Naufragio en Malta, y luego dos años predicando sin impedimento en Roma."
+    dates_es: "59-62 d. C."
   - label: "Nero's persecution (64)"
     name: The Neronian persecution
     start: 64
     dates: "AD 64"
     note: After the great fire of Rome; tradition places Peter's and Paul's deaths in its wake.
+    label_es: "Persecución de Nerón (64)"
+    name_es: "La persecución de Nerón"
+    note_es: "Tras el gran incendio de Roma; la tradición sitúa la muerte de Pedro y de Pablo a raíz de ella."
+    dates_es: "64 d. C."
   - label: "Fall of Jerusalem (70)"
     name: The fall of Jerusalem
     start: 70
     dates: "AD 70"
     week: 16
     note: The temple destroyed, as Jesus had foretold on the Mount of Olives.
+    label_es: "Caída de Jerusalén (70)"
+    name_es: "La caída de Jerusalén"
+    note_es: "El templo destruido, como Jesús lo había anunciado en el monte de los Olivos."
+    dates_es: "70 d. C."
   - label: "John exiled to Patmos (~95)"
     name: John's exile on Patmos
     start: 95
@@ -279,6 +409,10 @@ church:
     week: 51
     slug: /locations/patmos/
     note: '"I was on the island called Patmos" (Revelation 1:9) -- Revelation is written.'
+    label_es: "Juan desterrado a Patmos (~95)"
+    name_es: "El destierro de Juan en Patmos"
+    note_es: "\"Me encontraba en la isla llamada Patmos\" (Apocalipsis 1:9) -- se escribe el Apocalipsis."
+    dates_es: "~95 d. C."
 
 books:
   - label: "James (~45-48)"
@@ -288,6 +422,10 @@ books:
     dates: "~AD 45-48"
     week: 23
     note: Possibly the earliest New Testament book, from Jesus' brother in Jerusalem.
+    label_es: "Santiago (~45-48)"
+    name_es: "Santiago"
+    note_es: "Posiblemente el primer libro del Nuevo Testamento, escrito por el hermano de Jesús en Jerusalén."
+    dates_es: "~45-48 d. C."
   - label: "Galatians (~48-49)"
     name: Galatians
     start: 48
@@ -295,6 +433,10 @@ books:
     dates: "~AD 48-49"
     week: 25
     note: To the churches of the first journey, around the time of the Jerusalem council.
+    label_es: "Gálatas (~48-49)"
+    name_es: "Gálatas"
+    note_es: "A las iglesias del primer viaje, hacia la época del concilio de Jerusalén."
+    dates_es: "~48-49 d. C."
   - label: "1-2 Thessalonians (~50-51)"
     name: 1-2 Thessalonians
     start: 50
@@ -302,6 +444,10 @@ books:
     dates: "~AD 50-51"
     week: 27
     note: From Corinth on the second journey, months after leaving Thessalonica.
+    label_es: "1-2 Tesalonicenses (~50-51)"
+    name_es: "1-2 Tesalonicenses"
+    note_es: "Desde Corinto en el segundo viaje, meses después de salir de Tesalónica."
+    dates_es: "~50-51 d. C."
   - label: "1-2 Corinthians (~54-56)"
     name: 1-2 Corinthians
     start: 54
@@ -309,12 +455,20 @@ books:
     dates: "~AD 54-56"
     week: 29
     note: From Ephesus and Macedonia during the third journey.
+    label_es: "1-2 Corintios (~54-56)"
+    name_es: "1-2 Corintios"
+    note_es: "Desde Éfeso y Macedonia durante el tercer viaje."
+    dates_es: "~54-56 d. C."
   - label: "Mark (~55-70)"
     name: The Gospel of Mark
     start: 55
     end: 70
     dates: "~AD 55-70"
     note: Widely held the earliest Gospel, carrying Peter's preaching.
+    label_es: "Marcos (~55-70)"
+    name_es: "El Evangelio de Marcos"
+    note_es: "Considerado por muchos el primer Evangelio; recoge la predicación de Pedro."
+    dates_es: "~55-70 d. C."
   - label: "Romans (~57)"
     name: Romans
     start: 56.5
@@ -322,12 +476,20 @@ books:
     dates: "~AD 57"
     week: 35
     note: From Corinth, between the Corinthian letters and the arrest at Jerusalem.
+    label_es: "Romanos (~57)"
+    name_es: "Romanos"
+    note_es: "Desde Corinto, entre las cartas a los corintios y el arresto en Jerusalén."
+    dates_es: "~57 d. C."
   - label: "Matthew - Luke-Acts (~60-85)"
     name: Matthew, Luke, and Acts
     start: 60
     end: 85
     dates: "~AD 60-85"
     note: Scholarly dating spans decades; shown honestly as a wide range.
+    label_es: "Mateo - Lucas-Hechos (~60-85)"
+    name_es: "Mateo, Lucas y Hechos"
+    note_es: "La datación académica abarca décadas; se muestra honestamente como un rango amplio."
+    dates_es: "~60-85 d. C."
   - label: "Prison letters (~60-62)"
     name: Ephesians, Philippians, Colossians, Philemon
     start: 60
@@ -335,6 +497,10 @@ books:
     dates: "~AD 60-62"
     week: 40
     note: From the Roman house arrest at the end of Acts.
+    label_es: "Cartas de la prisión (~60-62)"
+    name_es: "Efesios, Filipenses, Colosenses, Filemón"
+    note_es: "Desde el arresto domiciliario en Roma al final de Hechos."
+    dates_es: "~60-62 d. C."
   - label: "Hebrews (before 70)"
     name: Hebrews
     start: 60
@@ -342,6 +508,10 @@ books:
     dates: "~AD 60-69"
     week: 46
     note: Written while the temple sacrifices still burned -- so before AD 70.
+    label_es: "Hebreos (antes del 70)"
+    name_es: "Hebreos"
+    note_es: "Escrita mientras aún ardían los sacrificios del templo -- así que antes del 70 d. C."
+    dates_es: "~60-69 d. C."
   - label: "Pastorals (~62-67)"
     name: 1 Timothy, Titus, 2 Timothy
     start: 62
@@ -349,6 +519,10 @@ books:
     dates: "~AD 62-67"
     week: 43
     note: After Acts closes; 2 Timothy is Paul's farewell from a final imprisonment.
+    label_es: "Pastorales (~62-67)"
+    name_es: "1 Timoteo, Tito, 2 Timoteo"
+    note_es: "Después del final de Hechos; 2 Timoteo es la despedida de Pablo desde un último encarcelamiento."
+    dates_es: "~62-67 d. C."
   - label: "1-2 Peter (~62-67)"
     name: 1-2 Peter
     start: 62
@@ -356,6 +530,10 @@ books:
     dates: "~AD 62-67"
     week: 48
     note: From Rome ("Babylon"), in the shadow of Nero's persecution.
+    label_es: "1-2 Pedro (~62-67)"
+    name_es: "1-2 Pedro"
+    note_es: "Desde Roma (\"Babilonia\"), a la sombra de la persecución de Nerón."
+    dates_es: "~62-67 d. C."
   - label: "Jude (~65-80)"
     name: Jude
     start: 65
@@ -363,6 +541,10 @@ books:
     dates: "~AD 65-80"
     week: 49
     note: From another brother of Jesus; its date is among the least certain.
+    label_es: "Judas (~65-80)"
+    name_es: "Judas"
+    note_es: "De otro hermano de Jesús; su fecha es de las menos seguras."
+    dates_es: "~65-80 d. C."
   - label: "John's Gospel & letters (~85-95)"
     name: The Gospel and letters of John
     start: 85
@@ -370,6 +552,10 @@ books:
     dates: "~AD 85-95"
     week: 50
     note: The apostle's late testimony from Ephesus.
+    label_es: "Evangelio y cartas de Juan (~85-95)"
+    name_es: "El Evangelio y las cartas de Juan"
+    note_es: "El testimonio tardío del apóstol desde Éfeso."
+    dates_es: "~85-95 d. C."
   - label: "Revelation (~95)"
     name: Revelation
     start: 94
@@ -377,6 +563,10 @@ books:
     dates: "~AD 95"
     week: 51
     note: From Patmos under Domitian -- the New Testament's closing word.
+    label_es: "Apocalipsis (~95)"
+    name_es: "Apocalipsis"
+    note_es: "Desde Patmos bajo Domiciano -- la última palabra del Nuevo Testamento."
+    dates_es: "~95 d. C."
 
 # Where each week sits in time -- drives the "you are here" marker. Each
 # week's overview links to /ntc1y/timeline/#week-NN; the partial renders one

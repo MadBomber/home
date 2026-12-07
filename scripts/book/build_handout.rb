@@ -76,7 +76,7 @@ end
 def week_title(week_dir, english_title)
   return english_title if STUDY.english?
 
-  translated = STUDY.source_dir + week_dir.relative_path_from(STUDY.english_source_dir) + 'overview.md'
+  translated = STUDY.source_dir + week_dir.relative_path_from(STUDY.english_source_dir) + STUDY.source_name('overview.md')
   return english_title unless translated.exist?
 
   tfm, = split_frontmatter(translated)
@@ -269,7 +269,7 @@ end
 # pageBreakBefore in the reference doc, which is what gives each quarter its own
 # page -- an H1 here would push the overview onto a page of its own.
 def render_overview
-  _fm, body = split_frontmatter(STUDY.source_dir + 'index.md')
+  _fm, body = split_frontmatter(STUDY.source_dir + STUDY.source_name('index.md'))
   body = body.gsub(/<%=?.*?%>/m, '')
   body = body.gsub(/\[([^\]\n]+)\]\([^)\n]*\)/, '\1').gsub(/\[([^\]\n]+)\]\(\s*\)/, '\1')
   # Web-only document links are not part of a printed handout.

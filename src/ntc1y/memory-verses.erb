@@ -3,21 +3,28 @@ layout: page
 title: Memory Verses
 study_slug: ntc1y
 permalink: /ntc1y/memory-verses/
+# Rendered once per language, each listing that language's memory verse pages.
+locale: multi
+locale_overrides:
+  es:
+    title: Versículos para memorizar
+    permalink: /es/ntc1y/memory-verses/
 ---
 
-<h2>Memory Verses</h2>
+<h2><%= t("memory_verses.title") %></h2>
 
 <div id="mv-progress-summary"></div>
 
 <%
   _mvs = site.resources
     .select { |r| r.data[:study_slug] == data.study_slug && r.data[:type] == "memory_verse" }
+    .select { |r| r.data[:locale].to_s == site.locale.to_s }  # this page's language only
     .sort_by { |r| r.data[:week].to_i }
 %>
 
 <table class="mv-verses-table">
   <thead>
-    <tr><th>Week</th><th>Verse</th><th>Reference</th><th></th></tr>
+    <tr><th><%= t("memory_verses.week") %></th><th><%= t("memory_verses.verse") %></th><th><%= t("memory_verses.reference") %></th><th></th></tr>
   </thead>
   <tbody>
     <% _mvs.each do |mv| %>
@@ -30,11 +37,12 @@ permalink: /ntc1y/memory-verses/
     %>
     <tr>
       <td><a href="<%= _mv_url %>"><%= _week %></a></td>
-      <td>"<%= _verse %>"</td>
+      <%# A verse that is itself quoted speech (NBLA «…») carries its own marks. %>
+      <td><% if _verse.to_s.start_with?("«") %><%= _verse %><% else %>"<%= _verse %>"<% end %></td>
       <td><%= _reference %> (<%= _trans %>)</td>
       <td class="mv-row-actions">
-        <button class="mv-listen-btn dmv-icon-btn" data-reference="<%= _reference %>" data-verse="<%= _verse %>" aria-label="Listen to verse" data-tooltip="Listen to verse"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg></button>
-        <a href="<%= _mv_url %>" class="dmv-icon-btn" aria-label="Memory verse page" data-tooltip="Memory verse page"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg></a>
+        <button class="mv-listen-btn dmv-icon-btn" data-reference="<%= _reference %>" data-verse="<%= _verse %>" aria-label="<%= t("study.mv_listen_tip") %>" data-tooltip="<%= t("study.mv_listen_tip") %>"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg></button>
+        <a href="<%= _mv_url %>" class="dmv-icon-btn" aria-label="<%= t("study.mv_page_tip") %>" data-tooltip="<%= t("study.mv_page_tip") %>"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg></a>
       </td>
     </tr>
     <% end %>

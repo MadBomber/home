@@ -1,0 +1,27 @@
+<%
+  # One group of timeline events as a linked list -- the accessible text
+  # version of the graphic. Render from a timeline page with the study slug
+  # and the group's key in timeline.yml:
+  #   render "timeline_list", study: data.study_slug, group: :emperors
+  #
+  # Names, notes and dates come in the page's language (name_es beside name,
+  # and so on), English when a translation is missing; character and
+  # location links and the "Read in Week N" links stay in that language too
+  # wherever the page exists in it.
+
+  tl_data = site.data.send(study.to_s.gsub("-", "_"))
+  tl_lang = site.locale.to_s
+  tl_text = ->(ev, key) { ev[:"#{key}_#{tl_lang}"] || ev[key] }
+  wp      = tl_data.week_phases
+
+  week_url = ->(wk) do
+    sec = wp[wk] || wp[wk.to_s] || wp[wk.to_i]
+    relative_url localized_path("/#{study}/#{sec}/week-#{format('%02d', wk.to_i)}/overview/")
+  end
+%>
+<ul class="location-index">
+<% tl_data.timeline[group].each do |ev| %>
+  <% name = tl_text.(ev, :name) || tl_text.(ev, :label) %>
+  <li><% if ev[:slug] %><a href="<%= relative_url localized_path(ev[:slug]) %>"><strong><%= name %></strong></a><% else %><strong><%= name %></strong><% end %> <span class="tl-dates">(<%= tl_text.(ev, :dates) %>)</span><% if ev[:note] %> -- <%= tl_text.(ev, :note) %><% end %><% if ev[:week] %> <a class="tl-week-link" href="<%= week_url.(ev[:week]) %>"><%= t("timeline.read_in_week", week: ev[:week]) %></a><% end %></li>
+<% end %>
+</ul>

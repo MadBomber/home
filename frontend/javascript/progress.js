@@ -1,3 +1,9 @@
+import { loadMessages } from "./messages.js"
+
+// Every word this script shows comes from progress_js in src/_locales, injected
+// by default.erb as #progress-messages in the page's language.
+const { msg } = loadMessages("progress-messages")
+
 // --- Storage keys (derived from injected study config) ---
 
 function getStoragePrefix() {
@@ -124,9 +130,16 @@ function weekSectionSlug(week) {
   return section ? section.slug : ""
 }
 
+// "/es" on a Spanish page, "" on an English one, as in search.js. A study page
+// exists in a language only when the whole study does, so links built from a
+// Spanish study page can always stay Spanish.
+function localePrefix(lang = document.documentElement.lang) {
+  return !lang || lang === "en" ? "" : `/${lang}`
+}
+
 function studyPrefix() {
   const slug = getStudySlug()
-  return slug ? `/${slug}` : ""
+  return slug ? `${localePrefix()}/${slug}` : ""
 }
 
 function weekPath(week) {
@@ -157,14 +170,14 @@ function itemSequence() {
 
   for (const section of sections) {
     const sNum = section.number
-    items.push({ type: "section", section: sNum, key: sectionKey(sNum), label: `Section ${sNum} Overview` })
+    items.push({ type: "section", section: sNum, key: sectionKey(sNum), label: msg("section_item", { section: sNum }) })
 
     for (let w = section.weeks_start; w <= section.weeks_end; w++) {
-      items.push({ type: "overview", week: w, key: weekOverviewKey(w), label: `Week ${w} Overview` })
+      items.push({ type: "overview", week: w, key: weekOverviewKey(w), label: msg("overview_item", { week: w }) })
       for (let d = 1; d <= 5; d++) {
-        items.push({ type: "day", week: w, day: d, key: dayKey(w, d), label: `Week ${w}, Day ${d}` })
+        items.push({ type: "day", week: w, day: d, key: dayKey(w, d), label: msg("day_item", { week: w, day: d }) })
       }
-      items.push({ type: "discussion", week: w, key: discussionKey(w), label: `Week ${w} Discussion` })
+      items.push({ type: "discussion", week: w, key: discussionKey(w), label: msg("discussion_item", { week: w }) })
     }
   }
   return items
@@ -186,7 +199,7 @@ function findNextReading() {
 
 function formatDate(dateStr) {
   const d = new Date(dateStr + "T00:00:00")
-  return d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" })
+  return d.toLocaleDateString(document.documentElement.lang || "en", { month: "short", day: "numeric", year: "numeric" })
 }
 
 function createCheckbox(checked) {
@@ -237,10 +250,10 @@ function addMarkCompleteButton(container, storageKey) {
 
 function updateButton(btn, isComplete) {
   if (isComplete) {
-    btn.textContent = "Completed"
+    btn.textContent = msg("completed")
     btn.classList.add("completed")
   } else {
-    btn.textContent = "Mark Complete"
+    btn.textContent = msg("mark_complete")
     btn.classList.remove("completed")
   }
 }
@@ -258,20 +271,20 @@ function enhanceHomePage() {
     if (next) {
       card.href = itemUrl(next)
       card.innerHTML =
-        `<span class="todays-study-label">Today's Study</span>` +
+        `<span class="todays-study-label">${msg("todays_study")}</span>` +
         `<span class="todays-study-detail">${next.label}</span>`
 
       const count = completedItemCount()
       if (count > 0) {
         const pct = Math.round((count / totalItems) * 100)
         card.innerHTML +=
-          `<span class="todays-study-progress">${count} of ${totalItems} steps complete (${pct}%)</span>`
+          `<span class="todays-study-progress">${msg("steps", { count, total: totalItems, pct })}</span>`
       }
     } else {
       card.href = "#"
       card.innerHTML =
-        `<span class="todays-study-label">Study Complete!</span>` +
-        `<span class="todays-study-detail">You have finished the entire study</span>`
+        `<span class="todays-study-label">${msg("study_complete")}</span>` +
+        `<span class="todays-study-detail">${msg("study_complete_detail")}</span>`
     }
 
     container.appendChild(card)
@@ -299,7 +312,7 @@ function enhanceHomePage() {
     headerRow.insertBefore(thCheck, headerRow.firstChild)
 
     const thDate = document.createElement("th")
-    thDate.textContent = "Completed"
+    thDate.textContent = msg("completed")
     headerRow.appendChild(thDate)
 
     const tbody = table.querySelector("tbody")
@@ -314,17 +327,17 @@ function enhanceHomePage() {
       sCheckTd.classList.add("progress-cell")
       const sCb = createCheckbox(!!sectionDate)
       sCb.disabled = true
-      sCb.title = sectionDate ? "Section overview complete" : "Read the section overview to check this off"
+      sCb.title = sectionDate ? msg("section_done") : msg("section_todo")
       sCheckTd.appendChild(sCb)
 
       const sNumTd = document.createElement("td")
       sNumTd.textContent = ""
 
       const sTitleTd = document.createElement("td")
-      sTitleTd.innerHTML = `<a href="${BASE_PATH}${studyPrefix()}/${sectionSlug(sectionNum)}/">Section Overview</a>`
+      sTitleTd.innerHTML = `<a href="${BASE_PATH}${studyPrefix()}/${sectionSlug(sectionNum)}/">${msg("section_overview")}</a>`
 
       const sLinkTd = document.createElement("td")
-      sLinkTd.innerHTML = `<a href="${BASE_PATH}${studyPrefix()}/${sectionSlug(sectionNum)}/">Read</a>`
+      sLinkTd.innerHTML = `<a href="${BASE_PATH}${studyPrefix()}/${sectionSlug(sectionNum)}/">${msg("read")}</a>`
 
       const sDateTd = document.createElement("td")
       sDateTd.classList.add("progress-date-cell")
@@ -351,7 +364,7 @@ function enhanceHomePage() {
       checkTd.classList.add("progress-cell")
       const cb = createCheckbox(!!completionDate)
       cb.disabled = true
-      cb.title = completionDate ? "All 7 items complete" : "Complete all items in this week"
+      cb.title = completionDate ? msg("week_done", { count: 7 }) : msg("week_todo")
       checkTd.appendChild(cb)
       row.insertBefore(checkTd, row.firstChild)
 
@@ -389,7 +402,7 @@ function enhanceWeekPage(weekNum) {
     headerRow.insertBefore(thCheck, headerRow.firstChild)
 
     const thDate = document.createElement("th")
-    thDate.textContent = "Completed"
+    thDate.textContent = msg("completed")
     headerRow.appendChild(thDate)
   }
 
@@ -469,7 +482,7 @@ function enhanceMemoryVersesIndex() {
     bar.classList.add("mv-progress-bar-container")
     bar.innerHTML =
       `<div class="mv-progress-info">` +
-      `<strong>${memorized}</strong> of <strong>${totalWeeks}</strong> verses memorized (${pct}%)` +
+      msg("verses_memorized_html", { count: memorized, total: totalWeeks, pct }) +
       `</div>` +
       `<div class="mv-progress-track">` +
       `<div class="mv-progress-fill" style="width: ${pct}%"></div>` +
@@ -487,7 +500,7 @@ function enhanceMemoryVersesIndex() {
     headerRow.insertBefore(thCheck, headerRow.firstChild)
 
     const thDate = document.createElement("th")
-    thDate.textContent = "Memorized"
+    thDate.textContent = msg("memorized")
     headerRow.appendChild(thDate)
 
     const rows = table.querySelectorAll("tbody tr")
@@ -535,7 +548,7 @@ function enhanceMemoryVersesIndex() {
     }
     const pct = tw > 0 ? Math.round((memorized / tw) * 100) : 0
     const info = document.querySelector(".mv-progress-info")
-    if (info) info.innerHTML = `<strong>${memorized}</strong> of <strong>${tw}</strong> verses memorized (${pct}%)`
+    if (info) info.innerHTML = msg("verses_memorized_html", { count: memorized, total: tw, pct })
     const fill = document.querySelector(".mv-progress-fill")
     if (fill) fill.style.width = `${pct}%`
   }

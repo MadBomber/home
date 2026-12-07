@@ -48,7 +48,10 @@
   end
 
   _section_slug  = _cur_section&.[]("slug")
-  _section_title = _cur_section&.[]("title")
+  # A section's title in the page's language (title_es in study_config.yml),
+  # English when the study has none.
+  _sec_title     = ->(sec) { sec["title_#{site.locale}"] || sec["title"] }
+  _section_title = _cur_section && _sec_title.(_cur_section)
 
   _chevron = '<svg class="bc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>'
 
@@ -94,7 +97,7 @@
               ""
             end
           %>
-          <li><a href="<%= relative_url "/#{study["slug"]}/" %>"<%== _study_aria %>><%= _title_of.call(study) %></a></li>
+          <li><a href="<%= relative_url localized_path("/#{study["slug"]}/") %>"<%== _study_aria %>><%= _title_of.call(study) %></a></li>
         <% end %>
       </ul>
     </li>
@@ -115,7 +118,7 @@
               ""
             end
           %>
-          <li><a href="<%= relative_url "#{_study_pfx}/#{sec["slug"]}/" %>"<%== _sec_aria %>><%= sec["title"] %></a></li>
+          <li><a href="<%= relative_url localized_path("#{_study_pfx}/#{sec["slug"]}/") %>"<%== _sec_aria %>><%= _sec_title.(sec) %></a></li>
         <% end %>
       </ul>
     </li>
@@ -130,7 +133,7 @@
       </button>
       <ul class="bc-dropdown">
         <% _section_weeks.each do |w| %>
-          <li><a href="<%= relative_url "#{_study_pfx}/#{_section_slug}/week-#{'%02d' % w}/overview/" %>"<%== ' aria-current="true"' if w == _week %>><%= t("breadcrumb.week", week: w) %></a></li>
+          <li><a href="<%= relative_url localized_path("#{_study_pfx}/#{_section_slug}/week-#{'%02d' % w}/overview/") %>"<%== ' aria-current="true"' if w == _week %>><%= t("breadcrumb.week", week: w) %></a></li>
         <% end %>
       </ul>
     </li>
@@ -142,7 +145,7 @@
       </button>
       <ul class="bc-dropdown">
         <% _day_pages.each do |label, path| %>
-          <li><a href="<%= relative_url path %>"<%== ' aria-current="page"' if label == _page_label %>><%= label %></a></li>
+          <li><a href="<%= relative_url localized_path(path) %>"<%== ' aria-current="page"' if label == _page_label %>><%= label %></a></li>
         <% end %>
       </ul>
     </li>

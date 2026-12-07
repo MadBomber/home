@@ -15,11 +15,14 @@
 %>
 <% unless slugs.empty? %>
 <section class="character-locations">
-  <h2>Key Locations</h2>
+  <h2><%= t("study.key_locations") %></h2>
   <ul class="location-index">
     <% slugs.each do |slug| %>
       <%
-        loc = site.collections.pages.resources.find { |r| r.relative_url == "/locations/#{slug}/" }
+        # The location page in this page's language, so its title and blurb
+        # are too; English when that location has no translation.
+        loc_url = "#{site.base_path.to_s.chomp('/')}#{localized_path("/locations/#{slug}/")}"
+        loc = site.collections.pages.resources.find { |r| r.relative_url == loc_url }
         next unless loc
       %>
       <li>

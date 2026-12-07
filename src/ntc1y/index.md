@@ -29,4 +29,6 @@ See [How to Use](<%= relative_url '/documents/how-to-use/' %>) for practical gui
 - [How to Use](<%= relative_url '/documents/how-to-use/' %>)
 - [Journaling](<%= relative_url '/documents/journaling/' %>)
 - [Reading Plan (PDF)](<%= relative_url '/downloads/ntc1y-handout.pdf' %>)
+- [Reading Plan (printable page)](<%= relative_url '/ntc1y/reading-plan/' %>)
+- [Memory Verses](<%= relative_url '/ntc1y/memory-verses/' %>)
 - [Topic Index](<%= relative_url '/ntc1y/tags/' %>)

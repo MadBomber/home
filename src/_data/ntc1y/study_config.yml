@@ -11,36 +11,42 @@ discussions:
 sections:
   - number: 1
     title: "The Coming of Christ"
+    title_es: "La venida de Cristo"
     slug: "section-01"
     weeks_start: 1
     weeks_end: 4
 
   - number: 2
     title: "Galilean Ministry"
+    title_es: "El ministerio en Galilea"
     slug: "section-02"
     weeks_start: 5
     weeks_end: 11
 
   - number: 3
     title: "Road to Jerusalem"
+    title_es: "Camino a Jerusalén"
     slug: "section-03"
     weeks_start: 12
     weeks_end: 16
 
   - number: 4
     title: "Passion and Resurrection"
+    title_es: "Pasión y resurrección"
     slug: "section-04"
     weeks_start: 17
     weeks_end: 20
 
   - number: 5
     title: "The Early Church"
+    title_es: "La iglesia primitiva"
     slug: "section-05"
     weeks_start: 21
     weeks_end: 41
 
   - number: 6
     title: "Letters and Revelation"
+    title_es: "Cartas y Apocalipsis"
     slug: "section-06"
     weeks_start: 42
     weeks_end: 52

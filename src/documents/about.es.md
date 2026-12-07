@@ -42,7 +42,7 @@ En las páginas en español, las citas bíblicas provienen de la **Nueva Biblia 
 
 LampLight.Guide publica dos tipos de contenido, y funcionan de manera distinta.
 
-**Los estudios bíblicos** son planes de lectura estructurados, organizados en secciones, semanas y lecturas diarias. Avanzas por un estudio un día a la vez, y el sitio recuerda dónde vas y lo que has escrito. Por ahora, los estudios están disponibles solo en inglés.
+**Los estudios bíblicos** son planes de lectura estructurados, organizados en secciones, semanas y lecturas diarias. Avanzas por un estudio un día a la vez, y el sitio recuerda dónde vas y lo que has escrito.
 
 **Los ensayos** son artículos individuales sobre las Escrituras, la teología y la vida cristiana. Cada uno puede leerse por sí solo. Muchos pertenecen además a una colección, un conjunto de ensayos relacionados pensados para leerse en orden. Los ensayos están en la página **[Ensayos](/es/blog/)**.
 
@@ -71,7 +71,7 @@ Todo lo que haces en este sitio (notas, entradas del diario, progreso, ajustes) 
 
 ## Privacidad
 
-Este sitio no recopila datos personales. Tu progreso, tus entradas del diario y tus preferencias viven en el almacenamiento local de tu navegador y nunca se transmiten al servidor de LampLight.Guide. La [Política de privacidad](/privacy_policy/) (en inglés) tiene los detalles, incluidos los servicios externos de los que dependen algunas funciones y lo que esas empresas pueden ver.
+Este sitio no recopila datos personales. Tu progreso, tus entradas del diario y tus preferencias viven en el almacenamiento local de tu navegador y nunca se transmiten al servidor de LampLight.Guide. La [Política de privacidad](/es/privacy_policy/) tiene los detalles, incluidos los servicios externos de los que dependen algunas funciones y lo que esas empresas pueden ver.
 
 ---
 

@@ -20,7 +20,7 @@ Galatia takes its name from Gauls -- Celtic tribes who crossed into Asia Minor i
 
 Paul's letter to them is the angriest and most urgent thing he ever wrote: no thanksgiving, straight to "I am astonished that you are so quickly deserting him who called you" (Galatians 1:6). Teachers had arrived insisting that Gentile converts be circumcised and keep the law. Paul saw the gospel itself at stake, and answered with his own story, the showdown at Antioch, Abraham's faith, the allegory of Sinai and the Jerusalem above, and the letter's beating heart: "For freedom Christ has set us free" (Galatians 5:1).
 
-He crossed the region again on the second and third journeys, "strengthening all the disciples" (Acts 16:6; 18:23), and Peter later wrote to believers there too (1 Peter 1:1). The plateau's scattered farm towns and long horizons were the seedbed of the doctrine of justification by faith.
+He crossed the region again on the second and third journeys (Acts 16:6), "strengthening all the disciples" (Acts 18:23), and Peter later wrote to believers there too (1 Peter 1:1). The plateau's scattered farm towns and long horizons were the seedbed of the doctrine of justification by faith.
 
 ## In the New Testament
 

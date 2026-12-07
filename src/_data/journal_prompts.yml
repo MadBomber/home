@@ -7,7 +7,8 @@
 #
 # name_es and prompts_es are the same in Spanish, for /es/documents/journaling/.
 # Keep prompts_es in the same order and of the same length as prompts. The
-# journal page itself is English and reads only prompts.
+# journal page reads the list in its own language: prompts on English pages,
+# prompts_es on Spanish ones.
 
 groups:
 - id: daily

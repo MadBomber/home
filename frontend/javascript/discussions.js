@@ -35,7 +35,8 @@ function loadGiscus() {
   script.setAttribute("data-emit-metadata",   "0")
   script.setAttribute("data-input-position",  "top")
   script.setAttribute("data-theme",           theme)
-  script.setAttribute("data-lang",            "en")
+  // giscus shows its own interface in the page's language (it supports "es").
+  script.setAttribute("data-lang",            document.documentElement.lang || "en")
   script.setAttribute("data-loading",         "lazy")
   script.crossOrigin = "anonymous"
   script.async = true

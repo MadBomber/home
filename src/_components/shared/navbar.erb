@@ -6,7 +6,7 @@
   <div class="site-top-right">
     <header class="site-header">
       <% if study_slug && study_title %>
-        <a href="<%= relative_url "#{study_prefix}/" %>" class="site-brand site-brand-study"><%= study_title %></a>
+        <a href="<%= relative_url localized_url("#{study_prefix}/") %>" class="site-brand site-brand-study"><%= study_title %></a>
       <% else %>
         <a href="<%= relative_url localized_url('/') %>" class="site-brand"><%= @metadata.title %></a>
       <% end %>
@@ -46,7 +46,7 @@
           <a href="../memory-verse/" class="toolbar-icon"><%= t("nav.verse") %></a>
         <% end %>
         <% if @resource.data[:week] && @resource.data[:day] %>
-          <a href="<%= relative_url "#{study_prefix}/journal/" %>?week=<%= @resource.data[:week] %>&day=<%= @resource.data[:day] %>&reading=<%= ERB::Util.url_encode(Array(@resource.data[:reading]).join("; ")) %>&title=<%= ERB::Util.url_encode(@resource.data[:title].to_s) %>" target="_blank" class="toolbar-icon" data-feature="journal"><%= t("nav.journal") %></a>
+          <a href="<%= relative_url localized_url("#{study_prefix}/journal/") %>?week=<%= @resource.data[:week] %>&day=<%= @resource.data[:day] %>&reading=<%= ERB::Util.url_encode(Array(@resource.data[:reading]).join("; ")) %>&title=<%= ERB::Util.url_encode(@resource.data[:title].to_s) %>" target="_blank" class="toolbar-icon" data-feature="journal"><%= t("nav.journal") %></a>
         <% end %>
         <button class="toolbar-icon toolbar-speak-btn" data-feature="speak"><%= t("nav.speak") %></button>
         <a href="#" id="toolbar-share-email" class="toolbar-icon" data-feature="group"><%= t("nav.share") %></a>

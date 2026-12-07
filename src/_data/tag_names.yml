@@ -159,3 +159,621 @@ es:
   wholeness: integridad
   worship: adoración
   zechariah: Zacarías
+
+  # The New Testament study's topics (src/ntc1y/tags/). After adding a tag to
+  # a day page, add its name here and rerun `ruby scripts/tags.rb src/ntc1y`.
+  "144000": los 144 000
+  2-john: 2 Juan
+  3-john: 3 Juan
+  "666": "666"
+  abba: Abba
+  abel: Abel
+  abiding: permanecer
+  abraham: Abraham
+  action: acción
+  adam-christ: Adán y Cristo
+  adoption: adopción
+  advocate: Abogado
+  affliction: aflicción
+  agabus: Agabo
+  agony: agonía
+  agrippa: Agripa
+  almost-persuaded: casi persuadido
+  ananias: Ananías
+  ananias-sapphira: Ananías y Safira
+  anchor: ancla
+  anna: Ana
+  annunciation: anunciación
+  anointing: unción
+  antichrist: anticristo
+  antioch: Antioquía
+  anxiety: ansiedad
+  apocalyptic: apocalíptica
+  apollos: Apolos
+  apostles: apóstoles
+  apostolic-authority: autoridad apostólica
+  apostolic-example: ejemplo apostólico
+  apostolic-suffering: sufrimiento apostólico
+  appeal-to-caesar: apelación al César
+  appearing: manifestación
+  approved-workman: obrero aprobado
+  aquila-priscilla: Aquila y Priscila
+  areopagus: Areópago
+  armor-of-god: armadura de Dios
+  arrest: arresto
+  artemis-riot: alboroto de Artemisa
+  ascension: ascensión
+  athens: Atenas
+  authorities: autoridades
+  babylon: Babilonia
+  balaam: Balaam
+  baptism: bautismo
+  barabbas: Barrabás
+  barnabas: Bernabé
+  beast: la bestia
+  beatitudes: bienaventuranzas
+  beelzebul: Beelzebú
+  benedictus: Benedictus
+  berea: Berea
+  bethlehem: Belén
+  better-covenant: un mejor pacto
+  birth-narratives: relatos del nacimiento
+  birth-of-jesus: nacimiento de Jesús
+  blasphemy: blasfemia
+  blessed-hope: la esperanza bienaventurada
+  blindness: ceguera
+  blood: sangre
+  boasting: jactancia
+  body-as-temple: el cuerpo como templo
+  body-of-christ: cuerpo de Cristo
+  boldness: valentía
+  born-again: nacer de nuevo
+  bowls: las copas
+  bread-of-life: pan de vida
+  brothers: hermanos
+  building-materials: materiales de construcción
+  burden-bearing: llevar las cargas
+  burial: sepultura
+  busybodies: entremetidos
+  caesarea: Cesarea
+  caiaphas: Caifás
+  cain: Caín
+  calling: llamamiento
+  calling-disciples: llamamiento de los discípulos
+  cana: Caná
+  capernaum: Capernaúm
+  centurion: centurión
+  children: niños
+  children-of-god: hijos de Dios
+  children-of-light: hijos de luz
+  christ-and-church: Cristo y la iglesia
+  christ-crucified: Cristo crucificado
+  christ-example: el ejemplo de Cristo
+  christ-hymn: himno a Cristo
+  christian-freedom: libertad cristiana
+  christian-identity: identidad cristiana
+  christian-liberty: libertad cristiana
+  christology: cristología
+  church-care: cuidado de la iglesia
+  church-discipline: disciplina en la iglesia
+  church-leadership: liderazgo en la iglesia
+  circumcision: circuncisión
+  citizenship-heaven: ciudadanía en los cielos
+  clean-unclean: limpio e inmundo
+  cloud-of-witnesses: nube de testigos
+  come-lord-jesus: ven, Señor Jesús
+  comfort: consuelo
+  community: comunidad
+  compassion: compasión
+  confession: confesión
+  conspiracy: conspiración
+  consuming-fire: fuego consumidor
+  contend: contender por la fe
+  contentment: contentamiento
+  contextual-evangelism: evangelización en contexto
+  controversies: controversias
+  controversy: controversia
+  conversion: conversión
+  corinth: Corinto
+  corinthians: corintios
+  cornelius: Cornelio
+  cosmic-christology: cristología cósmica
+  cost-of-discipleship: el costo del discipulado
+  courage: valor
+  crete: Creta
+  crown: corona
+  crucifixion: crucifixión
+  cyprus: Chipre
+  damascus: Damasco
+  damascus-road: camino a Damasco
+  darkness: tinieblas
+  davidic-line: linaje de David
+  day-of-the-lord: el día del Señor
+  deacons: diáconos
+  death: muerte
+  death-defeated: la muerte vencida
+  deception: engaño
+  defense-of-hope: razón de la esperanza
+  deity-of-christ: deidad de Cristo
+  demoniacs: endemoniados
+  denial: negación
+  derbe: Derbe
+  devil: diablo
+  disciples: discípulos
+  discipleship-cost: el costo del discipulado
+  discipline: disciplina
+  divine-justice: justicia divina
+  divine-providence: providencia divina
+  divinity-of-christ: divinidad de Cristo
+  division: división
+  divisions: divisiones
+  divorce: divorcio
+  doers: hacedores de la palabra
+  door-knock: Cristo a la puerta
+  doxology: doxología
+  dragon: el dragón
+  draw-near: acercarse
+  early-church-network: la red de la iglesia primitiva
+  earthquake: terremoto
+  egypt: Egipto
+  elders: ancianos
+  elizabeth: Elisabet
+  emmanuel: Emanuel
+  emmaus-road: camino a Emaús
+  endurance: perseverancia
+  enoch: Enoc
+  enthronement: entronización
+  ephesian-elders: los ancianos de Éfeso
+  ephesus: Éfeso
+  ethiopian-eunuch: el eunuco etíope
+  eunice: Eunice
+  eutychus: Eutico
+  evil: el mal
+  exaltation: exaltación
+  exorcism: exorcismo
+  extraordinary-miracles: milagros extraordinarios
+  eyewitness: testigo ocular
+  faith-and-works: fe y obras
+  faith-love-hope: fe, amor y esperanza
+  falling-away: apostasía
+  family: familia
+  farewell: despedida
+  farewell-discourse: discurso de despedida
+  fasting: ayuno
+  fathers-house: la casa del Padre
+  favoritism: favoritismo
+  fear: temor
+  fearless-confession: confesión sin temor
+  feeding-5000: alimentación de los cinco mil
+  feeding-miracles: multiplicación de los panes
+  felix: Félix
+  fellowship: comunión
+  festival-of-dedication: fiesta de la Dedicación
+  festival-of-tabernacles: fiesta de los Tabernáculos
+  festus: Festo
+  fiery-ordeal: fuego de prueba
+  first-missionary-journey: primer viaje misionero
+  flesh-vs-spirit: la carne y el Espíritu
+  flood: el diluvio
+  foolishness-of-god: la locura de Dios
+  fools-for-christ: insensatos por causa de Cristo
+  foot-washing: lavamiento de pies
+  foundation: fundamento
+  four-horsemen: los cuatro jinetes
+  four-living-creatures: los cuatro seres vivientes
+  freedom-in-christ: libertad en Cristo
+  fruit-of-spirit: fruto del Espíritu
+  fullness-of-deity: la plenitud de la Deidad
+  gabriel: Gabriel
+  galilee: Galilea
+  gallio: Galión
+  gamaliel: Gamaliel
+  genealogy: genealogía
+  generosity: generosidad
+  gentile-inclusion: los gentiles incluidos
+  gentile-mission: misión a los gentiles
+  gethsemane: Getsemaní
+  glory-of-christ: gloria de Cristo
+  god-breathed: inspirada por Dios
+  god-is-love: Dios es amor
+  godliness: piedad
+  gods-temple: templo de Dios
+  golden-rule: la regla de oro
+  good-fight: la buena batalla
+  good-samaritan: el buen samaritano
+  good-shepherd: el buen pastor
+  good-works: buenas obras
+  gospel-advance: el avance del evangelio
+  gospel-of-john: Evangelio de Juan
+  gratitude: gratitud
+  great-banquet: la gran cena
+  great-commission: la Gran Comisión
+  great-multitude: la gran multitud
+  greetings: saludos
+  grief: dolor
+  grief-to-joy: de la tristeza al gozo
+  growth: crecimiento
+  guard-deposit: guardar el depósito
+  guardian: guardián
+  hagar-sarah: Agar y Sara
+  hardened-hearts: corazones endurecidos
+  harvest: cosecha
+  healing: sanidad
+  heavenly-tabernacle: el tabernáculo celestial
+  heavenly-worship: adoración celestial
+  hemorrhage: flujo de sangre
+  herod: Herodes
+  heroes: héroes de la fe
+  hidden-treasure: el tesoro escondido
+  high-priest: sumo sacerdote
+  high-priestly-prayer: oración sacerdotal
+  holy: santo
+  holy-spirit-guidance: guía del Espíritu Santo
+  holy-spirit-revelation: revelación del Espíritu Santo
+  hospitality: hospitalidad
+  house-arrest: arresto domiciliario
+  household-code: deberes de la familia
+  i-am-sayings: los «Yo soy»
+  iconium: Iconio
+  idleness: ociosidad
+  imprisonment: encarcelamiento
+  inheritance: herencia
+  injustice: injusticia
+  inner-beauty: belleza interior
+  intercession: intercesión
+  invitation: invitación
+  isaiah-53: Isaías 53
+  israel: Israel
+  israel-history: historia de Israel
+  it-is-finished: «¡Consumado es!»
+  jailer-converted: la conversión del carcelero
+  jairus: Jairo
+  jerusalem-council: concilio de Jerusalén
+  jesus-childhood: la niñez de Jesús
+  jesus-identity: la identidad de Jesús
+  jew-gentile-unity: unidad de judíos y gentiles
+  john-the-baptist: Juan el Bautista
+  joseph: José
+  joy: gozo
+  joy-in-affliction: gozo en la aflicción
+  judging: juzgar
+  justification: justificación
+  justification-by-faith: justificación por la fe
+  kenosis: kénosis
+  kept: guardados
+  kingdom: reino
+  kingdom-ethics: la ética del reino
+  kingdom-preaching: predicación del reino
+  knowing-christ: conocer a Cristo
+  lamb: el Cordero
+  lamb-of-god: Cordero de Dios
+  lament-over-jerusalem: lamento sobre Jerusalén
+  laodicea: Laodicea
+  last-days: los últimos días
+  lazarus: Lázaro
+  least-of-these: los más pequeños
+  legalism: legalismo
+  legion: Legión
+  leper: leproso
+  levi: Leví
+  light: luz
+  light-darkness: luz y tinieblas
+  light-of-the-world: luz del mundo
+  lion-of-judah: León de la tribu de Judá
+  little-scroll: el librito
+  living-hope: esperanza viva
+  living-sacrifice: sacrificio vivo
+  living-stones: piedras vivas
+  living-water: agua viva
+  living-word: la Palabra viva
+  locusts: langostas
+  logos: Logos
+  lois: Loida
+  lords-prayer: Padre nuestro
+  lords-supper: Cena del Señor
+  lost-coin: la moneda perdida
+  lost-sheep: la oveja perdida
+  love-chapter: el capítulo del amor
+  love-enemies: amar a los enemigos
+  love-of-world: amor al mundo
+  lydia: Lidia
+  lystra: Listra
+  macedonian-call: el llamado de Macedonia
+  magi: los magos
+  magic-renounced: renuncia a la magia
+  magnificat: Magníficat
+  malta: Malta
+  man-of-lawlessness: el hombre de pecado
+  marriage: matrimonio
+  marriage-supper: la cena de las bodas
+  mars-hill: el Areópago
+  martyrdom: martirio
+  martyrs: mártires
+  mary: María
+  mary-magdalene: María Magdalena
+  mary-martha: Marta y María
+  matthias: Matías
+  maturity: madurez
+  mediator: Mediador
+  melchizedek: Melquisedec
+  messianic-secret: el secreto mesiánico
+  michael: Miguel
+  miletus: Mileto
+  millennium: milenio
+  minas: las minas
+  mind-of-christ: la mente de Cristo
+  ministry: ministerio
+  ministry-integrity: integridad en el ministerio
+  miracle: milagro
+  miraculous-catch: la pesca milagrosa
+  mission: misión
+  missionary-strategy: estrategia misionera
+  mocking: burla
+  model-church: una iglesia modelo
+  money: dinero
+  moses: Moisés
+  mustard-seed: grano de mostaza
+  mutual-love: amor mutuo
+  mystery: misterio
+  mystery-of-godliness: el misterio de la piedad
+  narrow-door: la puerta estrecha
+  nazareth: Nazaret
+  nazarite-vow: voto de nazareo
+  nazirite-vow: voto de nazareo
+  new-commandment: mandamiento nuevo
+  new-creation: nueva creación
+  new-humanity: nueva humanidad
+  new-jerusalem: la nueva Jerusalén
+  new-self: el nuevo hombre
+  new-wine: vino nuevo
+  nicodemus: Nicodemo
+  noah: Noé
+  nursing-mother: madre que cría
+  oath: juramento
+  obsolete: lo que envejece
+  olive-tree: el olivo
+  olivet-discourse: sermón del monte de los Olivos
+  once-for-all: una vez para siempre
+  onesimus: Onésimo
+  open-ending: un final abierto
+  outside-the-camp: fuera del campamento
+  overcome-the-world: vencer al mundo
+  overcomers: vencedores
+  overcoming: vencer
+  overseers: obispos
+  parable: parábola
+  parables-of-grace: parábolas de la gracia
+  paralytic: paralítico
+  partnership: participación en el evangelio
+  passion-prediction: anuncio de la Pasión
+  pastoral-care: cuidado pastoral
+  pastoral-charge: encargo pastoral
+  patience: paciencia
+  paul: Pablo
+  paul-conversion: la conversión de Pablo
+  paul-death: la muerte de Pablo
+  paul-defense: la defensa de Pablo
+  paul-to-jerusalem: Pablo sube a Jerusalén
+  paul-trials: los juicios de Pablo
+  paul-vision: la visión de Pablo
+  paul-voyage: el viaje de Pablo a Roma
+  peace: paz
+  pearl: la perla
+  pentecost: Pentecostés
+  perfect-love: el perfecto amor
+  pergamum: Pérgamo
+  permanent: permanente
+  persecution: persecución
+  perseverance: perseverancia
+  persistence: insistencia
+  peter-confession: la confesión de Pedro
+  peter-confronted: Pedro confrontado
+  peter-restored: Pedro restaurado
+  pharisees: fariseos
+  philadelphia: Filadelfia
+  philemon: Filemón
+  philip: Felipe
+  philippi: Filipos
+  philosophy: filosofía
+  phoebe: Febe
+  pilate: Pilato
+  pioneer: Autor de la salvación
+  pisidian-antioch: Antioquía de Pisidia
+  plagues: plagas
+  plot: complot
+  political-calculation: cálculo político
+  power: poder
+  preach-the-word: predica la palabra
+  pressing-on: proseguir a la meta
+  priesthood: sacerdocio
+  priscilla: Priscila
+  priscilla-aquila: Priscila y Aquila
+  prodigal-son: el hijo pródigo
+  prologue: prólogo
+  promise: promesa
+  prophecy-fulfillment: profecía cumplida
+  provision: provisión
+  psalm-95: Salmo 95
+  purification: purificación
+  purity: pureza
+  put-off-put-on: despojarse y vestirse
+  qualifications: requisitos
+  rahab: Rahab
+  readiness: estar preparados
+  rebirth: nuevo nacimiento
+  reconciliation: reconciliación
+  redemption: redención
+  rejection: rechazo
+  rejoice-always: estén siempre gozosos
+  renewal: renovación
+  resistance-to-spirit: resistir al Espíritu
+  restoration: restauración
+  restrainer: lo que lo detiene
+  resurrection-and-life: la resurrección y la vida
+  resurrection-hope: esperanza de la resurrección
+  rich-fool: el rico insensato
+  rich-man-lazarus: el rico y Lázaro
+  rich-ruler: el principal rico
+  rich-young-man: el joven rico
+  righteous-judgment: juicio justo
+  righteousness-by-faith: justicia por la fe
+  roman-citizenship: ciudadanía romana
+  roman-justice: justicia romana
+  roman-law: derecho romano
+  rome: Roma
+  royal-priesthood: real sacerdocio
+  sabbath: día de reposo
+  sabbath-controversy: controversia sobre el día de reposo
+  sabbath-healing: sanidad en el día de reposo
+  sabbath-rest: reposo sagrado
+  sacrifice: sacrificio
+  sadducees: saduceos
+  salt: sal
+  salt-light: sal y luz
+  salvation-by-grace: salvación por gracia
+  samaria: Samaria
+  samaritan-woman: la mujer samaritana
+  sanhedrin: Sanedrín
+  sanhedrin-trial: juicio ante el Sanedrín
+  sardis: Sardis
+  scattering: dispersión
+  scoffers: burladores
+  scripture-fulfilled: la Escritura cumplida
+  scripture-searching: escudriñar las Escrituras
+  scroll: el libro
+  seals: los sellos
+  self-control: dominio propio
+  sending-72: el envío de los setenta
+  sermon-on-plain: Sermón del llano
+  servant-leadership: liderazgo de servicio
+  servants-of-christ: siervos de Cristo
+  seven-churches: las siete iglesias
+  seven-last-words: las siete palabras
+  seventh-trumpet: la séptima trompeta
+  sexual-purity: pureza sexual
+  sheep-goats: ovejas y cabritos
+  shepherd: pastor
+  shepherds: pastores
+  shipwreck: naufragio
+  sign-of-jonah: la señal de Jonás
+  signs: señales
+  signs-wonders: señales y prodigios
+  silence: silencio
+  simeon: Simeón
+  simon-of-cyrene: Simón de Cirene
+  sinai: Sinaí
+  sinners: pecadores
+  slavery: esclavitud
+  slavery-freedom: esclavitud y libertad
+  smyrna: Esmirna
+  sodom: Sodoma
+  solid-food: alimento sólido
+  solidarity: solidaridad
+  son-of-god: Hijo de Dios
+  son-of-man: Hijo del Hombre
+  sons-of-sceva: los hijos de Esceva
+  sonship: filiación
+  sound-doctrine: sana doctrina
+  sound-teaching: sana enseñanza
+  sower: el sembrador
+  sowing-reaping: sembrar y segar
+  speech: el hablar
+  spirit: espíritu
+  spirit-filled: llenos del Espíritu
+  spirits-in-prison: los espíritus encarcelados
+  spiritual-blessings: bendiciones espirituales
+  spiritual-fatherhood: paternidad espiritual
+  spiritual-gifts: dones espirituales
+  spiritual-immaturity: inmadurez espiritual
+  spiritual-parenting: crianza espiritual
+  spiritual-wisdom: sabiduría espiritual
+  stand-firm: estar firmes
+  standing-firm: firmeza
+  steadfastness: constancia
+  stephen: Esteban
+  stewardship: mayordomía
+  storm: tormenta
+  stumbling: tropiezo
+  submission: sumisión
+  suffering-for-good: sufrir por hacer el bien
+  sufficiency: suficiencia
+  superiority: superioridad de Cristo
+  supremacy-of-christ: la supremacía de Cristo
+  sympathy: compasión
+  synagogue: sinagoga
+  synagogue-expulsion: expulsión de la sinagoga
+  tabernacle: tabernáculo
+  talents: los talentos
+  tax-collector: recaudador de impuestos
+  teachers: maestros
+  tears-of-jesus: las lágrimas de Jesús
+  temple-cleansing: purificación del templo
+  temple-curtain: el velo del templo
+  temple-tax: el impuesto del templo
+  ten-lepers: los diez leprosos
+  tentmaking: hacer tiendas
+  test-spirits: probar los espíritus
+  tested-faith: fe probada
+  thessalonica: Tesalónica
+  third-missionary-journey: tercer viaje misionero
+  thomas: Tomás
+  throne-of-grace: trono de la gracia
+  throne-room: el salón del trono
+  thyatira: Tiatira
+  timothy: Timoteo
+  to-live-is-christ: el vivir es Cristo
+  tongue: la lengua
+  training: entrenamiento
+  transfiguration: transfiguración
+  transformation: transformación
+  treasure: tesoro
+  tree-of-life: árbol de la vida
+  trial: juicio
+  trials: pruebas
+  trumpets: las trompetas
+  trust: confianza
+  truth: verdad
+  twelve-apostles: los doce apóstoles
+  twenty-four-elders: los veinticuatro ancianos
+  two-ways: los dos caminos
+  two-witnesses: los dos testigos
+  unashamed: sin avergonzarse
+  unbelief: incredulidad
+  unforgivable-sin: el pecado imperdonable
+  unity: unidad
+  unknown-god: el dios no conocido
+  vine: la vid
+  vineyard-workers: los obreros de la viña
+  virtue: virtud
+  vision: visión
+  walking-on-water: andar sobre el agua
+  war-in-heaven: guerra en el cielo
+  warning: advertencia
+  watchfulness: velar
+  way-truth-life: el camino, la verdad y la vida
+  weakness: debilidad
+  wealth: riquezas
+  wedding: bodas
+  wheat-and-weeds: el trigo y la cizaña
+  widow-nain: la viuda de Naín
+  widows: viudas
+  wilderness: desierto
+  wisdom: sabiduría
+  wisdom-of-cross: la sabiduría de la cruz
+  wise-builder: el constructor prudente
+  woes: los ayes
+  woman: mujer
+  woman-caught-in-adultery: la mujer sorprendida en adulterio
+  women-followers: las mujeres que lo seguían
+  women-in-ministry: mujeres en el ministerio
+  women-witnesses: mujeres testigos
+  word: la Palabra
+  word-of-god: palabra de Dios
+  work-ethic: ética del trabajo
+  worldliness: mundanalidad
+  worlds-hatred: el odio del mundo
+  worthy: digno
+  wrath: ira
+  youth: juventud
+  zacchaeus: Zaqueo
+  zion: Sion

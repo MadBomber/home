@@ -15,7 +15,7 @@ He was a functionary doing his job thoroughly: ordered to keep Paul and Silas sa
 
 The prisoners had not run -- for his sake -- and the jailer, trembling with torch in hand, fell down and asked history's most direct question: "Sirs, what must I do to be saved?" The answer is the gospel with no packaging: "Believe in the Lord Jesus, and you will be saved, you and your household" (Acts 16:29-31).
 
-Grace made him gentle before dawn. The man who had locked bleeding prisoners in stocks "took them the same hour of the night and washed their wounds" -- the jailer nursing his prisoners -- was baptized with his household, "and rejoiced along with his entire household that he had believed in God" (Acts 16:33-34). Philippi's founding membership now held a merchant woman, a freed slave girl, and a Roman jailer: the letter to that church would later say there is one body across every line, and its first roll already proved it.
+Grace made him gentle before dawn. The man who had locked bleeding prisoners in stocks "took them the same hour of the night and washed their wounds" -- the jailer nursing his prisoners -- was baptized with his household, "and rejoiced along with his entire household that he had believed in God" (Acts 16:33-34). Philippi's first days now held a merchant woman, a slave girl set free from a spirit, and a Roman jailer: Paul taught that in Christ "there is neither slave nor free" (Galatians 3:28), and this church's beginning already showed it.
 
 ## In the New Testament
 

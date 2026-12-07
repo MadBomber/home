@@ -3,7 +3,7 @@ layout: default
 ---
 
 <article<% if data.section_number %> data-section="<%= data.section_number %>"<% end %><% if data.week %> data-week="<%= data.week %>"<% end %><% if data.day %> data-day="<%= data.day %>"<% end %><% if data.type %> data-type="<%= data.type %>"<% end %>>
-  <h1><% if data.day %>Day <%= data.day %>: <%= data.title %><% elsif data.week && data.type == "discussion" %>Week <%= data.week %> Discussion Guide: <%= data.title %><% elsif data.week && data.type == "memory_verse" %>Week <%= data.week %>: Memory Verse<% elsif data.week %>Week <%= data.week %>: <%= data.title %><% else %><%= data.title %><% end %></h1>
+  <h1><% if data.day %><%= t("study.day_heading", day: data.day, title: data.title) %><% elsif data.week && data.type == "discussion" %><%= t("study.discussion_heading", week: data.week, title: data.title) %><% elsif data.week && data.type == "memory_verse" %><%= t("study.memory_verse_heading", week: data.week) %><% elsif data.week %><%= t("study.week_heading", week: data.week, title: data.title) %><% else %><%= data.title %><% end %></h1>
 
   <%
     _mv_study_cfg = data.study_slug ? site.data.send(data.study_slug.gsub('-', '_'))&.study_config : nil
@@ -13,15 +13,17 @@ layout: default
   <% _mv_url = nil %>
   <% if _has_mv && data.study_slug && data.week && data.type != "memory_verse" %>
   <%
-    _mv = site.resources.find { |r|
+    # Both languages' verse pages match; prefer the one in this page's language.
+    _mv_all = site.resources.select { |r|
       r.data[:study_slug] == data.study_slug &&
       r.data[:week].to_i  == data.week.to_i  &&
       r.data[:type]       == "memory_verse"
     }
+    _mv = _mv_all.find { |r| r.data[:locale].to_s == site.locale.to_s } || _mv_all.first
     _mv_slug  = data.study_slug
     _mv_pfx   = _mv_slug ? "/#{_mv_slug}" : ""
     _mv_phase = _mv ? site.data.send(_mv_slug.gsub('-','_')).week_phases.transform_keys(&:to_i)[data.week.to_i] : nil
-    _mv_url   = _mv && _mv_phase ? "#{_mv_pfx}/#{_mv_phase}/week-#{'%02d' % data.week.to_i}/memory-verse/" : nil
+    _mv_url   = _mv && _mv_phase ? localized_path("#{_mv_pfx}/#{_mv_phase}/week-#{'%02d' % data.week.to_i}/memory-verse/") : nil
   %>
   <%= render "memory_verse_callout", mv: _mv, mv_url: _mv_url, week: data.week, hide_book_link: false %>
   <% end %>
@@ -37,13 +39,12 @@ layout: default
       _qz_data  = site.data.send(data.study_slug.gsub("-", "_"))
       _qz_weeks = _qz_data && _qz_data[:quiz] && _qz_data[:quiz][:weeks]
       _qz_any   = _qz_weeks && _qz_weeks.keys.any? { |k| k.to_i < data.week.to_i }
-      _qz_url   = _qz_any ? "#{relative_url("/#{data.study_slug}/quiz/")}?week=#{data.week.to_i}" : nil
+      _qz_url   = _qz_any ? "#{relative_url(localized_path("/#{data.study_slug}/quiz/"))}?week=#{data.week.to_i}" : nil
     end
   %>
   <% if _qz_url %>
     <p class="week-quiz" data-feature="quiz">
-      <em>Remember?</em> Reconnect with the story before you read on --
-      <a href="<%= _qz_url %>" target="_blank" rel="noopener">take the warm-up quiz</a> on the weeks behind you.
+      <%= t("study.quiz_html", url: _qz_url) %>
     </p>
   <% end %>
 
@@ -64,9 +65,9 @@ layout: default
   <% if _tl_year %>
     <% _tl_n = _tl_year.round %>
     <p class="week-when">
-      <em>When am I?</em> This week's readings sit near
-      <strong><%= _tl_n < 0 ? "#{-_tl_n} BC" : "AD #{_tl_n}" %></strong> --
-      <a href="<%= relative_url "/#{data.study_slug}/timeline/" %>#week-<%= "%02d" % data.week.to_i %>" target="_blank" rel="noopener">see this week on the timeline</a>.
+      <%= t("study.timeline_html",
+            year: _tl_n < 0 ? t("study.year_bc", year: -_tl_n) : t("study.year_ad", year: _tl_n),
+            url: "#{relative_url localized_path("/#{data.study_slug}/timeline/")}#week-#{"%02d" % data.week.to_i}") %>
     </p>
   <% end %>
 
@@ -91,6 +92,7 @@ layout: default
     max_week     = week_phases.keys.max
     phase_dir    = week_phases[week]
     week_base    = "#{_study_pfx}/#{phase_dir}/week-#{week_fmt}"
+    # Every link below stays in this page's language where that page exists.
     current_path = resource.relative_url.to_s.delete_prefix(site.base_path.to_s).chomp("/")
     prev_week    = week > 1 ? week - 1 : nil
     next_week    = week < max_week ? week + 1 : nil
@@ -99,22 +101,23 @@ layout: default
   %>
   <nav class="week-nav">
     <% if prev_week %>
-      <a href="<%= relative_url "#{_study_pfx}/#{prev_phase}/week-#{'%02d' % prev_week}/overview/" %>" class="week-nav-arrow">&larr; Week <%= prev_week %></a>
+      <a href="<%= relative_url localized_path("#{_study_pfx}/#{prev_phase}/week-#{'%02d' % prev_week}/overview/") %>" class="week-nav-arrow">&larr; <%= t("breadcrumb.week", week: prev_week) %></a>
     <% else %>
       <span class="week-nav-arrow"></span>
     <% end %>
     <div class="week-nav-pages">
       <%
         pages = [
-          ["Overview",    "#{week_base}/overview/"],
+          [t("breadcrumb.overview"), "#{week_base}/overview/"],
           ["1",           "#{week_base}/day-1/"],
           ["2",           "#{week_base}/day-2/"],
           ["3",           "#{week_base}/day-3/"],
           ["4",           "#{week_base}/day-4/"],
           ["5",           "#{week_base}/day-5/"],
-          ["Discussion",  "#{week_base}/discussion/"],
+          [t("breadcrumb.discussion"), "#{week_base}/discussion/"],
         ]
-        pages << ["Verse", "#{week_base}/memory-verse/"] if _has_mv
+        pages << [t("study.verse_short"), "#{week_base}/memory-verse/"] if _has_mv
+        pages = pages.map { |label, path| [label, localized_path(path)] }
       %>
       <% pages.each do |label, path| %>
         <% is_current = current_path == path.chomp("/") %>
@@ -122,7 +125,7 @@ layout: default
       <% end %>
     </div>
     <% if next_week %>
-      <a href="<%= relative_url "#{_study_pfx}/#{next_phase}/week-#{'%02d' % next_week}/overview/" %>" class="week-nav-arrow">Week <%= next_week %> &rarr;</a>
+      <a href="<%= relative_url localized_path("#{_study_pfx}/#{next_phase}/week-#{'%02d' % next_week}/overview/") %>" class="week-nav-arrow"><%= t("breadcrumb.week", week: next_week) %> &rarr;</a>
     <% else %>
       <span class="week-nav-arrow"></span>
     <% end %>
@@ -136,8 +139,8 @@ layout: default
   %>
   <% if _disc_cfg %>
   <section class="page-discussions" data-feature="discussions">
-    <h2>Discussion</h2>
-    <p class="discussions-note">Comments are powered by GitHub Discussions. To post, sign in with your GitHub account using the link below the reaction icons.</p>
+    <h2><%= t("study.comments_heading") %></h2>
+    <p class="discussions-note"><%= t("study.comments_note") %></p>
     <div class="giscus"></div>
   </section>
   <% end %>

@@ -82,6 +82,8 @@ es:
     topics_nav: Temas
   settings:
     intro: Personaliza tu experiencia de estudio. Todos los ajustes se guardan de forma privada en este navegador.
+    study_heading: "Ajustes del estudio — %{study}"
+    study_intro_html: Tu grupo de estudio es el mismo para todos los estudios de este sitio. Las entradas del diario y el progreso se administran por estudio en la página de <a href="%{url}">Ajustes</a>. Todos los datos se guardan de forma privada en este navegador.
     features: Funciones
     journaling: Diario
     journaling_desc: Mostrar el ícono del diario en las páginas de cada día
@@ -216,7 +218,7 @@ es:
     verse_2: "«Procura con diligencia presentarte a Dios aprobado, como obrero que no tiene de qué avergonzarse, que maneja con precisión la palabra de verdad»."
     verse_2_ref: "— 2 Timoteo 2:15 (NBLA)"
     studies: Estudios disponibles
-    study_note_html: 'Las páginas de los estudios están por ahora en inglés. Los libros y los calendarios de lectura en español están en <a href="%{url}">Descargas</a>.'
+    study_note_html: ''
     in_development: En desarrollo
     featured_essays: Ensayos destacados
     devotionals: Devocionales diarios
@@ -259,10 +261,186 @@ es:
     opening: Tu aplicación de correo debería estar abriéndose con el mensaje listo para enviar.
     copy_this: "Copia esta dirección: %{address}"
     copied: Dirección copiada.
+  study:
+    day_heading: "Día %{day}: %{title}"
+    week_heading: "Semana %{week}: %{title}"
+    discussion_heading: "Guía de discusión de la semana %{week}: %{title}"
+    memory_verse_heading: "Semana %{week}: Versículo para memorizar"
+    verse_short: Versículo
+    quiz_html: '<em>¿Recuerdas?</em> Vuelve a conectar con la historia antes de seguir leyendo -- <a href="%{url}" target="_blank" rel="noopener">haz el cuestionario de repaso</a> sobre las semanas que ya leíste.'
+    timeline_html: '<em>¿En qué momento estamos?</em> Las lecturas de esta semana se sitúan cerca del año <strong>%{year}</strong> -- <a href="%{url}" target="_blank" rel="noopener">ve esta semana en la línea de tiempo</a>.'
+    year_bc: "%{year} a. C."
+    year_ad: "%{year} d. C."
+    comments_heading: Comentarios
+    comments_note: Los comentarios funcionan con GitHub Discussions. Para publicar, inicia sesión con tu cuenta de GitHub en el enlace que aparece debajo de los iconos de reacciones.
+    connections: Conexiones de esta semana
+    mv_label: Versículo para memorizar de la semana %{week}
+    mv_image_alt: Ilustración del versículo para memorizar de la semana %{week}
+    mv_listen: Escuchar el versículo para memorizar
+    mv_listen_tip: Escuchar el versículo
+    mv_page: Página completa del versículo para memorizar
+    mv_page_tip: Página del versículo
+    section_nav_label: Navegación por secciones
+    first: Primera
+    prev: Anterior
+    next: Siguiente
+    last: Última
+    key_locations: Lugares clave
+    map_alt: Mapa que muestra la ubicación de %{place}.
+  progress_js:
+    mark_complete: Marcar como completado
+    completed: Completado
+    section_overview: Resumen de la sección
+    read: Leer
+    section_done: Resumen de la sección completado
+    section_todo: Lee el resumen de la sección para marcarlo
+    week_done: Los %{count} elementos están completados
+    week_todo: Completa todos los elementos de esta semana
+    section_item: Resumen de la sección %{section}
+    overview_item: Resumen de la semana %{week}
+    day_item: Semana %{week}, día %{day}
+    discussion_item: Discusión de la semana %{week}
+    todays_study: El estudio de hoy
+    steps: "%{count} de %{total} pasos completados (%{pct}%)"
+    study_complete: ¡Estudio completado!
+    study_complete_detail: Terminaste el estudio completo
+    memorized: Memorizado
+    verses_memorized_html: "<strong>%{count}</strong> de <strong>%{total}</strong> versículos memorizados (%{pct}%)"
+  speak_js:
+    start: Leer la página en voz alta
+    stop: Dejar de leer
+  share_js:
+    subject: Estudio bíblico
+    subject_day: "Estudio bíblico: semana %{week}, día %{day}"
+    subject_overview: "Estudio bíblico: resumen de la semana %{week}"
+    subject_discussion: "Estudio bíblico: discusión de la semana %{week}"
+    subject_page: "Estudio bíblico: %{title}"
+    from_journal: "De mi diario:"
+  quiz:
+    title: Cuestionario de repaso
+    intro: Unas pocas preguntas rápidas para volver a conectar con la historia antes de seguir leyendo. No hay calificaciones ni se guarda registro de los errores -- cada respuesta te remite al pasaje del que proviene.
+    picker_label: "O elige la semana que vas a empezar:"
+    picker_aria: La semana que vas a empezar
+    start: Empezar el cuestionario
+  quiz_js:
+    score_perfect: Puntuación perfecta. ¡El público enloquece!
+    score_good: Muy bien. La historia se te está quedando.
+    score_ok: Nada mal, y cada error te mostró justo dónde volver a leer.
+    score_low: La segunda vez, las lecturas te parecerán viejas amigas.
+    print_title: Cuestionario de repaso
+    print_head: "Cuestionario de repaso · %{context}"
+    printed: impreso el %{date}
+    answer_key: Respuestas
+    key_line: "%{number}. %{answer} (%{ref}, semana %{week}, día %{day})"
+    progress: Pregunta %{number} de %{total}
+    correct: ¡Correcto!
+    incorrect: "No exactamente. La respuesta: %{answer}"
+    from_ref: "Está en %{ref}. "
+    read_again: "Vuelve a leerlo: "
+    day_link: Semana %{week}, día %{day}
+    next: Siguiente pregunta
+    see_score: Ver tu puntuación
+    score: Acertaste %{count} de %{total}.
+    try_again: Intentar de nuevo
+    none_for_weeks: Todavía no se han escrito preguntas para esas semanas.
+    starting: "Comienzas la semana %{week}: preguntas de %{coverage}."
+    onward: Adelante a la semana %{week}
+    intro: Vuelve a conectar con la historia antes de seguir leyendo.
+    so_far: Pregúntame sobre lo que he leído (%{coverage})
+    looking_back: "Mirando atrás: preguntas de %{coverage}."
+    week_option: Semana %{week}
+    coverage_many: las semanas %{from} a %{to}
+    coverage_one: la semana %{week}
+    none_for_study: Todavía no se han escrito preguntas para este estudio.
+    week_one: "La semana 1 es el comienzo: aún no hay nada detrás de ti sobre qué preguntar. Vuelve cuando empieces la semana 2."
+  timeline:
+    alt: "Línea de tiempo desde aproximadamente el 5 a. C. hasta el 100 d. C., con cuatro franjas: los emperadores romanos y los gobernantes de Judea y Galilea; la vida de Jesús, desde Su nacimiento hacia el 5 a. C. hasta la crucifixión, la resurrección y la ascensión en el 30 d. C.; la expansión de la iglesia, desde Pentecostés y los viajes de Pablo hasta el destierro de Juan en Patmos; y las fechas en que se escribieron los libros del Nuevo Testamento. La lista completa de acontecimientos sigue al gráfico."
+    ten_years: 10 años
+    lane_rulers: Gobernantes
+    lane_jesus: La vida de Jesús
+    lane_church: La iglesia
+    lane_books: Escritos del Nuevo Testamento
+    tick_bc: "%{year} a. C."
+    tick_ad: "%{year} d. C."
+    compressed_html: 1&#8211;26 d. C., comprimido
+    caption_html: Casi todas las fechas de este gráfico son aproximadas; los rangos reflejan el consenso académico general, no certeza. El diseño sigue la fecha del año 30&nbsp;d.&nbsp;C. para la crucifixión -- algunos estudiosos la sitúan en el 33&nbsp;d.&nbsp;C., lo que desplazaría el ministerio y los primeros acontecimientos de la iglesia unos tres años más tarde. La franja sombreada marca los años tranquilos 1&#8211;26&nbsp;d.&nbsp;C., dibujados comprimidos para que las décadas apostólicas, tan llenas de acontecimientos, tengan espacio.
+    read_in_week: Leer en la semana %{week}
+  journal:
+    title: Diario
+    privacy: Tu diario se guarda solo en este navegador. Nunca se envía al servidor de este sitio.
+    entry_label: Entrada del diario
+    pick_week: "Elige una semana para ver o añadir entradas del diario:"
+    go: Ir
+    backup_note_html: '<a href="%{print_url}">Ve el diario completo</a> para leerlo, imprimirlo o guardarlo como PDF. Si borras los datos del navegador, se borrarán estas entradas — usa el botón Exportar de la página de <a href="%{settings_url}">Ajustes</a> para guardar una copia.'
+    print_button: Imprimir / Guardar como PDF
+    print_hint: El cuadro de impresión de tu navegador puede guardar esta página como PDF — elige “Guardar como PDF” como destino.
+  journal_js:
+    prompt_menu_label: Insertar una guía en esta entrada
+    prompt_menu: Insertar una guía…
+    random_question: Pregunta al azar
+    entry_fallback: Entrada del diario
+    day_heading: "Semana %{week}, día %{day}: %{title}"
+    reading: "Lectura: %{reading}"
+    saved: Guardado
+    week_heading: Diario de la semana %{week}
+    day_tab: Día %{day}
+    entry_label_day: Entrada del diario del día %{day}
+    week_option: Semana %{week}
+  journal_print_js:
+    entry_label: Semana %{week}, día %{day}
+    empty: Todavía no hay entradas del diario de este estudio en este navegador.
+    summary_one: "%{count} entrada · impreso el %{printed}"
+    summary_other: "%{count} entradas · impreso el %{printed}"
+  reading_plan:
+    intro: Imprime esta página y úsala para llevar la cuenta de tu lectura.
+    section: "Sección %{number}: %{title}"
+  memory_verses:
+    title: Versículos para memorizar
+    week: Semana
+    verse: Versículo
+    reference: Referencia
+  characters_index:
+    title: Personajes clave
+    intro: >-
+      El resumen de cada semana enumera los personajes clave de las lecturas de
+      esa semana. Las páginas reunidas aquí van más a fondo: quién fue cada
+      persona, lo que la Escritura registra de ella, obras de arte de la larga
+      tradición de la iglesia de representarla -- siempre la interpretación de
+      un artista, nunca una fotografía -- y enlaces a los lugares donde se
+      desarrolló su historia.
+  locations_index:
+    title: Lugares clave
+    intro: >-
+      El resumen de cada semana enumera los lugares clave de las lecturas de
+      esa semana. Las páginas reunidas aquí van más a fondo: qué era cada lugar
+      en el siglo primero, qué sucedió allí y una fotografía del sitio tal como
+      se ve hoy. Los lugares que no están en un mapa -- visiones, escenarios
+      celestiales, figuras retóricas -- se ilustran en cambio con obras de arte
+      históricas, siempre señaladas como la interpretación de un artista.
+    places: Lugares
+    beyond_map: Más allá del mapa
+  map:
+    italy: Italia
+    macedonia: Macedonia
+    asia: Asia
+    galatia: Galacia
+    great_sea: El mar Grande
+    galilee: Galilea
+    samaria: Samaria
+    judea: Judea
+    rome: Roma
+    jerusalem: Jerusalén
+    to_egypt: a Egipto
+    to_sinai: al Sinaí
+    to_spain: a España
+    scale_unit: km
+    scale_holy_land: "40"
+    scale_mediterranean: "300"
   translation:
-    # Se muestra arriba de cada página mientras la traducción espera la
-    # revisión de un hablante nativo. Vaciar esta cadena quita el aviso.
-    notice_html: 'Esta traducción al español es nueva y aún no la ha revisado un hablante nativo. Si algo suena extraño o está mal, <a href="%{url}">envía una corrección</a>; será bienvenida.'
+    # Vacío: el aviso de traducción sin revisar se quitó el 2026-12-06. Para
+    # volver a mostrarlo arriba de cada página, escribe aquí el texto, con
+    # %{url} como enlace a la página de contacto.
+    notice_html: ''
   draft:
     title: Borrador — aún no publicado
     essay: "Este ensayo lleva la fecha del %{date}, que todavía no ha llegado. Sigue en elaboración: la redacción, la estructura o las conclusiones pueden cambiar considerablemente antes de esa fecha, y es posible que esta página no llegue a publicarse en su forma actual."

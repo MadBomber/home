@@ -122,6 +122,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
   document.querySelectorAll(".study-card[data-study-slug]").forEach(card => {
     const studySlug = card.dataset.studySlug
+    // "/es" when the card leads to the study's Spanish pages, else "".
+    const localePrefix = card.dataset.localePrefix || ""
     const prefix    = card.dataset.storagePrefix
 
     let studyConfig = {}
@@ -151,7 +153,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (next) {
       const link = document.createElement("a")
       link.className = progressEl.className
-      link.href = studyItemUrl(basePath, studySlug, studyConfig, next)
+      link.href = studyItemUrl(`${basePath}${localePrefix}`, studySlug, studyConfig, next)
       link.innerHTML = progressEl.innerHTML
       progressEl.replaceWith(link)
     }

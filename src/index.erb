@@ -63,13 +63,18 @@ locale_overrides:
         study_cfg  = site.data.send(data_key).study_config
         _title     = _localized.call(study, "title")
         _tagline   = _localized.call(study, "tagline")
+        # The study's home in this page's language when it has one; its pages
+        # then carry the same prefix, which landing.js adds to the progress link.
+        _study_url = localized_path("/#{study["slug"]}/")
+        _url_pfx   = _study_url.delete_suffix("/#{study["slug"]}/")
       %>
       <div class="study-card"
            data-study-slug="<%= study["slug"] %>"
            data-storage-prefix="<%= study_cfg["storage_prefix"] %>"
-           data-config="<%= study_cfg.to_json %>">
+           data-config="<%= study_cfg.to_json %>"
+           data-locale-prefix="<%= _url_pfx %>">
 
-        <a class="study-card-link" href="<%= relative_url "/#{study["slug"]}/" %>">
+        <a class="study-card-link" href="<%= relative_url _study_url %>">
           <% if study["image"] && !study["image"].empty? %>
             <div class="study-card-image">
               <img src="<%= relative_url "/images/#{study["image"]}" %>" alt="<%= _title %>">

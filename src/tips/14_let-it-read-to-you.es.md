@@ -5,7 +5,7 @@ category: site
 description: Tu navegador puede leer en voz alta cualquier página, o solo el versículo para memorizar.
 ---
 
-Cada página tiene un botón Escuchar («Speak» en las páginas en inglés) en la barra de herramientas. Haz clic en él y tu navegador lee la página en voz alta, con su propia voz integrada, no con un archivo de audio descargado. Haz clic otra vez mientras está leyendo y se detiene de inmediato, dondequiera que vaya.
+Cada página tiene un botón Escuchar en la barra de herramientas. Haz clic en él y tu navegador lee la página en voz alta, con su propia voz integrada, no con un archivo de audio descargado. Haz clic otra vez mientras está leyendo y se detiene de inmediato, dondequiera que vaya.
 
 La página del versículo para memorizar tiene una versión más pequeña de la misma idea: un ícono de altavoz junto a la referencia que lee solo el versículo, en voz alta, con todo y referencia.
 

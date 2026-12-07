@@ -3,33 +3,43 @@
       ?week=N   -> quiz drawn from weeks 1..N-1 ("I am starting week N")
       no params -> a quiz over everything read so far, or a week picker
     The question pool comes from src/_data/{slug}/quiz.yml; a study without
-    that file renders an empty pool and quiz.js shows a friendly notice. %>
+    that file renders an empty pool and quiz.js shows a friendly notice.
+    On a page in another language each question's question_<lang>,
+    choices_<lang>, answer_<lang> and ref_<lang> stand in for the English;
+    a question with no translation keeps its English. %>
 <%
   _qz_key  = data.study_slug&.gsub("-", "_")
   _qz_data = _qz_key ? site.data.send(_qz_key) : nil
   _qz_pool = _qz_data && _qz_data[:quiz] && _qz_data[:quiz][:weeks]
+  _qz_lang  = site.locale.to_s
+  if _qz_pool && _qz_lang != site.config.default_locale.to_s
+    _qz_pool = _qz_pool.to_h.transform_values do |questions|
+      questions.map do |q|
+        q = q.to_h.transform_keys(&:to_s)
+        next q unless q["question_#{_qz_lang}"]
+        q.merge(%w[question choices answer ref].to_h { |k| [k, q["#{k}_#{_qz_lang}"] || q[k]] })
+      end
+    end
+  end
 %>
 <script id="quiz-data" type="application/json"><%== (_qz_pool || {}).to_json %></script>
+<script id="quiz-messages" type="application/json"><%== t("quiz_js").to_json %></script>
 
 <article class="quiz" id="quiz">
   <div class="quiz-header">
-    <h1 id="quiz-title">Warm-Up Quiz</h1>
+    <h1 id="quiz-title"><%= t("quiz.title") %></h1>
     <p id="quiz-context" class="quiz-context"></p>
   </div>
 
   <div id="quiz-start" style="display:none;">
-    <p>
-      A few quick questions to reconnect you with the story before you read
-      on. There are no grades and no record of misses -- every answer points
-      back to the passage it came from.
-    </p>
+    <p><%= t("quiz.intro") %></p>
     <p>
       <button id="quiz-so-far" class="quiz-go-btn" style="display:none;"></button>
     </p>
-    <p id="quiz-picker-label">Or pick the week you are about to start:</p>
+    <p id="quiz-picker-label"><%= t("quiz.picker_label") %></p>
     <div class="quiz-week-selector">
-      <select id="quiz-week-select" aria-label="The week you are about to start"></select>
-      <button id="quiz-week-go" class="quiz-go-btn">Start quiz</button>
+      <select id="quiz-week-select" aria-label="<%= t("quiz.picker_aria") %>"></select>
+      <button id="quiz-week-go" class="quiz-go-btn"><%= t("quiz.start") %></button>
     </div>
   </div>
 

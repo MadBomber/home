@@ -84,6 +84,10 @@ en:
     topics_nav: Topics
   settings:
     intro: Customize your study experience. All settings are stored privately in this browser.
+    # A study's own settings page (/{study}/group-settings/), reached from the
+    # share button when no group has been set up yet.
+    study_heading: "Study Settings — %{study}"
+    study_intro_html: Your study group is shared by every study on this site. Journal entries and progress are managed per study on the <a href="%{url}">Settings</a> page. All data is stored privately in this browser.
     features: Features
     journaling: Journaling
     journaling_desc: Show the journal icon on day pages
@@ -266,6 +270,187 @@ en:
     opening: Your mail app should be opening with the message ready to send.
     copy_this: "Copy this address: %{address}"
     copied: Address copied.
+  study:
+    # The words the study, character and location layouts write around the
+    # page's own text. Week, day, overview and discussion labels in the week
+    # bar reuse breadcrumb.* above.
+    day_heading: "Day %{day}: %{title}"
+    week_heading: "Week %{week}: %{title}"
+    discussion_heading: "Week %{week} Discussion Guide: %{title}"
+    memory_verse_heading: "Week %{week}: Memory Verse"
+    verse_short: Verse
+    quiz_html: '<em>Remember?</em> Reconnect with the story before you read on -- <a href="%{url}" target="_blank" rel="noopener">take the warm-up quiz</a> on the weeks behind you.'
+    timeline_html: '<em>When am I?</em> This week''s readings sit near <strong>%{year}</strong> -- <a href="%{url}" target="_blank" rel="noopener">see this week on the timeline</a>.'
+    year_bc: "%{year} BC"
+    year_ad: "AD %{year}"
+    comments_heading: Discussion
+    comments_note: Comments are powered by GitHub Discussions. To post, sign in with your GitHub account using the link below the reaction icons.
+    connections: Connections This Week
+    mv_label: Week %{week} Memory Verse
+    mv_image_alt: Memory verse illustration for Week %{week}
+    mv_listen: Listen to memory verse
+    mv_listen_tip: Listen to verse
+    mv_page: Full memory verse page
+    mv_page_tip: Memory verse page
+    section_nav_label: Section navigation
+    first: First
+    prev: Prev
+    next: Next
+    last: Last
+    key_locations: Key Locations
+    map_alt: Map showing the location of %{place}.
+  progress_js:
+    mark_complete: Mark Complete
+    completed: Completed
+    section_overview: Section Overview
+    read: Read
+    section_done: Section overview complete
+    section_todo: Read the section overview to check this off
+    week_done: All %{count} items complete
+    week_todo: Complete all items in this week
+    section_item: Section %{section} Overview
+    overview_item: Week %{week} Overview
+    day_item: Week %{week}, Day %{day}
+    discussion_item: Week %{week} Discussion
+    todays_study: Today's Study
+    steps: "%{count} of %{total} steps complete (%{pct}%)"
+    study_complete: Study Complete!
+    study_complete_detail: You have finished the entire study
+    memorized: Memorized
+    verses_memorized_html: "<strong>%{count}</strong> of <strong>%{total}</strong> verses memorized (%{pct}%)"
+  speak_js:
+    start: Read page aloud
+    stop: Stop reading
+  # The email group-share.js writes for the toolbar's share button. Injected
+  # by default.erb as #share-messages.
+  share_js:
+    subject: Bible Study
+    subject_day: "Bible Study: Week %{week}, Day %{day}"
+    subject_overview: "Bible Study: Week %{week} Overview"
+    subject_discussion: "Bible Study: Week %{week} Discussion"
+    subject_page: "Bible Study: %{title}"
+    from_journal: "From my journal:"
+  quiz:
+    title: Warm-Up Quiz
+    intro: A few quick questions to reconnect you with the story before you read on. There are no grades and no record of misses -- every answer points back to the passage it came from.
+    picker_label: "Or pick the week you are about to start:"
+    picker_aria: The week you are about to start
+    start: Start quiz
+  quiz_js:
+    score_perfect: Perfect score. The crowd goes wild!
+    score_good: Well done. The story is sticking with you.
+    score_ok: Not bad, and every miss showed you right where to reread.
+    score_low: The readings will feel like old friends the second time through.
+    print_title: Warm-Up Quiz
+    print_head: "Warm-Up Quiz · %{context}"
+    printed: printed %{date}
+    answer_key: Answer Key
+    key_line: "%{number}. %{answer} (%{ref}, Week %{week}, Day %{day})"
+    progress: Question %{number} of %{total}
+    correct: Correct!
+    incorrect: "Not quite. The answer: %{answer}"
+    from_ref: "That's from %{ref}. "
+    read_again: "Read it again: "
+    day_link: Week %{week}, Day %{day}
+    next: Next question
+    see_score: See your score
+    score: You got %{count} of %{total}.
+    try_again: Try again
+    none_for_weeks: Questions for those weeks haven't been written yet.
+    starting: "Starting week %{week}: questions from %{coverage}."
+    onward: On to week %{week}
+    intro: Reconnect with the story before you read on.
+    so_far: Quiz me on what I've read (%{coverage})
+    looking_back: "Looking back: questions from %{coverage}."
+    week_option: Week %{week}
+    coverage_many: weeks %{from} to %{to}
+    coverage_one: week %{week}
+    none_for_study: No quiz questions have been written for this study yet.
+    week_one: "Week 1 is the very beginning: there is nothing behind you to quiz yet. Come back when you start week 2."
+  timeline:
+    alt: "Timeline from about 5 BC to AD 100 showing four bands: Roman emperors and the rulers of Judea and Galilee; the life of Jesus from His birth around 5 BC to the crucifixion, resurrection, and ascension in AD 30; the church's spread from Pentecost through Paul's journeys to John's exile on Patmos; and the composition dates of the New Testament books. The full list of events follows the graphic."
+    ten_years: 10 years
+    lane_rulers: Rulers
+    lane_jesus: The Life of Jesus
+    lane_church: The Church
+    lane_books: New Testament Writings
+    tick_bc: "%{year} BC"
+    tick_ad: "AD %{year}"
+    compressed_html: AD 1&#8211;26 compressed
+    caption_html: Nearly every date on this chart is approximate; ranges reflect mainstream scholarship, not certainty. The layout follows the AD&nbsp;30 crucifixion date -- some scholars place it at AD&nbsp;33, which would shift the ministry and the earliest church events about three years later. The shaded band marks the quiet years AD&nbsp;1&#8211;26, drawn compressed so the crowded apostolic decades have room.
+    read_in_week: Read in Week %{week}
+  journal:
+    title: Journal
+    privacy: Your journal is stored in this browser only. It is never sent to this site's server.
+    entry_label: Journal entry
+    pick_week: "Select a week to view or add journal entries:"
+    go: Go
+    backup_note_html: '<a href="%{print_url}">View the whole journal</a> to read, print, or save it as a PDF. Clearing your browser data will erase these entries — use the Export button on the <a href="%{settings_url}">Settings</a> page to keep a copy.'
+    print_button: Print / Save as PDF
+    print_hint: Your browser's print dialog can save this page as a PDF — choose “Save as PDF” as the destination.
+  journal_js:
+    prompt_menu_label: Insert a prompt into this entry
+    prompt_menu: Insert a prompt…
+    random_question: Random question
+    entry_fallback: Journal Entry
+    day_heading: "Week %{week}, Day %{day}: %{title}"
+    reading: "Reading: %{reading}"
+    saved: Saved
+    week_heading: Week %{week} Journal
+    day_tab: Day %{day}
+    entry_label_day: Journal entry for day %{day}
+    week_option: Week %{week}
+  journal_print_js:
+    entry_label: Week %{week}, Day %{day}
+    empty: There are no journal entries in this browser for this study yet.
+    summary_one: "%{count} entry · printed %{printed}"
+    summary_other: "%{count} entries · printed %{printed}"
+  reading_plan:
+    intro: Print this page and use it to track your reading.
+    section: "Section %{number}: %{title}"
+  memory_verses:
+    title: Memory Verses
+    week: Week
+    verse: Verse
+    reference: Reference
+  # The Key Characters and Key Locations index pages (/characters/,
+  # /locations/), rendered once per language.
+  characters_index:
+    title: Key Characters
+    intro: >-
+      Every week's overview lists the key characters for that week's readings.
+      The pages gathered here go deeper: who each person was, what Scripture
+      records of them, artwork from the church's long tradition of picturing
+      them -- always an artist's interpretation, never a photograph -- and links
+      to the places where their stories unfolded.
+  locations_index:
+    title: Key Locations
+    intro: >-
+      Every week's overview lists the key locations for that week's readings.
+      The pages gathered here go deeper: what each place was in the first
+      century, what happened there, and a photograph of the site as it looks
+      today. Locations that are not places on a map -- visions, heavenly
+      settings, figures of speech -- are illustrated with historic artwork
+      instead, always labeled as an artist's interpretation.
+    places: Places
+    beyond_map: Beyond the Map
+  map:
+    italy: Italia
+    macedonia: Macedonia
+    asia: Asia
+    galatia: Galatia
+    great_sea: The Great Sea
+    galilee: Galilee
+    samaria: Samaria
+    judea: Judea
+    rome: Rome
+    jerusalem: Jerusalem
+    to_egypt: to Egypt
+    to_sinai: to Sinai
+    to_spain: to Spain
+    scale_unit: mi
+    scale_holy_land: "25"
+    scale_mediterranean: "200"
   translation:
     # Shown at the top of every page in a language still awaiting review by a
     # native speaker. Empty here: English is the original.

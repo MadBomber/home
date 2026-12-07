@@ -7,8 +7,6 @@ description: Orientación práctica para recorrer un estudio por tu cuenta o con
 
 ## Cómo usar este estudio
 
-Las páginas de los estudios están por ahora en inglés, así que los nombres que verás en ellas aparecen aquí en inglés, con su significado al lado.
-
 ### Ritmo diario
 
 - Lee el pasaje asignado para el día
@@ -17,9 +15,9 @@ Las páginas de los estudios están por ahora en inglés, así que los nombres q
 
 ### Ritmo semanal
 
-- Empieza cada semana leyendo el resumen de la semana («Week Overview»)
+- Empieza cada semana leyendo el resumen de la semana
 - Recorre los días 1 al 5 a tu propio ritmo
-- Usa la guía de discusión («Discussion Guide») con tu grupo o para tu reflexión personal
+- Usa la guía de discusión con tu grupo o para tu reflexión personal
 - Memoriza el versículo de la semana
 
 ### Estudio individual
