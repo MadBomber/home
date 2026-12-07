@@ -21,7 +21,7 @@ study_slug: ntc1y
 
 ## Lectura: Judas
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Jude.1" target="_blank" rel="noopener">Judas capítulo 1</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Jude.1" target="_blank" rel="noopener">Judas capítulo 1</a>
 
 ## Contexto histórico
 

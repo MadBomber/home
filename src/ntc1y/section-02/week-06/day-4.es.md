@@ -20,7 +20,7 @@ study_slug: ntc1y
 
 ## Lectura: Marcos 4
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Mark.4" target="_blank" rel="noopener">Marcos capítulo 4</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Mark.4" target="_blank" rel="noopener">Marcos capítulo 4</a>
 
 ## Contexto histórico
 

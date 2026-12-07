@@ -18,7 +18,7 @@ study_slug: ntc1y
 
 ## Lectura: Hebreos 10
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Heb.10" target="_blank" rel="noopener">Hebreos capítulo 10</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Heb.10" target="_blank" rel="noopener">Hebreos capítulo 10</a>
 
 ## Contexto histórico
 

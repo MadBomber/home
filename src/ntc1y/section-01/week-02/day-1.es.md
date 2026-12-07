@@ -17,7 +17,7 @@ study_slug: ntc1y
 
 ## Lectura: Lucas 2:21-52
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Luke.2" target="_blank" rel="noopener">Lucas capítulo 2</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Luke.2" target="_blank" rel="noopener">Lucas capítulo 2</a>
 
 ## Contexto histórico
 

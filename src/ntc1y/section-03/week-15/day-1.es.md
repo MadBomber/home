@@ -17,7 +17,7 @@ study_slug: ntc1y
 
 ## Lectura: Mateo 21:1-22
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Matt.21" target="_blank" rel="noopener">Mateo capítulo 21</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Matt.21" target="_blank" rel="noopener">Mateo capítulo 21</a>
 
 ## Contexto histórico
 

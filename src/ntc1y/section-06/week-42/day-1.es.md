@@ -18,7 +18,7 @@ study_slug: ntc1y
 
 ## Lectura: Filipenses 4
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Phil.4" target="_blank" rel="noopener">Filipenses capítulo 4</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Phil.4" target="_blank" rel="noopener">Filipenses capítulo 4</a>
 
 ## Contexto histórico
 

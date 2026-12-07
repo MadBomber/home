@@ -17,7 +17,7 @@ study_slug: ntc1y
 
 ## Lectura: Mateo 15
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Matt.15" target="_blank" rel="noopener">Mateo capítulo 15</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Matt.15" target="_blank" rel="noopener">Mateo capítulo 15</a>
 
 ## Contexto histórico
 

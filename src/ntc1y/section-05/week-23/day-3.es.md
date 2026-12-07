@@ -18,7 +18,7 @@ study_slug: ntc1y
 
 ## Lectura: Santiago 5
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Jas.5" target="_blank" rel="noopener">Santiago capítulo 5</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Jas.5" target="_blank" rel="noopener">Santiago capítulo 5</a>
 
 ## Contexto histórico
 

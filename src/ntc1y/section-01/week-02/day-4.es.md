@@ -17,7 +17,7 @@ study_slug: ntc1y
 
 ## Lectura: Lucas 3:1-22
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Luke.3" target="_blank" rel="noopener">Lucas capítulo 3</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Luke.3" target="_blank" rel="noopener">Lucas capítulo 3</a>
 
 ## Contexto histórico
 

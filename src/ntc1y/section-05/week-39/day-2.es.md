@@ -18,7 +18,7 @@ study_slug: ntc1y
 
 ## Lectura: Hechos 24
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Acts.24" target="_blank" rel="noopener">Hechos capítulo 24</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Acts.24" target="_blank" rel="noopener">Hechos capítulo 24</a>
 
 ## Contexto histórico
 

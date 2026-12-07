@@ -18,7 +18,7 @@ study_slug: ntc1y
 
 ## Lectura: Gálatas 2
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Gal.2" target="_blank" rel="noopener">Gálatas capítulo 2</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Gal.2" target="_blank" rel="noopener">Gálatas capítulo 2</a>
 
 ## Contexto histórico
 

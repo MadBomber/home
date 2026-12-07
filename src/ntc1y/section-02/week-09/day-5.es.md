@@ -18,7 +18,7 @@ study_slug: ntc1y
 
 ## Lectura: Marcos 8:1-26
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Mark.8" target="_blank" rel="noopener">Marcos capítulo 8</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Mark.8" target="_blank" rel="noopener">Marcos capítulo 8</a>
 
 ## Contexto histórico
 

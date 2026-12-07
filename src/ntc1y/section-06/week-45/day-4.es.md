@@ -18,7 +18,7 @@ study_slug: ntc1y
 
 ## Lectura: Hebreos 1
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Heb.1" target="_blank" rel="noopener">Hebreos capítulo 1</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Heb.1" target="_blank" rel="noopener">Hebreos capítulo 1</a>
 
 ## Contexto histórico
 

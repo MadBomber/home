@@ -21,7 +21,7 @@ study_slug: ntc1y
 
 ## Lectura: 1 Juan 5 + 2 Juan + 3 Juan
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/1John.5" target="_blank" rel="noopener">1 Juan capítulo 5</a> | <a href="https://www.biblegateway.com/audio/mclean/esv/2John.1" target="_blank" rel="noopener">2 Juan capítulo 1</a> | <a href="https://www.biblegateway.com/audio/mclean/esv/3John.1" target="_blank" rel="noopener">3 Juan capítulo 1</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/1John.5" target="_blank" rel="noopener">1 Juan capítulo 5</a> | <a href="https://www.biblegateway.com/audio/montoya/lbla/2John.1" target="_blank" rel="noopener">2 Juan capítulo 1</a> | <a href="https://www.biblegateway.com/audio/montoya/lbla/3John.1" target="_blank" rel="noopener">3 Juan capítulo 1</a>
 
 ## Contexto histórico
 

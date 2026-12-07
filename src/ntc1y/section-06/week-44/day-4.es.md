@@ -20,7 +20,7 @@ study_slug: ntc1y
 
 ## Lectura: Tito 3
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Titus.3" target="_blank" rel="noopener">Tito capítulo 3</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Titus.3" target="_blank" rel="noopener">Tito capítulo 3</a>
 
 ## Contexto histórico
 

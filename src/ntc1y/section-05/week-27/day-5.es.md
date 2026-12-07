@@ -18,7 +18,7 @@ study_slug: ntc1y
 
 ## Lectura: 1 Tesalonicenses 4
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/1Thess.4" target="_blank" rel="noopener">1 Tesalonicenses capítulo 4</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/1Thess.4" target="_blank" rel="noopener">1 Tesalonicenses capítulo 4</a>
 
 ## Contexto histórico
 

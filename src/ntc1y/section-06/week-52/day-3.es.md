@@ -17,7 +17,7 @@ study_slug: ntc1y
 
 ## Lectura: Apocalipsis 10-11
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Rev.10" target="_blank" rel="noopener">Apocalipsis capítulo 10</a> | <a href="https://www.biblegateway.com/audio/mclean/esv/Rev.11" target="_blank" rel="noopener">Apocalipsis capítulo 11</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Rev.10" target="_blank" rel="noopener">Apocalipsis capítulo 10</a> | <a href="https://www.biblegateway.com/audio/montoya/lbla/Rev.11" target="_blank" rel="noopener">Apocalipsis capítulo 11</a>
 
 ## Contexto histórico
 

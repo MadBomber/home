@@ -16,7 +16,7 @@ study_slug: ntc1y
 
 ## Lectura: Gálatas 6
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Gal.6" target="_blank" rel="noopener">Gálatas capítulo 6</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Gal.6" target="_blank" rel="noopener">Gálatas capítulo 6</a>
 
 ## Contexto histórico
 

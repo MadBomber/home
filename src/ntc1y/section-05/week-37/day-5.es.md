@@ -19,7 +19,7 @@ study_slug: ntc1y
 
 ## Lectura: Romanos 14
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Rom.14" target="_blank" rel="noopener">Romanos capítulo 14</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Rom.14" target="_blank" rel="noopener">Romanos capítulo 14</a>
 
 ## Contexto histórico
 

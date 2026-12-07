@@ -17,7 +17,7 @@ study_slug: ntc1y
 
 ## Lectura: Juan 14
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/John.14" target="_blank" rel="noopener">Juan capítulo 14</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/John.14" target="_blank" rel="noopener">Juan capítulo 14</a>
 
 ## Contexto histórico
 

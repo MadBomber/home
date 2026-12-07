@@ -19,7 +19,7 @@ study_slug: ntc1y
 
 ## Lectura: Romanos 1
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Rom.1" target="_blank" rel="noopener">Romanos capítulo 1</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Rom.1" target="_blank" rel="noopener">Romanos capítulo 1</a>
 
 ## Contexto histórico
 

@@ -20,7 +20,7 @@ study_slug: ntc1y
 
 ## Lectura: Marcos 6:1-29
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Mark.6" target="_blank" rel="noopener">Marcos capítulo 6</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Mark.6" target="_blank" rel="noopener">Marcos capítulo 6</a>
 
 ## Contexto histórico
 

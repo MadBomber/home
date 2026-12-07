@@ -18,7 +18,7 @@ study_slug: ntc1y
 
 ## Lectura: Santiago 1
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Jas.1" target="_blank" rel="noopener">Santiago capítulo 1</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Jas.1" target="_blank" rel="noopener">Santiago capítulo 1</a>
 
 ## Contexto histórico
 

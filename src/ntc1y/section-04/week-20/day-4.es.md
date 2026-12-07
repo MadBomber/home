@@ -18,7 +18,7 @@ study_slug: ntc1y
 
 ## Lectura: Lucas 24
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Luke.24" target="_blank" rel="noopener">Lucas capítulo 24</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Luke.24" target="_blank" rel="noopener">Lucas capítulo 24</a>
 
 ## Contexto histórico
 

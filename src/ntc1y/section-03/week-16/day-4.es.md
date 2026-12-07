@@ -19,7 +19,7 @@ study_slug: ntc1y
 
 ## Lectura: Mateo 25:1-30
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Matt.25" target="_blank" rel="noopener">Mateo capítulo 25</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Matt.25" target="_blank" rel="noopener">Mateo capítulo 25</a>
 
 ## Contexto histórico
 

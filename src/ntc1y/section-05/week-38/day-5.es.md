@@ -19,7 +19,7 @@ study_slug: ntc1y
 
 ## Lectura: Hechos 22
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Acts.22" target="_blank" rel="noopener">Hechos capítulo 22</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Acts.22" target="_blank" rel="noopener">Hechos capítulo 22</a>
 
 ## Contexto histórico
 

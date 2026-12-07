@@ -18,7 +18,7 @@ study_slug: ntc1y
 
 ## Lectura: 1 Corintios 13
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/1Cor.13" target="_blank" rel="noopener">1 Corintios capítulo 13</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/1Cor.13" target="_blank" rel="noopener">1 Corintios capítulo 13</a>
 
 ## Contexto histórico
 

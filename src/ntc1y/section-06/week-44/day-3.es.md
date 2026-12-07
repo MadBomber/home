@@ -18,7 +18,7 @@ study_slug: ntc1y
 
 ## Lectura: Tito 2
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Titus.2" target="_blank" rel="noopener">Tito capítulo 2</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Titus.2" target="_blank" rel="noopener">Tito capítulo 2</a>
 
 ## Contexto histórico
 

@@ -18,7 +18,7 @@ study_slug: ntc1y
 
 ## Lectura: Mateo 11
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Matt.11" target="_blank" rel="noopener">Mateo capítulo 11</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Matt.11" target="_blank" rel="noopener">Mateo capítulo 11</a>
 
 ## Contexto histórico
 

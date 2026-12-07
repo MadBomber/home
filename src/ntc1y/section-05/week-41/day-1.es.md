@@ -19,7 +19,7 @@ study_slug: ntc1y
 
 ## Lectura: Efesios 5
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Eph.5" target="_blank" rel="noopener">Efesios capítulo 5</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Eph.5" target="_blank" rel="noopener">Efesios capítulo 5</a>
 
 ## Contexto histórico
 

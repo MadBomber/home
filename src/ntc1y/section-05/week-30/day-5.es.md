@@ -17,7 +17,7 @@ study_slug: ntc1y
 
 ## Lectura: 1 Corintios 9
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/1Cor.9" target="_blank" rel="noopener">1 Corintios capítulo 9</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/1Cor.9" target="_blank" rel="noopener">1 Corintios capítulo 9</a>
 
 ## Contexto histórico
 

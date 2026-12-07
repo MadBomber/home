@@ -19,7 +19,7 @@ study_slug: ntc1y
 
 ## Lectura: Juan 11:1-44
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/John.11" target="_blank" rel="noopener">Juan capítulo 11</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/John.11" target="_blank" rel="noopener">Juan capítulo 11</a>
 
 ## Contexto histórico
 

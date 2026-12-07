@@ -18,7 +18,7 @@ study_slug: ntc1y
 
 ## Lectura: Colosenses 3
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Col.3" target="_blank" rel="noopener">Colosenses capítulo 3</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Col.3" target="_blank" rel="noopener">Colosenses capítulo 3</a>
 
 ## Contexto histórico
 

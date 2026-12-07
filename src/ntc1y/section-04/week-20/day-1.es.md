@@ -20,7 +20,7 @@ study_slug: ntc1y
 
 ## Lectura: Mateo 27
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Matt.27" target="_blank" rel="noopener">Mateo capítulo 27</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Matt.27" target="_blank" rel="noopener">Mateo capítulo 27</a>
 
 ## Contexto histórico
 

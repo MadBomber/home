@@ -20,7 +20,7 @@ study_slug: ntc1y
 
 ## Lectura: Apocalipsis 12-14
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Rev.12" target="_blank" rel="noopener">Apocalipsis capítulo 12</a> | <a href="https://www.biblegateway.com/audio/mclean/esv/Rev.13" target="_blank" rel="noopener">Apocalipsis capítulo 13</a> | <a href="https://www.biblegateway.com/audio/mclean/esv/Rev.14" target="_blank" rel="noopener">Apocalipsis capítulo 14</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Rev.12" target="_blank" rel="noopener">Apocalipsis capítulo 12</a> | <a href="https://www.biblegateway.com/audio/montoya/lbla/Rev.13" target="_blank" rel="noopener">Apocalipsis capítulo 13</a> | <a href="https://www.biblegateway.com/audio/montoya/lbla/Rev.14" target="_blank" rel="noopener">Apocalipsis capítulo 14</a>
 
 ## Contexto histórico
 

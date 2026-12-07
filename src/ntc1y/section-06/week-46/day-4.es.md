@@ -20,7 +20,7 @@ study_slug: ntc1y
 
 ## Lectura: Hebreos 6
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Heb.6" target="_blank" rel="noopener">Hebreos capítulo 6</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Heb.6" target="_blank" rel="noopener">Hebreos capítulo 6</a>
 
 ## Contexto histórico
 

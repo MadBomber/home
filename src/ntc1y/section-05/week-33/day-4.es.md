@@ -17,7 +17,7 @@ study_slug: ntc1y
 
 ## Lectura: 2 Corintios 7
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/2Cor.7" target="_blank" rel="noopener">2 Corintios capítulo 7</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/2Cor.7" target="_blank" rel="noopener">2 Corintios capítulo 7</a>
 
 ## Contexto histórico
 

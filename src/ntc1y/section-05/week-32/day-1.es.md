@@ -18,7 +18,7 @@ study_slug: ntc1y
 
 ## Lectura: 1 Corintios 15
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/1Cor.15" target="_blank" rel="noopener">1 Corintios capítulo 15</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/1Cor.15" target="_blank" rel="noopener">1 Corintios capítulo 15</a>
 
 ## Contexto histórico
 

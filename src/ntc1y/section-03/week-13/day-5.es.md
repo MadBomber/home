@@ -17,7 +17,7 @@ study_slug: ntc1y
 
 ## Lectura: Juan 10
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/John.10" target="_blank" rel="noopener">Juan capítulo 10</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/John.10" target="_blank" rel="noopener">Juan capítulo 10</a>
 
 ## Contexto histórico
 

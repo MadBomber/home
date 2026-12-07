@@ -18,7 +18,7 @@ study_slug: ntc1y
 
 ## Lectura: Lucas 17
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Luke.17" target="_blank" rel="noopener">Lucas capítulo 17</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Luke.17" target="_blank" rel="noopener">Lucas capítulo 17</a>
 
 ## Contexto histórico
 

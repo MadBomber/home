@@ -19,7 +19,7 @@ study_slug: ntc1y
 
 ## Lectura: Mateo 10
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Matt.10" target="_blank" rel="noopener">Mateo capítulo 10</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Matt.10" target="_blank" rel="noopener">Mateo capítulo 10</a>
 
 ## Contexto histórico
 

@@ -22,7 +22,7 @@ study_slug: ntc1y
 
 ## Lectura: Marcos 2
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Mark.2" target="_blank" rel="noopener">Marcos capítulo 2</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Mark.2" target="_blank" rel="noopener">Marcos capítulo 2</a>
 
 ## Contexto histórico
 

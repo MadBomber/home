@@ -18,7 +18,7 @@ study_slug: ntc1y
 
 ## Lectura: Apocalipsis 8-9
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Rev.8" target="_blank" rel="noopener">Apocalipsis capítulo 8</a> | <a href="https://www.biblegateway.com/audio/mclean/esv/Rev.9" target="_blank" rel="noopener">Apocalipsis capítulo 9</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Rev.8" target="_blank" rel="noopener">Apocalipsis capítulo 8</a> | <a href="https://www.biblegateway.com/audio/montoya/lbla/Rev.9" target="_blank" rel="noopener">Apocalipsis capítulo 9</a>
 
 ## Contexto histórico
 

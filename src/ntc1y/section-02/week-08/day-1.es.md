@@ -20,7 +20,7 @@ study_slug: ntc1y
 
 ## Lectura: Marcos 5
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Mark.5" target="_blank" rel="noopener">Marcos capítulo 5</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Mark.5" target="_blank" rel="noopener">Marcos capítulo 5</a>
 
 ## Contexto histórico
 

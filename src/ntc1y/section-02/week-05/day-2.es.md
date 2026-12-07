@@ -19,7 +19,7 @@ study_slug: ntc1y
 
 ## Lectura: Mateo 5
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Matt.5" target="_blank" rel="noopener">Mateo capítulo 5</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Matt.5" target="_blank" rel="noopener">Mateo capítulo 5</a>
 
 ## Contexto histórico
 

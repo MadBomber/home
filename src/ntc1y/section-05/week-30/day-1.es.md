@@ -17,7 +17,7 @@ study_slug: ntc1y
 
 ## Lectura: 1 Corintios 5
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/1Cor.5" target="_blank" rel="noopener">1 Corintios capítulo 5</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/1Cor.5" target="_blank" rel="noopener">1 Corintios capítulo 5</a>
 
 ## Contexto histórico
 

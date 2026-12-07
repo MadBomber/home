@@ -17,7 +17,7 @@ study_slug: ntc1y
 
 ## Lectura: Hebreos 13
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Heb.13" target="_blank" rel="noopener">Hebreos capítulo 13</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Heb.13" target="_blank" rel="noopener">Hebreos capítulo 13</a>
 
 ## Contexto histórico
 

@@ -18,7 +18,7 @@ study_slug: ntc1y
 
 ## Lectura: Colosenses 1
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Col.1" target="_blank" rel="noopener">Colosenses capítulo 1</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Col.1" target="_blank" rel="noopener">Colosenses capítulo 1</a>
 
 ## Contexto histórico
 

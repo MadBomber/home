@@ -19,7 +19,7 @@ study_slug: ntc1y
 
 ## Lectura: Lucas 22:1-38
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Luke.22" target="_blank" rel="noopener">Lucas capítulo 22</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Luke.22" target="_blank" rel="noopener">Lucas capítulo 22</a>
 
 ## Contexto histórico
 

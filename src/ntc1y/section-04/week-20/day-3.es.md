@@ -19,7 +19,7 @@ study_slug: ntc1y
 
 ## Lectura: Marcos 15:21-47 + Marcos 16
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Mark.15" target="_blank" rel="noopener">Marcos capítulo 15</a> | <a href="https://www.biblegateway.com/audio/mclean/esv/Mark.16" target="_blank" rel="noopener">Marcos capítulo 16</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Mark.15" target="_blank" rel="noopener">Marcos capítulo 15</a> | <a href="https://www.biblegateway.com/audio/montoya/lbla/Mark.16" target="_blank" rel="noopener">Marcos capítulo 16</a>
 
 ## Contexto histórico
 

@@ -19,7 +19,7 @@ study_slug: ntc1y
 
 ## Lectura: Hechos 26
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Acts.26" target="_blank" rel="noopener">Hechos capítulo 26</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Acts.26" target="_blank" rel="noopener">Hechos capítulo 26</a>
 
 ## Contexto histórico
 

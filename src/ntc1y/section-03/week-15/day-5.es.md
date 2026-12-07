@@ -17,7 +17,7 @@ study_slug: ntc1y
 
 ## Lectura: Marcos 12:28-44
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Mark.12" target="_blank" rel="noopener">Marcos capítulo 12</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Mark.12" target="_blank" rel="noopener">Marcos capítulo 12</a>
 
 ## Contexto histórico
 

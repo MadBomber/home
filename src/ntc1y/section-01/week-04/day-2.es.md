@@ -21,7 +21,7 @@ study_slug: ntc1y
 
 ## Lectura: Lucas 4:14-44
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Luke.4" target="_blank" rel="noopener">Lucas capítulo 4</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Luke.4" target="_blank" rel="noopener">Lucas capítulo 4</a>
 
 ## Contexto histórico
 

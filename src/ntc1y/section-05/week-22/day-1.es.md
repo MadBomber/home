@@ -18,7 +18,7 @@ study_slug: ntc1y
 
 ## Lectura: Hechos 6
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Acts.6" target="_blank" rel="noopener">Hechos capítulo 6</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Acts.6" target="_blank" rel="noopener">Hechos capítulo 6</a>
 
 ## Contexto histórico
 

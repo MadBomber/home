@@ -18,7 +18,7 @@ study_slug: ntc1y
 
 ## Lectura: Romanos 7
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Rom.7" target="_blank" rel="noopener">Romanos capítulo 7</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Rom.7" target="_blank" rel="noopener">Romanos capítulo 7</a>
 
 ## Contexto histórico
 

@@ -19,7 +19,7 @@ study_slug: ntc1y
 
 ## Lectura: 1 Timoteo 5
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/1Tim.5" target="_blank" rel="noopener">1 Timoteo capítulo 5</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/1Tim.5" target="_blank" rel="noopener">1 Timoteo capítulo 5</a>
 
 ## Contexto histórico
 

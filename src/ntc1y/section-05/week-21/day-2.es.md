@@ -19,7 +19,7 @@ study_slug: ntc1y
 
 ## Lectura: Hechos 2
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Acts.2" target="_blank" rel="noopener">Hechos capítulo 2</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Acts.2" target="_blank" rel="noopener">Hechos capítulo 2</a>
 
 ## Contexto histórico
 

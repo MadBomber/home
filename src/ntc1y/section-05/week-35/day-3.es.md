@@ -19,7 +19,7 @@ study_slug: ntc1y
 
 ## Lectura: Romanos 2
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Rom.2" target="_blank" rel="noopener">Romanos capítulo 2</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Rom.2" target="_blank" rel="noopener">Romanos capítulo 2</a>
 
 ## Contexto histórico
 

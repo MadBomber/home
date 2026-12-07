@@ -20,7 +20,7 @@ study_slug: ntc1y
 
 ## Lectura: Lucas 23:1-25
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Luke.23" target="_blank" rel="noopener">Lucas capítulo 23</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Luke.23" target="_blank" rel="noopener">Lucas capítulo 23</a>
 
 ## Contexto histórico
 

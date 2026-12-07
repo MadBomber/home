@@ -19,7 +19,7 @@ study_slug: ntc1y
 
 ## Lectura: Hechos 3
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Acts.3" target="_blank" rel="noopener">Hechos capítulo 3</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Acts.3" target="_blank" rel="noopener">Hechos capítulo 3</a>
 
 ## Contexto histórico
 

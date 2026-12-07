@@ -18,7 +18,7 @@ study_slug: ntc1y
 
 ## Lectura: 1 Pedro 2
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/1Pet.2" target="_blank" rel="noopener">1 Pedro capítulo 2</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/1Pet.2" target="_blank" rel="noopener">1 Pedro capítulo 2</a>
 
 ## Contexto histórico
 

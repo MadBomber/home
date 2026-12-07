@@ -21,7 +21,7 @@ study_slug: ntc1y
 
 ## Lectura: Hechos 14
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Acts.14" target="_blank" rel="noopener">Hechos capítulo 14</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Acts.14" target="_blank" rel="noopener">Hechos capítulo 14</a>
 
 ## Contexto histórico
 

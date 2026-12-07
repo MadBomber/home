@@ -18,7 +18,7 @@ study_slug: ntc1y
 
 ## Lectura: Hechos 28
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Acts.28" target="_blank" rel="noopener">Hechos capítulo 28</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Acts.28" target="_blank" rel="noopener">Hechos capítulo 28</a>
 
 ## Contexto histórico
 

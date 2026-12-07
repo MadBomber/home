@@ -18,7 +18,7 @@ study_slug: ntc1y
 
 ## Lectura: Romanos 9
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Rom.9" target="_blank" rel="noopener">Romanos capítulo 9</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Rom.9" target="_blank" rel="noopener">Romanos capítulo 9</a>
 
 ## Contexto histórico
 

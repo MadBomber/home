@@ -20,7 +20,7 @@ study_slug: ntc1y
 
 ## Lectura: 2 Timoteo 1
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/2Tim.1" target="_blank" rel="noopener">2 Timoteo capítulo 1</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/2Tim.1" target="_blank" rel="noopener">2 Timoteo capítulo 1</a>
 
 ## Contexto histórico
 

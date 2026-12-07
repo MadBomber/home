@@ -19,7 +19,7 @@ study_slug: ntc1y
 
 ## Lectura: 1 Juan 3
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/1John.3" target="_blank" rel="noopener">1 Juan capítulo 3</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/1John.3" target="_blank" rel="noopener">1 Juan capítulo 3</a>
 
 ## Contexto histórico
 

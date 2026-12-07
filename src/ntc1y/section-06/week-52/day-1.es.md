@@ -18,7 +18,7 @@ study_slug: ntc1y
 
 ## Lectura: Apocalipsis 6-7
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Rev.6" target="_blank" rel="noopener">Apocalipsis capítulo 6</a> | <a href="https://www.biblegateway.com/audio/mclean/esv/Rev.7" target="_blank" rel="noopener">Apocalipsis capítulo 7</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Rev.6" target="_blank" rel="noopener">Apocalipsis capítulo 6</a> | <a href="https://www.biblegateway.com/audio/montoya/lbla/Rev.7" target="_blank" rel="noopener">Apocalipsis capítulo 7</a>
 
 ## Contexto histórico
 

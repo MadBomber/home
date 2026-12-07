@@ -18,7 +18,7 @@ study_slug: ntc1y
 
 ## Lectura: 1 Tesalonicenses 5
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/1Thess.5" target="_blank" rel="noopener">1 Tesalonicenses capítulo 5</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/1Thess.5" target="_blank" rel="noopener">1 Tesalonicenses capítulo 5</a>
 
 ## Contexto histórico
 

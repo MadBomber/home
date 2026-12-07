@@ -20,7 +20,7 @@ study_slug: ntc1y
 
 ## Lectura: Hechos 10
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Acts.10" target="_blank" rel="noopener">Hechos capítulo 10</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Acts.10" target="_blank" rel="noopener">Hechos capítulo 10</a>
 
 ## Contexto histórico
 

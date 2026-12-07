@@ -18,7 +18,7 @@ study_slug: ntc1y
 
 ## Lectura: Hechos 20:7-38
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Acts.20" target="_blank" rel="noopener">Hechos capítulo 20</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Acts.20" target="_blank" rel="noopener">Hechos capítulo 20</a>
 
 ## Contexto histórico
 

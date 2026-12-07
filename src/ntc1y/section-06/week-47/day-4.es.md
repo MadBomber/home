@@ -22,7 +22,7 @@ study_slug: ntc1y
 
 ## Lectura: Hebreos 11
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Heb.11" target="_blank" rel="noopener">Hebreos capítulo 11</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Heb.11" target="_blank" rel="noopener">Hebreos capítulo 11</a>
 
 ## Contexto histórico
 

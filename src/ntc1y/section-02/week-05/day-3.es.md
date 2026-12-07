@@ -20,7 +20,7 @@ study_slug: ntc1y
 
 ## Lectura: Mateo 6
 
-Escucha (en inglés): <a href="https://www.biblegateway.com/audio/mclean/esv/Matt.6" target="_blank" rel="noopener">Mateo capítulo 6</a>
+Escucha (LBLA): <a href="https://www.biblegateway.com/audio/montoya/lbla/Matt.6" target="_blank" rel="noopener">Mateo capítulo 6</a>
 
 ## Contexto histórico
 
