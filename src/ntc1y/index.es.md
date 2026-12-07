@@ -22,11 +22,13 @@ Un recorrido cronológico de 52 semanas por los 260 capítulos del Nuevo Testame
 
 ### Cómo usar este estudio
 
-Consulta [Cómo usar](<%= relative_url '/es/documents/how-to-use/' %>) (en inglés) para orientación práctica sobre cómo recorrer este estudio a solas o en grupo.
+Consulta [Cómo usar](<%= relative_url '/es/documents/how-to-use/' %>) para orientación práctica sobre cómo recorrer este estudio a solas o en grupo.
 
 ### Documentos del estudio
 
-- [Cómo usar](<%= relative_url '/es/documents/how-to-use/' %>) (en inglés)
-- [El diario](<%= relative_url '/es/documents/journaling/' %>) (en inglés)
+- [Cómo usar](<%= relative_url '/es/documents/how-to-use/' %>)
+- [El diario](<%= relative_url '/es/documents/journaling/' %>)
 - [Plan de lectura (PDF)](<%= relative_url '/downloads/ntc1y-handout.es.pdf' %>)
+- [Plan de lectura (página para imprimir)](<%= relative_url '/es/ntc1y/reading-plan/' %>)
+- [Versículos para memorizar](<%= relative_url '/es/ntc1y/memory-verses/' %>)
 - [Índice temático](<%= relative_url '/ntc1y/tags/' %>) (en inglés)

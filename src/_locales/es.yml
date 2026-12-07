@@ -382,6 +382,14 @@ es:
     empty: Todavía no hay entradas del diario de este estudio en este navegador.
     summary_one: "%{count} entrada · impreso el %{printed}"
     summary_other: "%{count} entradas · impreso el %{printed}"
+  reading_plan:
+    intro: Imprime esta página y úsala para llevar la cuenta de tu lectura.
+    section: "Sección %{number}: %{title}"
+  memory_verses:
+    title: Versículos para memorizar
+    week: Semana
+    verse: Versículo
+    reference: Referencia
   translation:
     # Se muestra arriba de cada página mientras la traducción espera la
     # revisión de un hablante nativo. Vaciar esta cadena quita el aviso.

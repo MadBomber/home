@@ -392,6 +392,14 @@ en:
     empty: There are no journal entries in this browser for this study yet.
     summary_one: "%{count} entry · printed %{printed}"
     summary_other: "%{count} entries · printed %{printed}"
+  reading_plan:
+    intro: Print this page and use it to track your reading.
+    section: "Section %{number}: %{title}"
+  memory_verses:
+    title: Memory Verses
+    week: Week
+    verse: Verse
+    reference: Reference
   translation:
     # Shown at the top of every page in a language still awaiting review by a
     # native speaker. Empty here: English is the original.

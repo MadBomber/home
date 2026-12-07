@@ -3,6 +3,13 @@ layout: page
 title: Reading Plan Handout
 study_slug: ntc1y
 permalink: /ntc1y/reading-plan/
+# Rendered once per language; the words come from reading_plan.* and
+# breadcrumb.* in src/_locales, Spanish section titles from the section pages.
+locale: multi
+locale_overrides:
+  es:
+    title: Plan de lectura
+    permalink: /es/ntc1y/reading-plan/
 ---
 
 <style>
@@ -26,31 +33,41 @@ permalink: /ntc1y/reading-plan/
 
 <%
   study_cfg   = site.data.ntc1y.study_config
+  # The study's name in this page's language, from studies.yml.
+  study_entry = (site.data.studies || []).find { |s| s["slug"] == data.study_slug } || {}
+  study_name  = study_entry["title_#{site.locale}"] || study_entry["title"] || site.metadata.title
   week_phases = site.data.ntc1y.week_phases
+  # Section titles in this page's language: the study_config.yml titles are
+  # English, so another language takes its own section pages' titles.
+  section_titles = site.locale.to_s == site.config.default_locale.to_s ? {} :
+    site.resources
+      .select { |r| r.data[:study_slug] == data.study_slug && r.data[:section_number] && r.data[:locale].to_s == site.locale.to_s }
+      .to_h { |r| [r.data[:section_number].to_i, r.data[:title]] }
+  day_link = ->(path) { relative_url localized_path(path) }
 %>
 
 <div class="reading-plan">
   <div class="reading-plan-intro">
-    <p><strong><%= study_cfg["title"] || site.metadata.title %></strong></p>
-    <p><em>Print this page and use it to track your reading.</em></p>
+    <p><strong><%= study_name %></strong></p>
+    <p><em><%= t("reading_plan.intro") %></em></p>
   </div>
 
   <% study_cfg["sections"].each do |section| %>
     <div class="section-block">
-      <h2 class="section-header">Section <%= section["number"] %>: <%= section["title"] %></h2>
+      <h2 class="section-header"><%= t("reading_plan.section", number: section["number"], title: section_titles[section["number"].to_i] || section["title"]) %></h2>
       <div class="section-weeks">
         <% (section["weeks_start"]..section["weeks_end"]).each do |week| %>
           <% week_fmt = "%02d" % week %>
           <% section_slug = week_phases[week.to_s] || week_phases[week] %>
           <p>
-            <strong>Week <%= week %></strong>
-            <a href="<%= relative_url "/ntc1y/#{section_slug}/week-#{week_fmt}/overview/" %>">Overview</a> ·
-            <a href="<%= relative_url "/ntc1y/#{section_slug}/week-#{week_fmt}/day-1/" %>">1</a> ·
-            <a href="<%= relative_url "/ntc1y/#{section_slug}/week-#{week_fmt}/day-2/" %>">2</a> ·
-            <a href="<%= relative_url "/ntc1y/#{section_slug}/week-#{week_fmt}/day-3/" %>">3</a> ·
-            <a href="<%= relative_url "/ntc1y/#{section_slug}/week-#{week_fmt}/day-4/" %>">4</a> ·
-            <a href="<%= relative_url "/ntc1y/#{section_slug}/week-#{week_fmt}/day-5/" %>">5</a> ·
-            <a href="<%= relative_url "/ntc1y/#{section_slug}/week-#{week_fmt}/discussion/" %>">Discussion</a>
+            <strong><%= t("breadcrumb.week", week: week) %></strong>
+            <a href="<%= day_link.("/ntc1y/#{section_slug}/week-#{week_fmt}/overview/") %>"><%= t("breadcrumb.overview") %></a> ·
+            <a href="<%= day_link.("/ntc1y/#{section_slug}/week-#{week_fmt}/day-1/") %>">1</a> ·
+            <a href="<%= day_link.("/ntc1y/#{section_slug}/week-#{week_fmt}/day-2/") %>">2</a> ·
+            <a href="<%= day_link.("/ntc1y/#{section_slug}/week-#{week_fmt}/day-3/") %>">3</a> ·
+            <a href="<%= day_link.("/ntc1y/#{section_slug}/week-#{week_fmt}/day-4/") %>">4</a> ·
+            <a href="<%= day_link.("/ntc1y/#{section_slug}/week-#{week_fmt}/day-5/") %>">5</a> ·
+            <a href="<%= day_link.("/ntc1y/#{section_slug}/week-#{week_fmt}/discussion/") %>"><%= t("breadcrumb.discussion") %></a>
           </p>
         <% end %>
       </div>
