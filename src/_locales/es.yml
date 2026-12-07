@@ -82,6 +82,8 @@ es:
     topics_nav: Temas
   settings:
     intro: Personaliza tu experiencia de estudio. Todos los ajustes se guardan de forma privada en este navegador.
+    study_heading: "Ajustes del estudio — %{study}"
+    study_intro_html: Tu grupo de estudio es el mismo para todos los estudios de este sitio. Las entradas del diario y el progreso se administran por estudio en la página de <a href="%{url}">Ajustes</a>. Todos los datos se guardan de forma privada en este navegador.
     features: Funciones
     journaling: Diario
     journaling_desc: Mostrar el ícono del diario en las páginas de cada día
@@ -216,7 +218,7 @@ es:
     verse_2: "«Procura con diligencia presentarte a Dios aprobado, como obrero que no tiene de qué avergonzarse, que maneja con precisión la palabra de verdad»."
     verse_2_ref: "— 2 Timoteo 2:15 (NBLA)"
     studies: Estudios disponibles
-    study_note_html: 'Las páginas de los estudios están por ahora en inglés. Los libros y los calendarios de lectura en español están en <a href="%{url}">Descargas</a>.'
+    study_note_html: ''
     in_development: En desarrollo
     featured_essays: Ensayos destacados
     devotionals: Devocionales diarios
@@ -307,6 +309,13 @@ es:
   speak_js:
     start: Leer la página en voz alta
     stop: Dejar de leer
+  share_js:
+    subject: Estudio bíblico
+    subject_day: "Estudio bíblico: semana %{week}, día %{day}"
+    subject_overview: "Estudio bíblico: resumen de la semana %{week}"
+    subject_discussion: "Estudio bíblico: discusión de la semana %{week}"
+    subject_page: "Estudio bíblico: %{title}"
+    from_journal: "De mi diario:"
   quiz:
     title: Cuestionario de repaso
     intro: Unas pocas preguntas rápidas para volver a conectar con la historia antes de seguir leyendo. No hay calificaciones ni se guarda registro de los errores -- cada respuesta te remite al pasaje del que proviene.
@@ -390,6 +399,26 @@ es:
     week: Semana
     verse: Versículo
     reference: Referencia
+  characters_index:
+    title: Personajes clave
+    intro: >-
+      El resumen de cada semana enumera los personajes clave de las lecturas de
+      esa semana. Las páginas reunidas aquí van más a fondo: quién fue cada
+      persona, lo que la Escritura registra de ella, obras de arte de la larga
+      tradición de la iglesia de representarla -- siempre la interpretación de
+      un artista, nunca una fotografía -- y enlaces a los lugares donde se
+      desarrolló su historia.
+  locations_index:
+    title: Lugares clave
+    intro: >-
+      El resumen de cada semana enumera los lugares clave de las lecturas de
+      esa semana. Las páginas reunidas aquí van más a fondo: qué era cada lugar
+      en el siglo primero, qué sucedió allí y una fotografía del sitio tal como
+      se ve hoy. Los lugares que no están en un mapa -- visiones, escenarios
+      celestiales, figuras retóricas -- se ilustran en cambio con obras de arte
+      históricas, siempre señaladas como la interpretación de un artista.
+    places: Lugares
+    beyond_map: Más allá del mapa
   map:
     italy: Italia
     macedonia: Macedonia

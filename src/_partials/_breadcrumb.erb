@@ -48,7 +48,10 @@
   end
 
   _section_slug  = _cur_section&.[]("slug")
-  _section_title = _cur_section&.[]("title")
+  # A section's title in the page's language (title_es in study_config.yml),
+  # English when the study has none.
+  _sec_title     = ->(sec) { sec["title_#{site.locale}"] || sec["title"] }
+  _section_title = _cur_section && _sec_title.(_cur_section)
 
   _chevron = '<svg class="bc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>'
 
@@ -115,7 +118,7 @@
               ""
             end
           %>
-          <li><a href="<%= relative_url localized_path("#{_study_pfx}/#{sec["slug"]}/") %>"<%== _sec_aria %>><%= sec["title"] %></a></li>
+          <li><a href="<%= relative_url localized_path("#{_study_pfx}/#{sec["slug"]}/") %>"<%== _sec_aria %>><%= _sec_title.(sec) %></a></li>
         <% end %>
       </ul>
     </li>

@@ -7,7 +7,7 @@ description: Un cuestionario opcional hace unas preguntas rápidas sobre las sem
 
 Lo más difícil de un plan de lectura de un año no es la lectura. Es volver. Entre el final de una semana y el comienzo de la siguiente, el hilo se afloja, y una semana nueva se abre con nombres y lugares que recuerdas a medias de hace tres semanas.
 
-El estudio del Nuevo Testamento tiene un cuestionario de repaso justo para ese momento. Actívalo y el resumen de cada semana, de la semana 2 en adelante, empieza con una pequeña línea que pregunta: «Remember?» (¿Recuerdas?). Síguela y recibes una serie corta de preguntas tomadas de las semanas que acabas de dejar atrás. Opción múltiple, una pregunta a la vez, uno o dos minutos de principio a fin. Las páginas del estudio, y con ellas las preguntas, están por ahora en inglés.
+El estudio del Nuevo Testamento tiene un cuestionario de repaso justo para ese momento. Actívalo y el resumen de cada semana, de la semana 2 en adelante, empieza con una pequeña línea que pregunta: «¿Recuerdas?». Síguela y recibes una serie corta de preguntas tomadas de las semanas que acabas de dejar atrás. Opción múltiple, una pregunta a la vez, uno o dos minutos de principio a fin.
 
 Nada se califica, nada se reporta y nada se guarda. Tu puntaje aparece en pantalla por un momento y desaparece cuando te vas. Falla una pregunta y el cuestionario te dice la respuesta con palabras, nombra el pasaje del que salió y te lleva directo de vuelta a la lectura de ese día. Una respuesta equivocada que te manda de regreso al texto es el cuestionario haciendo su trabajo.
 

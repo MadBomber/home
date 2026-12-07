@@ -84,6 +84,10 @@ en:
     topics_nav: Topics
   settings:
     intro: Customize your study experience. All settings are stored privately in this browser.
+    # A study's own settings page (/{study}/group-settings/), reached from the
+    # share button when no group has been set up yet.
+    study_heading: "Study Settings — %{study}"
+    study_intro_html: Your study group is shared by every study on this site. Journal entries and progress are managed per study on the <a href="%{url}">Settings</a> page. All data is stored privately in this browser.
     features: Features
     journaling: Journaling
     journaling_desc: Show the journal icon on day pages
@@ -317,6 +321,15 @@ en:
   speak_js:
     start: Read page aloud
     stop: Stop reading
+  # The email group-share.js writes for the toolbar's share button. Injected
+  # by default.erb as #share-messages.
+  share_js:
+    subject: Bible Study
+    subject_day: "Bible Study: Week %{week}, Day %{day}"
+    subject_overview: "Bible Study: Week %{week} Overview"
+    subject_discussion: "Bible Study: Week %{week} Discussion"
+    subject_page: "Bible Study: %{title}"
+    from_journal: "From my journal:"
   quiz:
     title: Warm-Up Quiz
     intro: A few quick questions to reconnect you with the story before you read on. There are no grades and no record of misses -- every answer points back to the passage it came from.
@@ -400,6 +413,27 @@ en:
     week: Week
     verse: Verse
     reference: Reference
+  # The Key Characters and Key Locations index pages (/characters/,
+  # /locations/), rendered once per language.
+  characters_index:
+    title: Key Characters
+    intro: >-
+      Every week's overview lists the key characters for that week's readings.
+      The pages gathered here go deeper: who each person was, what Scripture
+      records of them, artwork from the church's long tradition of picturing
+      them -- always an artist's interpretation, never a photograph -- and links
+      to the places where their stories unfolded.
+  locations_index:
+    title: Key Locations
+    intro: >-
+      Every week's overview lists the key locations for that week's readings.
+      The pages gathered here go deeper: what each place was in the first
+      century, what happened there, and a photograph of the site as it looks
+      today. Locations that are not places on a map -- visions, heavenly
+      settings, figures of speech -- are illustrated with historic artwork
+      instead, always labeled as an artist's interpretation.
+    places: Places
+    beyond_map: Beyond the Map
   map:
     italy: Italia
     macedonia: Macedonia

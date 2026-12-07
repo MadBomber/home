@@ -31,4 +31,4 @@ Consulta [Cómo usar](<%= relative_url '/es/documents/how-to-use/' %>) para orie
 - [Plan de lectura (PDF)](<%= relative_url '/downloads/ntc1y-handout.es.pdf' %>)
 - [Plan de lectura (página para imprimir)](<%= relative_url '/es/ntc1y/reading-plan/' %>)
 - [Versículos para memorizar](<%= relative_url '/es/ntc1y/memory-verses/' %>)
-- [Índice temático](<%= relative_url '/ntc1y/tags/' %>) (en inglés)
+- [Índice temático](<%= relative_url '/es/ntc1y/tags/' %>)

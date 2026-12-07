@@ -8,12 +8,10 @@ document.addEventListener("DOMContentLoaded", () => {
       const synth = window.speechSynthesis
       const reference = btn.dataset.reference
       const verse = btn.dataset.verse
-      const label = btn.querySelector(".mv-listen-label")
 
       if (synth.speaking) {
         synth.cancel()
         btn.classList.remove("speaking")
-        if (label) label.textContent = "Listen"
         return
       }
 
@@ -26,17 +24,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
       utterance.onstart = () => {
         btn.classList.add("speaking")
-        if (label) label.textContent = "Stop"
       }
 
       utterance.onend = () => {
         btn.classList.remove("speaking")
-        if (label) label.textContent = "Listen"
       }
 
       utterance.onerror = () => {
         btn.classList.remove("speaking")
-        if (label) label.textContent = "Listen"
       }
 
       synth.speak(utterance)

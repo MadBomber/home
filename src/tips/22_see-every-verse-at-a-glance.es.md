@@ -5,7 +5,7 @@ category: site
 description: Una sola página, todos los versículos para memorizar del estudio, y cuántos has aprendido de verdad.
 ---
 
-Cada estudio tiene su propia página «Memory Verses» (versículos para memorizar), con una fila por semana: el versículo, la referencia, un botón «Listen» (escuchar) y una casilla para marcarlo como memorizado. Es la misma idea de «Mark Complete» (marcar como completado) que hay en el resto del sitio, solo que reunida en una sola tabla en lugar de dispersa semana por semana.
+Cada estudio tiene su propia página «Versículos para memorizar», con una fila por semana: el versículo, la referencia, un botón para escucharlo y una casilla «Memorizado» para marcarlo. Es la misma idea de «Marcar como completado» que hay en el resto del sitio, solo que reunida en una sola tabla en lugar de dispersa semana por semana.
 
 ![La página «Memory Verses» de un estudio, con 9 de 52 versículos memorizados (17 por ciento) y los dos primeros versículos de la tabla. (La captura muestra la interfaz en inglés.)](/images/tips/memory-verses-index.png)
 

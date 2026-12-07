@@ -7,8 +7,6 @@ description: Orientación práctica para recorrer un estudio por tu cuenta o con
 
 ## Cómo usar este estudio
 
-El recorrido cronológico por el Nuevo Testamento está en español. Los demás estudios están por ahora en inglés; en ellos, el resumen de la semana se llama «Week Overview» y la guía de discusión, «Discussion Guide».
-
 ### Ritmo diario
 
 - Lee el pasaje asignado para el día

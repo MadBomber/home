@@ -138,7 +138,7 @@ locale_overrides:
         <p class="settings-progress-study-info settings-info"></p>
 
         <div class="settings-actions">
-          <a class="settings-btn" href="<%= relative_url "/#{study["slug"]}/journal/print/" %>"><%= t("settings.view_journal") %></a>
+          <a class="settings-btn" href="<%= relative_url localized_path("/#{study["slug"]}/journal/print/") %>"><%= t("settings.view_journal") %></a>
           <button class="settings-btn settings-export-journal"><%= t("settings.export") %></button>
           <button class="settings-btn settings-import-journal"><%= t("settings.import") %></button>
           <input type="file" class="settings-import-journal-file" accept=".json" style="display:none;" />

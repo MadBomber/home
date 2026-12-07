@@ -1,23 +1,27 @@
 ---
 layout: page
 title: Key Characters
+# One template, rendered once per language (/characters/, /es/characters/);
+# the words are characters_index.* in src/_locales.
+locale: multi
+locale_overrides:
+  es:
+    title: Personajes clave
 ---
 
 <!-- Index of all character pages: anything under /characters/ except this
      index itself. Titles and blurbs come from each page's front matter. -->
 
-<p>
-  Every week's overview lists the key characters for that week's readings. The
-  pages gathered here go deeper: who each person was, what Scripture records of
-  them, artwork from the church's long tradition of picturing them -- always an
-  artist's interpretation, never a photograph -- and links to the places where
-  their stories unfolded.
-</p>
+<p><%= t("characters_index.intro") %></p>
 
 <%
+  # This page's language only: a translated character page lives under
+  # /es/characters/ and carries the same title in its own words.
+  _root = localized_path("/characters/")
   chars = site.collections.pages.resources
-              .select { |r| r.relative_url.start_with?("/characters/") && r.relative_url != "/characters/" }
-              .sort_by { |r| r.data.title.to_s.sub(/\AThe /, "") }
+              .select { |r| r.data.locale.to_s == site.locale.to_s }
+              .select { |r| r.relative_url.delete_prefix(site.base_path.to_s.chomp("/")).then { |u| u.start_with?(_root) && u != _root } }
+              .sort_by { |r| r.data.title.to_s.sub(/\A(The|El|La|Los|Las) /, "").unicode_normalize(:nfd).gsub(/[\u0300-\u036f]/, "") }
 %>
 
 <ul class="location-index">

@@ -1,5 +1,6 @@
 import { GROUP_KEY } from "./storage-keys.js"
 import { entryText } from "./journal-entry.js"
+import { loadMessages } from "./messages.js"
 
 // --- Storage keys ---
 
@@ -44,7 +45,8 @@ function buildMailtoLink() {
 
   const article = document.querySelector("article[data-week]")
   const pageTitle = document.querySelector("h1")
-  let subject = "Bible Study"
+  const { msg } = loadMessages("share-messages")
+  let subject = msg("subject")
 
   if (article) {
     const week = article.dataset.week
@@ -52,21 +54,19 @@ function buildMailtoLink() {
     const title = pageTitle ? pageTitle.textContent.trim() : ""
 
     if (day) {
-      subject = `Bible Study: Week ${week}, Day ${day}`
-      if (title) subject += ` — ${title}`
+      subject = msg("subject_day", { week, day })
     } else if (article.dataset.type === "discussion") {
-      subject = `Bible Study: Week ${week} Discussion`
-      if (title) subject += ` — ${title}`
+      subject = msg("subject_discussion", { week })
     } else {
-      subject = `Bible Study: Week ${week} Overview`
-      if (title) subject += ` — ${title}`
+      subject = msg("subject_overview", { week })
     }
+    if (title) subject += ` — ${title}`
   } else if (pageTitle) {
-    subject = `Bible Study: ${pageTitle.textContent.trim()}`
+    subject = msg("subject_page", { title: pageTitle.textContent.trim() })
   }
 
   const parts = []
-  parts.push(document.title || "Bible Study")
+  parts.push(document.title || msg("subject"))
   parts.push(window.location.href)
   parts.push("")
 
@@ -77,7 +77,7 @@ function buildMailtoLink() {
       const key = `w${article.dataset.week}-d${article.dataset.day}`
       const excerpt = entryExcerpt(journal[key])
       if (excerpt) {
-        parts.push("From my journal:")
+        parts.push(msg("from_journal"))
         parts.push(excerpt)
         parts.push("")
       }
@@ -97,9 +97,12 @@ function handleShareClick(e) {
     e.preventDefault()
     const basePath = document.body?.dataset?.basePath || ""
     const studySlug = getStudySlug()
+    // Both settings pages exist in every language, under the page's prefix.
+    const lang = document.documentElement.lang || "en"
+    const langPrefix = lang === "en" ? "" : `/${lang}`
     const settingsPath = studySlug
-      ? `${basePath}/${studySlug}/group-settings/`
-      : `${basePath}/settings/#group-members`
+      ? `${basePath}${langPrefix}/${studySlug}/group-settings/`
+      : `${basePath}${langPrefix}/settings/#group-members`
     window.location.href = settingsPath
     return
   }
